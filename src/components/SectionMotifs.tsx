@@ -7,8 +7,10 @@ import {
   polarToWorld,
   RADIAL,
   SECTION_LAYOUTS,
+  type MapLayoutMode,
   type ViewMode,
 } from "@/lib/geometry";
+import PortraitNodes from "./PortraitNodes";
 
 interface SectionMotifsProps {
   activePart: number | null;
@@ -17,6 +19,11 @@ interface SectionMotifsProps {
   viewMode: ViewMode;
   onSelectNode: (id: string) => void;
   onHoverNode: (id: string | null) => void;
+  reducedMotion?: boolean;
+  autoPart?: number | null;
+  /** "portrait" (phone) rearranges the same eight parts radially as compact
+   *  nodes; "wide" is the untouched desktop/tablet composition. */
+  layoutMode?: MapLayoutMode;
 }
 
 export default function SectionMotifs({
@@ -26,7 +33,25 @@ export default function SectionMotifs({
   viewMode,
   onSelectNode,
   onHoverNode,
+  reducedMotion = false,
+  autoPart = null,
+  layoutMode = "wide",
 }: SectionMotifsProps) {
+  // Portrait phones: same parts, rearranged radially as compact nodes.
+  // The desktop branch below is byte-for-byte the original composition.
+  if (layoutMode === "portrait") {
+    return (
+      <PortraitNodes
+        activePart={activePart}
+        selectedId={selectedId}
+        hoverId={hoverId}
+        viewMode={viewMode}
+        onSelectNode={onSelectNode}
+        onHoverNode={onHoverNode}
+        reducedMotion={reducedMotion}
+      />
+    );
+  }
   const isPartFocused = (part: number) =>
     activePart === part ||
     (viewMode === "drills" && part === 7) ||
@@ -89,6 +114,7 @@ export default function SectionMotifs({
               strokeOpacity={lit ? 0.65 : 0.25}
               strokeWidth={lit ? 1.1 : 0.8}
               strokeDasharray="3 4"
+              className="conn-drift"
             />
             <circle
               cx={ringPt.x}
@@ -114,6 +140,7 @@ export default function SectionMotifs({
           strokeOpacity={activePart === 1 ? 0.65 : 0.25}
           strokeWidth={1}
           strokeDasharray="3 4"
+          className="conn-drift"
         />
 
         {/* Header */}
@@ -129,7 +156,8 @@ export default function SectionMotifs({
           onKeyDown={(e) => handleKey(e, "info1")}
           onMouseEnter={() => onHoverNode("part1")}
           onMouseLeave={() => onHoverNode(null)}
-          className="cursor-pointer outline-none"
+          className="reveal-svg cursor-pointer outline-none"
+          style={{ animationDelay: "120ms" }}
         >
           <rect x={-215} y={-500} width={430} height={54} rx={8} fill="transparent" />
           {/* Document icon */}
@@ -168,6 +196,8 @@ export default function SectionMotifs({
           stroke="var(--gold)"
           strokeOpacity={0.28}
           strokeWidth={1.4}
+          className="reveal-fade"
+          style={{ animationDelay: "200ms" }}
         />
         <path
           d={activeStagePathD}
@@ -175,6 +205,20 @@ export default function SectionMotifs({
           stroke="var(--gold-bright)"
           strokeOpacity={0.85}
           strokeWidth={2}
+          pathLength={100}
+          className="stage-draw"
+          style={{ animationDelay: "250ms" }}
+        />
+        {/* Traveling light segment along the stage track (in-place) */}
+        <path
+          d={stagePathD}
+          fill="none"
+          stroke="var(--gold-bright)"
+          strokeOpacity={0.55}
+          strokeWidth={2}
+          pathLength={100}
+          className="border-travel"
+          pointerEvents="none"
         />
 
         {/* Directional chevrons between stages */}
@@ -195,7 +239,7 @@ export default function SectionMotifs({
         })}
 
         {/* 8 Stage Nodes */}
-        {PART1_STAGES.map((st) => {
+        {PART1_STAGES.map((st, idx) => {
           const id = `step${st.n}`;
           const isSel = selectedId === id;
           const isHov = hoverId === id;
@@ -216,7 +260,8 @@ export default function SectionMotifs({
               onKeyDown={(e) => handleKey(e, id)}
               onMouseEnter={() => onHoverNode(id)}
               onMouseLeave={() => onHoverNode(null)}
-              className="cursor-pointer outline-none"
+              className="reveal-svg cursor-pointer outline-none"
+              style={{ animationDelay: `${300 + idx * 65}ms` }}
             >
               {/* Invisible generous hit target */}
               <circle cx={st.x} cy={st.y} r={24} fill="transparent" />
@@ -227,6 +272,7 @@ export default function SectionMotifs({
                   r={18}
                   fill="var(--gold)"
                   fillOpacity={0.14}
+                  className="glow-breathe"
                   stroke="var(--gold-bright)"
                   strokeOpacity={0.45}
                   strokeWidth={1}
@@ -273,12 +319,13 @@ export default function SectionMotifs({
       {/* ================= PART 2: CORE PRINCIPLES (UPPER-LEFT) ================= */}
       {(() => {
         const card = SECTION_LAYOUTS[2].card!;
+        const flareClipId = "flareClip2";
         const x0 = card.cx - card.w / 2;
         const y0 = card.cy - card.h / 2;
         const selected = isPartFocused(2);
-        const hovered = hoverId === "part2";
+        const hovered = hoverId === "part2" || autoPart === 2;
         return (
-          <g opacity={cardOpacity(2)}>
+          <g opacity={cardOpacity(2)} className="reveal-svg" style={{ animationDelay: "180ms", transform: autoPart === 2 ? "translateY(-3px)" : "translateY(0)", filter: autoPart === 2 ? "brightness(1.08)" : "brightness(1)", transition: "transform 400ms ease, filter 400ms ease" }}>
             <g
               role="button"
               tabIndex={0}
@@ -308,6 +355,7 @@ export default function SectionMotifs({
                 filter={selected ? "url(#pbCardGlow)" : undefined}
               />
               {selected && (
+                <g>
                 <rect
                   x={card.cx - card.w / 2}
                   y={card.cy - card.h / 2}
@@ -315,8 +363,61 @@ export default function SectionMotifs({
                   height={card.h}
                   rx={20}
                   fill="url(#cardWash)"
+                  className="glow-breathe"
                   pointerEvents="none"
                 />
+                <rect
+                  x={card.cx - card.w / 2}
+                  y={card.cy - card.h / 2}
+                  width={card.w}
+                  height={card.h}
+                  rx={20}
+                  fill="none"
+                  stroke="var(--gold-bright)"
+                  strokeOpacity={0.12}
+                  strokeWidth={3.5}
+                  pathLength={100}
+                  className="border-travel"
+                  pointerEvents="none"
+                />
+                <rect
+                  x={card.cx - card.w / 2}
+                  y={card.cy - card.h / 2}
+                  width={card.w}
+                  height={card.h}
+                  rx={20}
+                  fill="none"
+                  stroke="var(--gold-bright)"
+                  strokeOpacity={0.45}
+                  strokeWidth={1.5}
+                  pathLength={100}
+                  className="border-travel"
+                  pointerEvents="none"
+                />
+                <clipPath id={flareClipId}>
+                  <rect
+                    x={card.cx - card.w / 2}
+                    y={card.cy - card.h / 2}
+                    width={card.w}
+                    height={card.h}
+                    rx={20}
+                  />
+                </clipPath>
+                <circle
+                  r={190}
+                  fill="url(#flareGrad)"
+                  clipPath={`url(#${flareClipId})`}
+                  pointerEvents="none"
+                >
+                  {!reducedMotion && (
+                    <animateMotion
+                      dur="16s"
+                      repeatCount="indefinite"
+                      path={`M ${card.cx - card.w / 2 + 20} ${card.cy - card.h / 2} H ${card.cx + card.w / 2 - 20} A 20 20 0 0 1 ${card.cx + card.w / 2} ${card.cy - card.h / 2 + 20} V ${card.cy + card.h / 2 - 20} A 20 20 0 0 1 ${card.cx + card.w / 2 - 20} ${card.cy + card.h / 2} H ${card.cx - card.w / 2 + 20} A 20 20 0 0 1 ${card.cx - card.w / 2} ${card.cy + card.h / 2 - 20} V ${card.cy - card.h / 2 + 20} A 20 20 0 0 1 ${card.cx - card.w / 2 + 20} ${card.cy - card.h / 2} Z`}
+                    />
+                  )}
+                </circle>
+                </g>
               )}
               {/* Layers Icon */}
               <g
@@ -429,12 +530,13 @@ export default function SectionMotifs({
       {/* ================= PART 3: OBJECTION & REJECTION PLAYBOOK (MID-LEFT) ================= */}
       {(() => {
         const card = SECTION_LAYOUTS[3].card!;
+        const flareClipId = "flareClip3";
         const x0 = card.cx - card.w / 2;
         const y0 = card.cy - card.h / 2;
         const selected = isPartFocused(3);
-        const hovered = hoverId === "part3";
+        const hovered = hoverId === "part3" || autoPart === 3;
         return (
-          <g opacity={cardOpacity(3)}>
+          <g opacity={cardOpacity(3)} className="reveal-svg" style={{ animationDelay: "270ms", transform: autoPart === 3 ? "translateY(-3px)" : "translateY(0)", filter: autoPart === 3 ? "brightness(1.08)" : "brightness(1)", transition: "transform 400ms ease, filter 400ms ease" }}>
             <g
               role="button"
               tabIndex={0}
@@ -464,6 +566,7 @@ export default function SectionMotifs({
                 filter={selected ? "url(#pbCardGlow)" : undefined}
               />
               {selected && (
+                <g>
                 <rect
                   x={card.cx - card.w / 2}
                   y={card.cy - card.h / 2}
@@ -471,8 +574,61 @@ export default function SectionMotifs({
                   height={card.h}
                   rx={20}
                   fill="url(#cardWash)"
+                  className="glow-breathe"
                   pointerEvents="none"
                 />
+                <rect
+                  x={card.cx - card.w / 2}
+                  y={card.cy - card.h / 2}
+                  width={card.w}
+                  height={card.h}
+                  rx={20}
+                  fill="none"
+                  stroke="var(--gold-bright)"
+                  strokeOpacity={0.12}
+                  strokeWidth={3.5}
+                  pathLength={100}
+                  className="border-travel"
+                  pointerEvents="none"
+                />
+                <rect
+                  x={card.cx - card.w / 2}
+                  y={card.cy - card.h / 2}
+                  width={card.w}
+                  height={card.h}
+                  rx={20}
+                  fill="none"
+                  stroke="var(--gold-bright)"
+                  strokeOpacity={0.45}
+                  strokeWidth={1.5}
+                  pathLength={100}
+                  className="border-travel"
+                  pointerEvents="none"
+                />
+                <clipPath id={flareClipId}>
+                  <rect
+                    x={card.cx - card.w / 2}
+                    y={card.cy - card.h / 2}
+                    width={card.w}
+                    height={card.h}
+                    rx={20}
+                  />
+                </clipPath>
+                <circle
+                  r={190}
+                  fill="url(#flareGrad)"
+                  clipPath={`url(#${flareClipId})`}
+                  pointerEvents="none"
+                >
+                  {!reducedMotion && (
+                    <animateMotion
+                      dur="16s"
+                      repeatCount="indefinite"
+                      path={`M ${card.cx - card.w / 2 + 20} ${card.cy - card.h / 2} H ${card.cx + card.w / 2 - 20} A 20 20 0 0 1 ${card.cx + card.w / 2} ${card.cy - card.h / 2 + 20} V ${card.cy + card.h / 2 - 20} A 20 20 0 0 1 ${card.cx + card.w / 2 - 20} ${card.cy + card.h / 2} H ${card.cx - card.w / 2 + 20} A 20 20 0 0 1 ${card.cx - card.w / 2} ${card.cy + card.h / 2 - 20} V ${card.cy - card.h / 2 + 20} A 20 20 0 0 1 ${card.cx - card.w / 2 + 20} ${card.cy - card.h / 2} Z`}
+                    />
+                  )}
+                </circle>
+                </g>
               )}
               {/* Speech Bubble Icon */}
               <g
@@ -653,12 +809,13 @@ export default function SectionMotifs({
       {/* ================= PART 5: DO'S AND DON'TS (LOWER-LEFT) ================= */}
       {(() => {
         const card = SECTION_LAYOUTS[5].card!;
+        const flareClipId = "flareClip5";
         const x0 = card.cx - card.w / 2;
         const y0 = card.cy - card.h / 2;
         const selected = isPartFocused(5);
-        const hovered = hoverId === "part5";
+        const hovered = hoverId === "part5" || autoPart === 5;
         return (
-          <g opacity={cardOpacity(5)}>
+          <g opacity={cardOpacity(5)} className="reveal-svg" style={{ animationDelay: "540ms", transform: autoPart === 5 ? "translateY(-3px)" : "translateY(0)", filter: autoPart === 5 ? "brightness(1.08)" : "brightness(1)", transition: "transform 400ms ease, filter 400ms ease" }}>
             <g
               role="button"
               tabIndex={0}
@@ -688,6 +845,7 @@ export default function SectionMotifs({
                 filter={selected ? "url(#pbCardGlow)" : undefined}
               />
               {selected && (
+                <g>
                 <rect
                   x={card.cx - card.w / 2}
                   y={card.cy - card.h / 2}
@@ -695,8 +853,61 @@ export default function SectionMotifs({
                   height={card.h}
                   rx={20}
                   fill="url(#cardWash)"
+                  className="glow-breathe"
                   pointerEvents="none"
                 />
+                <rect
+                  x={card.cx - card.w / 2}
+                  y={card.cy - card.h / 2}
+                  width={card.w}
+                  height={card.h}
+                  rx={20}
+                  fill="none"
+                  stroke="var(--gold-bright)"
+                  strokeOpacity={0.12}
+                  strokeWidth={3.5}
+                  pathLength={100}
+                  className="border-travel"
+                  pointerEvents="none"
+                />
+                <rect
+                  x={card.cx - card.w / 2}
+                  y={card.cy - card.h / 2}
+                  width={card.w}
+                  height={card.h}
+                  rx={20}
+                  fill="none"
+                  stroke="var(--gold-bright)"
+                  strokeOpacity={0.45}
+                  strokeWidth={1.5}
+                  pathLength={100}
+                  className="border-travel"
+                  pointerEvents="none"
+                />
+                <clipPath id={flareClipId}>
+                  <rect
+                    x={card.cx - card.w / 2}
+                    y={card.cy - card.h / 2}
+                    width={card.w}
+                    height={card.h}
+                    rx={20}
+                  />
+                </clipPath>
+                <circle
+                  r={190}
+                  fill="url(#flareGrad)"
+                  clipPath={`url(#${flareClipId})`}
+                  pointerEvents="none"
+                >
+                  {!reducedMotion && (
+                    <animateMotion
+                      dur="16s"
+                      repeatCount="indefinite"
+                      path={`M ${card.cx - card.w / 2 + 20} ${card.cy - card.h / 2} H ${card.cx + card.w / 2 - 20} A 20 20 0 0 1 ${card.cx + card.w / 2} ${card.cy - card.h / 2 + 20} V ${card.cy + card.h / 2 - 20} A 20 20 0 0 1 ${card.cx + card.w / 2 - 20} ${card.cy + card.h / 2} H ${card.cx - card.w / 2 + 20} A 20 20 0 0 1 ${card.cx - card.w / 2} ${card.cy + card.h / 2 - 20} V ${card.cy - card.h / 2 + 20} A 20 20 0 0 1 ${card.cx - card.w / 2 + 20} ${card.cy - card.h / 2} Z`}
+                    />
+                  )}
+                </circle>
+                </g>
               )}
               {/* Check & Cross Paired Icon */}
               <g transform={`translate(${x0 + 20}, ${y0 + 24})`} strokeWidth="1.4" fill="none">
@@ -810,12 +1021,13 @@ export default function SectionMotifs({
       {/* ================= PART 8: ONE-PAGE REFERENCE (UPPER-RIGHT) ================= */}
       {(() => {
         const card = SECTION_LAYOUTS[8].card!;
+        const flareClipId = "flareClip8";
         const x0 = card.cx - card.w / 2;
         const y0 = card.cy - card.h / 2;
         const selected = isPartFocused(8);
-        const hovered = hoverId === "part8";
+        const hovered = hoverId === "part8" || autoPart === 8;
         return (
-          <g opacity={cardOpacity(8)}>
+          <g opacity={cardOpacity(8)} className="reveal-svg" style={{ animationDelay: "360ms", transform: autoPart === 8 ? "translateY(-3px)" : "translateY(0)", filter: autoPart === 8 ? "brightness(1.08)" : "brightness(1)", transition: "transform 400ms ease, filter 400ms ease" }}>
             <g
               role="button"
               tabIndex={0}
@@ -845,6 +1057,7 @@ export default function SectionMotifs({
                 filter={selected ? "url(#pbCardGlow)" : undefined}
               />
               {selected && (
+                <g>
                 <rect
                   x={card.cx - card.w / 2}
                   y={card.cy - card.h / 2}
@@ -852,8 +1065,61 @@ export default function SectionMotifs({
                   height={card.h}
                   rx={20}
                   fill="url(#cardWash)"
+                  className="glow-breathe"
                   pointerEvents="none"
                 />
+                <rect
+                  x={card.cx - card.w / 2}
+                  y={card.cy - card.h / 2}
+                  width={card.w}
+                  height={card.h}
+                  rx={20}
+                  fill="none"
+                  stroke="var(--gold-bright)"
+                  strokeOpacity={0.12}
+                  strokeWidth={3.5}
+                  pathLength={100}
+                  className="border-travel"
+                  pointerEvents="none"
+                />
+                <rect
+                  x={card.cx - card.w / 2}
+                  y={card.cy - card.h / 2}
+                  width={card.w}
+                  height={card.h}
+                  rx={20}
+                  fill="none"
+                  stroke="var(--gold-bright)"
+                  strokeOpacity={0.45}
+                  strokeWidth={1.5}
+                  pathLength={100}
+                  className="border-travel"
+                  pointerEvents="none"
+                />
+                <clipPath id={flareClipId}>
+                  <rect
+                    x={card.cx - card.w / 2}
+                    y={card.cy - card.h / 2}
+                    width={card.w}
+                    height={card.h}
+                    rx={20}
+                  />
+                </clipPath>
+                <circle
+                  r={190}
+                  fill="url(#flareGrad)"
+                  clipPath={`url(#${flareClipId})`}
+                  pointerEvents="none"
+                >
+                  {!reducedMotion && (
+                    <animateMotion
+                      dur="16s"
+                      repeatCount="indefinite"
+                      path={`M ${card.cx - card.w / 2 + 20} ${card.cy - card.h / 2} H ${card.cx + card.w / 2 - 20} A 20 20 0 0 1 ${card.cx + card.w / 2} ${card.cy - card.h / 2 + 20} V ${card.cy + card.h / 2 - 20} A 20 20 0 0 1 ${card.cx + card.w / 2 - 20} ${card.cy + card.h / 2} H ${card.cx - card.w / 2 + 20} A 20 20 0 0 1 ${card.cx - card.w / 2} ${card.cy + card.h / 2 - 20} V ${card.cy - card.h / 2 + 20} A 20 20 0 0 1 ${card.cx - card.w / 2 + 20} ${card.cy - card.h / 2} Z`}
+                    />
+                  )}
+                </circle>
+                </g>
               )}
               <text
                 x={x0 + 22}
@@ -959,12 +1225,13 @@ export default function SectionMotifs({
       {/* ================= PART 4: PHRASE BANK (MID-RIGHT) ================= */}
       {(() => {
         const card = SECTION_LAYOUTS[4].card!;
+        const flareClipId = "flareClip4";
         const x0 = card.cx - card.w / 2;
         const y0 = card.cy - card.h / 2;
         const selected = isPartFocused(4);
-        const hovered = hoverId === "part4";
+        const hovered = hoverId === "part4" || autoPart === 4;
         return (
-          <g opacity={cardOpacity(4)}>
+          <g opacity={cardOpacity(4)} className="reveal-svg" style={{ animationDelay: "450ms", transform: autoPart === 4 ? "translateY(-3px)" : "translateY(0)", filter: autoPart === 4 ? "brightness(1.08)" : "brightness(1)", transition: "transform 400ms ease, filter 400ms ease" }}>
             <g
               role="button"
               tabIndex={0}
@@ -994,6 +1261,7 @@ export default function SectionMotifs({
                 filter={selected ? "url(#pbCardGlow)" : undefined}
               />
               {selected && (
+                <g>
                 <rect
                   x={card.cx - card.w / 2}
                   y={card.cy - card.h / 2}
@@ -1001,8 +1269,61 @@ export default function SectionMotifs({
                   height={card.h}
                   rx={20}
                   fill="url(#cardWash)"
+                  className="glow-breathe"
                   pointerEvents="none"
                 />
+                <rect
+                  x={card.cx - card.w / 2}
+                  y={card.cy - card.h / 2}
+                  width={card.w}
+                  height={card.h}
+                  rx={20}
+                  fill="none"
+                  stroke="var(--gold-bright)"
+                  strokeOpacity={0.12}
+                  strokeWidth={3.5}
+                  pathLength={100}
+                  className="border-travel"
+                  pointerEvents="none"
+                />
+                <rect
+                  x={card.cx - card.w / 2}
+                  y={card.cy - card.h / 2}
+                  width={card.w}
+                  height={card.h}
+                  rx={20}
+                  fill="none"
+                  stroke="var(--gold-bright)"
+                  strokeOpacity={0.45}
+                  strokeWidth={1.5}
+                  pathLength={100}
+                  className="border-travel"
+                  pointerEvents="none"
+                />
+                <clipPath id={flareClipId}>
+                  <rect
+                    x={card.cx - card.w / 2}
+                    y={card.cy - card.h / 2}
+                    width={card.w}
+                    height={card.h}
+                    rx={20}
+                  />
+                </clipPath>
+                <circle
+                  r={190}
+                  fill="url(#flareGrad)"
+                  clipPath={`url(#${flareClipId})`}
+                  pointerEvents="none"
+                >
+                  {!reducedMotion && (
+                    <animateMotion
+                      dur="16s"
+                      repeatCount="indefinite"
+                      path={`M ${card.cx - card.w / 2 + 20} ${card.cy - card.h / 2} H ${card.cx + card.w / 2 - 20} A 20 20 0 0 1 ${card.cx + card.w / 2} ${card.cy - card.h / 2 + 20} V ${card.cy + card.h / 2 - 20} A 20 20 0 0 1 ${card.cx + card.w / 2 - 20} ${card.cy + card.h / 2} H ${card.cx - card.w / 2 + 20} A 20 20 0 0 1 ${card.cx - card.w / 2} ${card.cy + card.h / 2 - 20} V ${card.cy - card.h / 2 + 20} A 20 20 0 0 1 ${card.cx - card.w / 2 + 20} ${card.cy - card.h / 2} Z`}
+                    />
+                  )}
+                </circle>
+                </g>
               )}
               <text
                 x={x0 + 22}
@@ -1125,12 +1446,13 @@ export default function SectionMotifs({
       {/* ================= PART 7: REJECTION DRILLS (LOWER-RIGHT) ================= */}
       {(() => {
         const card = SECTION_LAYOUTS[7].card!;
+        const flareClipId = "flareClip7";
         const x0 = card.cx - card.w / 2;
         const y0 = card.cy - card.h / 2;
         const selected = isPartFocused(7);
-        const hovered = hoverId === "part7";
+        const hovered = hoverId === "part7" || autoPart === 7;
         return (
-          <g opacity={cardOpacity(7)}>
+          <g opacity={cardOpacity(7)} className="reveal-svg" style={{ animationDelay: "630ms", transform: autoPart === 7 ? "translateY(-3px)" : "translateY(0)", filter: autoPart === 7 ? "brightness(1.08)" : "brightness(1)", transition: "transform 400ms ease, filter 400ms ease" }}>
             <g
               role="button"
               tabIndex={0}
@@ -1160,6 +1482,7 @@ export default function SectionMotifs({
                 filter={selected ? "url(#pbCardGlow)" : undefined}
               />
               {selected && (
+                <g>
                 <rect
                   x={card.cx - card.w / 2}
                   y={card.cy - card.h / 2}
@@ -1167,8 +1490,61 @@ export default function SectionMotifs({
                   height={card.h}
                   rx={20}
                   fill="url(#cardWash)"
+                  className="glow-breathe"
                   pointerEvents="none"
                 />
+                <rect
+                  x={card.cx - card.w / 2}
+                  y={card.cy - card.h / 2}
+                  width={card.w}
+                  height={card.h}
+                  rx={20}
+                  fill="none"
+                  stroke="var(--gold-bright)"
+                  strokeOpacity={0.12}
+                  strokeWidth={3.5}
+                  pathLength={100}
+                  className="border-travel"
+                  pointerEvents="none"
+                />
+                <rect
+                  x={card.cx - card.w / 2}
+                  y={card.cy - card.h / 2}
+                  width={card.w}
+                  height={card.h}
+                  rx={20}
+                  fill="none"
+                  stroke="var(--gold-bright)"
+                  strokeOpacity={0.45}
+                  strokeWidth={1.5}
+                  pathLength={100}
+                  className="border-travel"
+                  pointerEvents="none"
+                />
+                <clipPath id={flareClipId}>
+                  <rect
+                    x={card.cx - card.w / 2}
+                    y={card.cy - card.h / 2}
+                    width={card.w}
+                    height={card.h}
+                    rx={20}
+                  />
+                </clipPath>
+                <circle
+                  r={190}
+                  fill="url(#flareGrad)"
+                  clipPath={`url(#${flareClipId})`}
+                  pointerEvents="none"
+                >
+                  {!reducedMotion && (
+                    <animateMotion
+                      dur="16s"
+                      repeatCount="indefinite"
+                      path={`M ${card.cx - card.w / 2 + 20} ${card.cy - card.h / 2} H ${card.cx + card.w / 2 - 20} A 20 20 0 0 1 ${card.cx + card.w / 2} ${card.cy - card.h / 2 + 20} V ${card.cy + card.h / 2 - 20} A 20 20 0 0 1 ${card.cx + card.w / 2 - 20} ${card.cy + card.h / 2} H ${card.cx - card.w / 2 + 20} A 20 20 0 0 1 ${card.cx - card.w / 2} ${card.cy + card.h / 2 - 20} V ${card.cy - card.h / 2 + 20} A 20 20 0 0 1 ${card.cx - card.w / 2 + 20} ${card.cy - card.h / 2} Z`}
+                    />
+                  )}
+                </circle>
+                </g>
               )}
               {/* Target Icon */}
               <g
