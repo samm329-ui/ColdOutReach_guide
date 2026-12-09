@@ -335,7 +335,6 @@ function PhraseCard({
             <div
               key={i}
               className="pb-phrase-block"
-              style={{ animationDelay: `${Math.min(i, 8) * 35}ms` }}
             >
               <p className="font-serif text-[16px] leading-snug text-[var(--fg)]">
                 <Md text={ph} />
@@ -675,13 +674,16 @@ function PartOverview({
           <Md text={content.part5.note} />
         </Row>
         <Row label={content.part5.checkHeading.toUpperCase()}>
-          <ul className="list-disc space-y-1.5 pl-5 text-[13.5px]">
+          <ol className="grid gap-2.5">
             {content.part5.checklist.map((c, i) => (
-              <li key={i}>
-                <Md text={c} />
+              <li key={i} className="flex items-start gap-3">
+                <span className="pb-badge mt-0.5">{i + 1}</span>
+                <span className="text-[13.5px] leading-relaxed">
+                  <Md text={c} />
+                </span>
               </li>
             ))}
-          </ul>
+          </ol>
         </Row>
         <Row label="12 DO / DON'T PAIRS">
           <div className="grid gap-2">
@@ -887,19 +889,25 @@ export default function ContextPanel({
         variant === "desktop"
           ? {
               background:
-                "linear-gradient(180deg, color-mix(in srgb, var(--panel-elev) 72%, var(--panel)), var(--panel) 220px)",
+                "radial-gradient(120% 60% at 85% 0%, rgba(86, 140, 190, 0.16), transparent 55%), linear-gradient(180deg, color-mix(in srgb, var(--panel-elev-navy) 68%, var(--panel-navy)), var(--panel-navy) 240px)",
               backdropFilter: "blur(14px) saturate(1.25)",
               WebkitBackdropFilter: "blur(14px) saturate(1.25)",
-              boxShadow: "inset 0 1px 0 rgba(240, 235, 221, 0.07), var(--shadow-panel)",
+              boxShadow:
+                "inset 0 1px 0 rgba(190, 215, 240, 0.08), 0 0 44px rgba(70, 110, 160, 0.07), var(--shadow-panel)",
             }
-          : undefined
+          : {
+              background:
+                "radial-gradient(120% 60% at 85% 0%, rgba(86, 140, 190, 0.16), transparent 55%), linear-gradient(180deg, color-mix(in srgb, var(--panel-elev-navy) 68%, var(--panel-navy)), var(--panel-navy) 240px)",
+            }
       }
-      className={`pb-panel-scope flex h-full flex-col overflow-hidden bg-[var(--panel)] text-[var(--fg)] ${
+      className={`pb-panel-scope relative flex h-full flex-col overflow-hidden bg-[var(--panel)] text-[var(--fg)] ${
         variant === "desktop"
-          ? "rounded-[var(--radius-panel)] border border-[var(--line-neutral-strong)] shadow-[var(--shadow-panel)]"
+          ? "panel-enter rounded-[var(--radius-panel)] border border-[var(--panel-edge-cool)] shadow-[var(--shadow-panel)]"
           : "border-0"
       }`}
     >
+      <div aria-hidden="true" className="panel-sheen" />
+      <div aria-hidden="true" className="panel-flare" />
       {/* Header */}
       <header className="relative shrink-0 border-b border-[var(--line-neutral)] bg-[var(--panel-elev)]/45 px-6 pb-4 pt-5">
         <div className="flex items-start justify-between gap-3">
