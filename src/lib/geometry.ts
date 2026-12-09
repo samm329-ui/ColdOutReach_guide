@@ -2,6 +2,11 @@ import { content } from "./model";
 
 export type ViewMode = "fit" | "region" | "connections" | "drills";
 
+/** Map composition mode: desktop/tablet landscape composition ("wide") vs the
+ *  portrait phone composition ("portrait" — same world, same ring, same
+ *  camera model; only the arrangement of the eight part nodes changes). */
+export type MapLayoutMode = "wide" | "portrait";
+
 export interface WorldPoint {
   x: number;
   y: number;
@@ -366,21 +371,279 @@ export function chamferPath(cx: number, cy: number, w: number, h: number, c = 14
 /**
  * Compute Fit zoom & center for a given canvas viewport width & height.
  */
+/** Portrait "home" framing factor over the literal bounding-box fit. The
+ *  reference overview shows the complete map (all eight nodes inside the
+ *  canvas), so the home view stays close to a literal fit — just 8% tighter,
+ *  cropping a few px of node edge on each side so the ring and nodes read
+ *  larger on a phone. The manual zoom minimum still allows zooming out to
+ *  (and beyond) the literal full fit. Fit View returns to this home framing. */
+export const PORTRAIT_HOME_ZOOM_FACTOR = 1.08;
+
 export function computeFitCamera(
   viewportW: number,
   viewportH: number,
+  mode: MapLayoutMode = "wide",
 ): { x: number; y: number; zoom: number } {
-  const padX = 36;
-  const padY = 28;
+  const bounds = mode === "portrait" ? PORTRAIT_WORLD_BOUNDS : WORLD_BOUNDS;
+  const padX = mode === "portrait" ? 20 : 36;
+  const padY = mode === "portrait" ? 18 : 28;
   const availW = Math.max(200, viewportW - padX * 2);
   const availH = Math.max(200, viewportH - padY * 2);
+  const literalFit = Math.min(availW / bounds.width, availH / bounds.height);
   const zoom = Math.max(
-    0.25,
-    Math.min(1.6, Math.min(availW / WORLD_BOUNDS.width, availH / WORLD_BOUNDS.height)),
+    0.22,
+    Math.min(
+      1.6,
+      mode === "portrait" ? literalFit * PORTRAIT_HOME_ZOOM_FACTOR : literalFit,
+    ),
   );
   return {
-    x: WORLD_BOUNDS.centerX,
-    y: WORLD_BOUNDS.centerY,
+    x: bounds.centerX,
+    y: bounds.centerY,
     zoom,
   };
+}
+
+// ---------------------------------------------------------------------------
+// PORTRAIT (phone) composition
+//
+// The desktop composition is landscape: six 304-wide cards flank the ring at
+// x = ±504. On a portrait phone that arrangement fits at a zoom where the
+// cards shrink to unreadable slivers. The portrait composition keeps the
+// SAME world units, the SAME central 33-call ring and the SAME camera, but
+// rearranges the eight parts radially around the ring (each part keeps its
+// desktop ring-anchor angle, so connection routing is unchanged) and renders
+// each part as a compact, large-type node (see PortraitNodes) instead of
+// shrinking the desktop card. Node footprints are deliberately large in
+// world units (280×200) with large relative type, so at portrait home zoom
+// (~0.33 on a phone) a node lands at ~92×66 screen px with a ~13px title —
+// the same treatment as the reference mock, without touching desktop.
+// ---------------------------------------------------------------------------
+
+/** Compact portrait node footprint (world units). */
+export const PORTRAIT_NODE_W = 280;
+export const PORTRAIT_NODE_H = 200;
+/** Radial distance of portrait node centres from the world origin. The inner
+ *  edge of a side node sits at radius 455 − 140 = 315, just inside the outer
+ *  guide ring (332) — the node visually attaches to the ring (as in the
+ *  reference overview) while staying clear of the bar band and call labels. */
+export const PORTRAIT_NODE_RADIUS = 455;
+/** Vertical ellipse radius: portrait screens are tall, so the radial
+ *  arrangement stretches vertically (ry > rx) the way the reference mock
+ *  does — otherwise a width-fit leaves the top/bottom halves of the canvas
+ *  empty. Angles remain each part's desktop ring-anchor angle. */
+export const PORTRAIT_NODE_RADIUS_Y = 740;
+
+/** Centre of each part's portrait node. Part 6 is the central hub (0, 0). */
+export const PORTRAIT_NODE_CENTERS: Record<number, WorldPoint> = (() => {
+  const centers: Record<number, WorldPoint> = { 6: { x: 0, y: 0 } };
+  for (const p of [1, 2, 3, 4, 5, 7, 8]) {
+    const angle = p === 1 ? 0 : SECTION_LAYOUTS[p].ringAnchorAngle ?? 0;
+    centers[p] = {
+      x: Math.sin(angle) * PORTRAIT_NODE_RADIUS,
+      y: -Math.cos(angle) * PORTRAIT_NODE_RADIUS_Y,
+    };
+  }
+  return centers;
+})();
+
+/** Portrait world bounding box (nodes + ring), used for Fit. Extremes:
+ *  sides ±(455+140)=±595 (Parts 3/4), top −(740+100)=−840 (Part 1),
+ *  bottom (740·0.589+100)=536 (Parts 5/7). */
+export const PORTRAIT_WORLD_BOUNDS = {
+  minX: -595,
+  maxX: 595,
+  minY: -840,
+  maxY: 536,
+  width: 1190,
+  height: 1376,
+  centerX: 0,
+  centerY: -152,
+} as const;
+
+/** World point at a portrait node's inner edge — the attachment point every
+ *  connection for that part starts from (same anchor in all zoom states,
+ *  because nodes and paths share one camera transform). */
+export function portraitNodeInnerAnchor(part: number): WorldPoint {
+  const c = PORTRAIT_NODE_CENTERS[part];
+  if (!c || part === 6) return { x: 0, y: 0 };
+  const len = Math.hypot(c.x, c.y) || 1;
+  const dx = -c.x / len;
+  const dy = -c.y / len;
+  const t = Math.min(
+    Math.abs(dx) > 1e-6 ? PORTRAIT_NODE_W / 2 / Math.abs(dx) : Infinity,
+    Math.abs(dy) > 1e-6 ? PORTRAIT_NODE_H / 2 / Math.abs(dy) : Infinity,
+  );
+  return { x: c.x + dx * t, y: c.y + dy * t };
+}
+
+/** Portrait focus centre for a part (legacy helper): the node centre shifted
+ *  outward. Part 6 (the hub) focuses on the origin. The span-based
+ *  `portraitPartFocusCamera` below is what the page actually flies to. */
+export function portraitFocusCenter(part: number): WorldPoint {
+  const c = PORTRAIT_NODE_CENTERS[part];
+  if (!c || part === 6) return { x: 0, y: 0 };
+  const len = Math.hypot(c.x, c.y) || 1;
+  return { x: c.x + (c.x / len) * 130, y: c.y + (c.y / len) * 130 };
+}
+
+// ---------------------------------------------------------------------------
+// Portrait focused-region clusters
+//
+// Selecting a part never rebuilds the map: the node stays at its world
+// position and the camera flies. Its associated content appears as a compact
+// cluster immediately outward of the node — a single close pill column for
+// most parts (the Phrase Bank reference state, panel 2), two columns only
+// for Part 5's twelve pairs and Part 8's eight reference cards. Short
+// connectors join the node edge to the nearest pills; no long branching
+// curves to distant pills. Part 1 is the exception: its eight steps are a
+// horizontal sequence (below), never a fan.
+// ---------------------------------------------------------------------------
+
+export const PORTRAIT_CLUSTER_PILL_H = 62;
+export const PORTRAIT_CLUSTER_GAP_X = 14;
+export const PORTRAIT_CLUSTER_GAP_Y = 12;
+const PORTRAIT_CLUSTER_PAD = 18;
+const PORTRAIT_CLUSTER_GAP = 36;
+
+/** Number of associated child nodes a part reveals in its focused region. */
+export function portraitChildCount(part: number): number {
+  switch (part) {
+    case 2:
+      return content.part2.principles.length;
+    case 3:
+      return content.part3.recipes.length + 1; // + reference table
+    case 4:
+      return content.part4.categories.length;
+    case 5:
+      return content.part5.pairs.length;
+    case 7:
+      return content.part7.drills.length;
+    case 8:
+      return content.part8.steps.length;
+    default:
+      return 0;
+  }
+}
+
+export interface PortraitClusterLayout {
+  cols: number;
+  rows: number;
+  pillW: number;
+  pillH: number;
+  gridW: number;
+  gridH: number;
+  containerW: number;
+  containerH: number;
+  containerCenter: WorldPoint;
+  /** 1 when the cluster sits to the right of the node, -1 to the left. */
+  side: 1 | -1;
+  /** Bounding box of node + container (what the focus camera must frame). */
+  spanCenter: WorldPoint;
+  spanW: number;
+  spanH: number;
+}
+
+export function portraitClusterLayout(part: number): PortraitClusterLayout | null {
+  const count = portraitChildCount(part);
+  const node = PORTRAIT_NODE_CENTERS[part];
+  if (count === 0 || !node) return null;
+  // Reference focused state (panel 2) is a single close column of pills
+  // beside the node. Only the two largest sets (Part 5's 12 pairs, Part 8's
+  // 8 reference cards) go two-column so the column stays frameable.
+  const cols = part === 5 || part === 8 ? 2 : 1;
+  const rows = Math.ceil(count / cols);
+  const pillW = cols === 1 ? 210 : 178;
+  const pillH = PORTRAIT_CLUSTER_PILL_H;
+  const gridW = cols * pillW + (cols - 1) * PORTRAIT_CLUSTER_GAP_X;
+  const gridH = rows * pillH + (rows - 1) * PORTRAIT_CLUSTER_GAP_Y;
+  const containerW = gridW + PORTRAIT_CLUSTER_PAD * 2;
+  const containerH = gridH + PORTRAIT_CLUSTER_PAD * 2;
+  const side: 1 | -1 = node.x >= 0 ? 1 : -1;
+  const containerCenter: WorldPoint = {
+    x: node.x + side * (PORTRAIT_NODE_W / 2 + PORTRAIT_CLUSTER_GAP + containerW / 2),
+    y: node.y,
+  };
+  const minX = Math.min(node.x - PORTRAIT_NODE_W / 2, containerCenter.x - containerW / 2);
+  const maxX = Math.max(node.x + PORTRAIT_NODE_W / 2, containerCenter.x + containerW / 2);
+  const minY = Math.min(node.y - PORTRAIT_NODE_H / 2, containerCenter.y - containerH / 2);
+  const maxY = Math.max(node.y + PORTRAIT_NODE_H / 2, containerCenter.y + containerH / 2);
+  return {
+    cols,
+    rows,
+    pillW,
+    pillH,
+    gridW,
+    gridH,
+    containerW,
+    containerH,
+    containerCenter,
+    side,
+    spanCenter: { x: (minX + maxX) / 2, y: (minY + maxY) / 2 },
+    spanW: maxX - minX,
+    spanH: maxY - minY,
+  };
+}
+
+/** Part 1's sequential step track on portrait: a straight horizontal row of
+ *  numbered circles between the Part 1 node and the hub ring, connected by
+ *  one continuous line — the desktop sequence, kept sequential. */
+export const PORTRAIT_SEQ_SPACING = 62;
+export const PORTRAIT_SEQ_RADIUS = 26;
+export function portraitPart1SequenceY(): number {
+  return PORTRAIT_NODE_CENTERS[1].y + PORTRAIT_NODE_H / 2 + 92;
+}
+
+export interface PortraitFocusSpan {
+  center: WorldPoint;
+  width: number;
+  height: number;
+}
+
+/** World span the portrait focus camera must frame for a part: node plus its
+ *  cluster (or, for Part 1, node plus the step sequence; for Part 6, the hub
+ *  ring). The node itself never moves — only the camera does. */
+export function portraitFocusSpan(part: number): PortraitFocusSpan {
+  if (part === 6) return { center: { x: 0, y: 0 }, width: 700, height: 700 };
+  const node = PORTRAIT_NODE_CENTERS[part];
+  if (part === 1) {
+    const top = node.y - PORTRAIT_NODE_H / 2;
+    const bottom = portraitPart1SequenceY() + 96;
+    return {
+      center: { x: node.x, y: (top + bottom) / 2 },
+      width: PORTRAIT_SEQ_SPACING * 7 + 120,
+      height: bottom - top,
+    };
+  }
+  const cluster = portraitClusterLayout(part);
+  if (cluster) {
+    return { center: cluster.spanCenter, width: cluster.spanW, height: cluster.spanH };
+  }
+  return { center: node, width: PORTRAIT_NODE_W, height: PORTRAIT_NODE_H };
+}
+
+/** Portrait focus ("fly to") camera for a part: fits the part's focus span
+ *  (node + associated cluster) inside the canvas with a small margin,
+ *  clamped to a sensible zoom band relative to the portrait home fit. */
+export function portraitPartFocusCamera(
+  part: number,
+  viewportW: number,
+  viewportH: number,
+  fitZoom: number,
+): { x: number; y: number; zoom: number } {
+  const span = portraitFocusSpan(part);
+  const availW = Math.max(200, viewportW - 32);
+  const availH = Math.max(200, viewportH - 32);
+  const fitZoomForSpan = Math.min(availW / span.width, availH / span.height);
+  const clamped = Math.max(fitZoom * 1.25, Math.min(fitZoom * 2.4, fitZoomForSpan));
+  // Width-driven spans underfill the tall canvas, which would strand the
+  // region mid-screen under a dead band below the header. Bias the framing
+  // upward (larger camera y = content renders higher) so focused regions
+  // anchor near the top like the reference, with the surplus space falling
+  // below the span. The hub (Part 6) stays centered.
+  const visibleH = viewportH / clamped;
+  const topMargin = (visibleH - span.height) / 2;
+  const yBias =
+    part === 6 ? 0 : Math.min(visibleH * 0.1, Math.max(0, topMargin - 40));
+  return { x: span.center.x, y: span.center.y + yBias, zoom: clamped };
 }
