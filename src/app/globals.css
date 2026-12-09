@@ -30,36 +30,36 @@
   --dur-slow: 450ms;
   --dur-btn: 180ms;
   --dur-icon: 220ms;
-  --dur-card: 450ms;
+  --dur-card: 300ms;
   --dur-card-exit: 340ms;
   --dur-sheet: 420ms;
   --dur-drawer: 320ms;
   --dur-conn: 600ms;
   --dur-ambient: 12s;
-  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
-  --ease-enter: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-standard: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-enter: cubic-bezier(0.25, 0.1, 0.25, 1);
   --ease-exit: cubic-bezier(0.4, 0, 1, 1);
-  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-editorial: cubic-bezier(0.25, 0.1, 0.25, 1);
   --ease-inout: cubic-bezier(0.45, 0, 0.2, 1);
-  --ease-sheet: cubic-bezier(0.2, 0.9, 0.25, 1);
+  --ease-sheet: cubic-bezier(0.25, 0.1, 0.25, 1);
 }
 
 [data-theme="dark"] {
-  --bg: #090b0d;
-  --bg-2: #101316;
+  --bg: #0a0d12;
+  --bg-2: #0f1319;
   --panel: #15191d;
   --panel-elev: #1d2227;
   --panel-glass: rgba(17, 20, 22, 0.88);
   --fg: #f1efe9;
   --fg-secondary: #a8aba8;
   --muted: #8a9095;
-  --gold: #d5a65a;
-  --gold-primary: #e6bd78;
-  --gold-secondary: #c49a5a;
-  --gold-muted: #8f7145;
+  --gold: #dda94e;
+  --gold-primary: #e9b95c;
+  --gold-secondary: #cd9f4e;
+  --gold-muted: #96794a;
   --gold-light: #f3d9aa;
-  --gold-dim: #9e7841;
-  --gold-bright: #e8c47e;
+  --gold-dim: #a87c3c;
+  --gold-bright: #eebd63;
   --gold-soft: rgba(213, 166, 90, 0.12);
   --line: rgba(213, 166, 90, 0.2);
   --line-strong: rgba(213, 166, 90, 0.52);
@@ -68,6 +68,13 @@
   /* Neutral (non-gold) hairlines for the reading panel + selected-card edge */
   --line-neutral: rgba(241, 239, 233, 0.09);
   --line-neutral-strong: rgba(241, 239, 233, 0.17);
+  /* Expanded-panel complementary surface family (midnight navy, subtle):
+     warm gold stays the identity/selection language on the canvas; the
+     reading panel lifts off it through a cool undertone, not a border. */
+  --panel-navy: #121922;
+  --panel-elev-navy: #1c2735;
+  --panel-edge-cool: rgba(122, 158, 196, 0.26);
+  --panel-marker-cyan: #93c4d8;
   --danger: #d97b6c;
   --danger-soft: rgba(217, 123, 108, 0.1);
   /* Semantic surface/text/border aliases (single theme layer) */
@@ -168,37 +175,57 @@
    selector carries the warm-gold gradient fill + hairline gold edge. */
 .pb-panel-scope .pb-row-btn {
   border: 1px solid transparent;
-  background: color-mix(in srgb, var(--panel-elev) 42%, transparent);
+  background: color-mix(in srgb, var(--panel-elev-navy) 55%, transparent);
   border-radius: 12px;
   padding: 12px 14px;
 }
 .pb-panel-scope .pb-row-btn:hover {
-  border-color: rgba(227, 189, 120, 0.45);
-  background: linear-gradient(90deg, rgba(196, 154, 90, 0.26), rgba(196, 154, 90, 0.08));
+  border-color: rgba(140, 180, 220, 0.4);
+  background: linear-gradient(90deg, rgba(96, 150, 190, 0.2), rgba(96, 150, 190, 0.06));
 }
 .pb-panel-scope .pb-opt {
   border-color: var(--line-neutral);
-  background: color-mix(in srgb, var(--panel-elev) 42%, transparent);
+  background: color-mix(in srgb, var(--panel-elev-navy) 55%, transparent);
   border-radius: 12px;
 }
 .pb-panel-scope .pb-opt[data-state="idle"]:hover {
-  border-color: rgba(227, 189, 120, 0.45);
-  background: linear-gradient(90deg, rgba(196, 154, 90, 0.26), rgba(196, 154, 90, 0.08));
+  border-color: rgba(140, 180, 220, 0.4);
+  background: linear-gradient(90deg, rgba(96, 150, 190, 0.2), rgba(96, 150, 190, 0.06));
 }
 .pb-panel-scope .pb-opt[data-state="correct"] {
-  border-color: rgba(227, 189, 120, 0.5);
-  background: linear-gradient(90deg, rgba(196, 154, 90, 0.26), rgba(196, 154, 90, 0.08));
+  border-color: rgba(140, 180, 220, 0.45);
+  background: linear-gradient(90deg, rgba(96, 150, 190, 0.2), rgba(96, 150, 190, 0.06));
 }
 .pb-panel-scope .pb-card {
   border-color: transparent;
-  background: color-mix(in srgb, var(--panel-elev) 48%, transparent);
+  background: color-mix(in srgb, var(--panel-elev-navy) 55%, transparent);
 }
 .pb-panel-scope .pb-card:hover {
-  border-color: rgba(227, 189, 120, 0.35);
+  border-color: rgba(140, 180, 220, 0.35);
 }
 .pb-panel-scope .pb-phrase-block {
   border-color: transparent;
   border-left-color: rgba(196, 154, 90, 0.55);
+}
+/* Panel chrome + markers: cool-tinted header/footer, cyan numbered markers,
+   cyan quote edge. Gold labels/badges/primary actions stay gold. */
+.pb-panel-scope > header,
+.pb-panel-scope > footer {
+  background-color: color-mix(in srgb, var(--panel-elev-navy) 42%, transparent);
+  border-color: var(--panel-edge-cool);
+}
+.pb-panel-scope .pb-badge {
+  border-color: rgba(111, 168, 189, 0.55);
+  color: var(--panel-marker-cyan);
+}
+.pb-panel-scope .pb-quote {
+  border-left-color: rgba(111, 168, 189, 0.55);
+}
+.pb-panel-scope .pb-turn-you {
+  background: color-mix(in srgb, var(--panel-elev-navy) 82%, transparent);
+}
+.pb-panel-scope .pb-turn-they {
+  background: color-mix(in srgb, var(--panel-elev-navy) 45%, transparent);
 }
 .pb-section {
   background: color-mix(in srgb, var(--bg) 32%, transparent);
@@ -458,8 +485,8 @@
   border-left-color: var(--gold);
 }
 @keyframes pb-rise {
-  from { opacity: 0; transform: translateY(4px); }
-  to { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 .pb-copy-btn {
   display: inline-flex;
@@ -534,33 +561,27 @@ body {
 @keyframes panel-slide-in {
   from {
     opacity: 0;
-    transform: translateX(16px);
   }
   to {
     opacity: 1;
-    transform: translateX(0);
   }
 }
 
 @keyframes sheet-slide-up {
   from {
     opacity: 0;
-    transform: translateY(28px);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
   }
 }
 
 @keyframes drawer-slide-in {
   from {
     opacity: 0;
-    transform: translateX(-20px);
   }
   to {
     opacity: 1;
-    transform: translateX(0);
   }
 }
 
@@ -576,11 +597,9 @@ body {
 @keyframes content-swap {
   from {
     opacity: 0.4;
-    transform: translateY(4px);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
   }
 }
 
@@ -616,16 +635,65 @@ body {
 @keyframes canvas-reveal {
   from {
     opacity: 0;
-    transform: scale(0.985);
   }
   to {
     opacity: 1;
-    transform: scale(1);
   }
 }
 
 .panel-enter {
-  animation: panel-slide-in var(--dur-card) var(--ease-enter) both;
+  animation: panel-slide-in 260ms var(--ease-standard) both;
+}
+
+/* First-entrance unfold reveal (one-shot on mount, staggered via inline
+   animation-delay): rings draw themselves, cards/hub/sidebar settle in with
+   a short rise + fade. Standard easing only — no scale, no overshoot, no
+   spring. Backwards fill keeps hover transforms working after the reveal. */
+@keyframes reveal-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes reveal-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes ring-draw {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.reveal-item {
+  animation: reveal-rise 560ms var(--ease-standard) backwards;
+}
+/* SVG groups reveal by opacity only: CSS transforms on SVG nodes interact
+   with their transform attributes/hover transitions and can pop at the end
+   of the animation. */
+.reveal-svg {
+  animation: reveal-fade 650ms var(--ease-standard) backwards;
+}
+.reveal-fade {
+  animation: reveal-fade 650ms var(--ease-standard) backwards;
+}
+.ring-draw {
+  stroke-dasharray: 100;
+  animation: ring-draw 950ms var(--ease-standard) backwards;
+}
+.stage-draw {
+  stroke-dasharray: 100;
+  animation: ring-draw 800ms var(--ease-standard) backwards;
 }
 
 /* xl inline panel width transitions: opening/closing must glide the canvas
@@ -645,6 +713,24 @@ body {
 
 .sheet-enter {
   animation: sheet-slide-up var(--dur-sheet) var(--ease-sheet) both;
+}
+
+/* Mobile detail sheet entrance: rises into place over the canvas (no
+ * overshoot/bounce — standard easing, short travel). */
+@keyframes sheet-rise {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.sheet-rise {
+  /* backwards fill only: after the entrance, the inline drag transform
+     must own the element (a forwards fill would override it forever). */
+  animation: sheet-rise var(--dur-sheet) var(--ease-sheet) backwards;
 }
 
 .drawer-enter {
@@ -699,16 +785,148 @@ g[data-node-id]:hover {
 }
 
 .canvas-reveal {
-  animation: canvas-reveal 640ms var(--ease-editorial) both;
+  animation: canvas-reveal 300ms var(--ease-standard) both;
 }
 
+/* Ambient life (always-on, very subtle, in-place only — no zoom/scale):
+   the orbit dash creeps around the ring, connector dashes drift slowly,
+   and the selected card's warm wash breathes. All composited
+   opacity/transform/dashoffset motion; paused when the tab is hidden or
+   reduced-motion is preferred. */
 .orbit-spin {
   transform-origin: 0px 0px;
-  animation: subtle-ring-spin 140s linear infinite;
+  animation: subtle-ring-spin 180s linear infinite;
+}
+@keyframes dash-drift {
+  to {
+    stroke-dashoffset: -14;
+  }
+}
+.conn-drift {
+  animation: dash-drift 26s linear infinite;
+}
+@keyframes glow-breathe {
+  0%,
+  100% {
+    opacity: 0.82;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+.glow-breathe {
+  animation: glow-breathe 6s ease-in-out infinite;
+}
+/* Traveling border light: a soft highlight segment slowly moves along the
+   selected card's edge. Dashoffset-only motion, selected cards only. */
+@keyframes border-travel {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.border-travel {
+  stroke-dasharray: 16 84;
+  animation: border-travel 16s linear infinite;
+}
+/* Stage-track light drift (period-matched so the loop is seamless). */
+@keyframes dash-drift-wide {
+  to {
+    stroke-dashoffset: -21;
+  }
+}
+.stage-drift {
+  animation: dash-drift-wide 40s linear infinite;
+}
+/* Panel edge sheen: a faint cool highlight slowly sweeps the panel's
+   1px edge (masked conic border layer). */
+@property --panel-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+@keyframes panel-sheen {
+  to {
+    --panel-angle: 360deg;
+  }
+}
+.panel-sheen {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-panel);
+  padding: 1px;
+  background: conic-gradient(
+    from var(--panel-angle),
+    transparent 0deg,
+    rgba(150, 190, 230, 0.28) 35deg,
+    transparent 85deg,
+    transparent 180deg,
+    rgba(150, 190, 230, 0.1) 225deg,
+    transparent 270deg
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: panel-sheen 14s linear infinite;
+  pointer-events: none;
+}
+/* Panel interior flare: a soft light source travels the panel's edge path,
+   its glow falling off across the surface near it. */
+@property --panel-fx {
+  syntax: "<percentage>";
+  initial-value: 0%;
+  inherits: false;
+}
+@property --panel-fy {
+  syntax: "<percentage>";
+  initial-value: 0%;
+  inherits: false;
+}
+@keyframes panel-flare-move {
+  0% {
+    --panel-fx: 0%;
+    --panel-fy: 0%;
+  }
+  25% {
+    --panel-fx: 100%;
+    --panel-fy: 0%;
+  }
+  50% {
+    --panel-fx: 100%;
+    --panel-fy: 100%;
+  }
+  75% {
+    --panel-fx: 0%;
+    --panel-fy: 100%;
+  }
+  100% {
+    --panel-fx: 0%;
+    --panel-fy: 0%;
+  }
+}
+.panel-flare {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-panel);
+  background: radial-gradient(
+    460px circle at var(--panel-fx) var(--panel-fy),
+    rgba(150, 190, 230, 0.13),
+    transparent 70%
+  );
+  animation: panel-flare-move 18s linear infinite;
+  pointer-events: none;
 }
 
 .tab-hidden .orbit-spin,
-.tab-hidden .ambient-breath {
+.tab-hidden .ambient-breath,
+.tab-hidden .conn-drift,
+.tab-hidden .glow-breathe,
+.tab-hidden .border-travel,
+.tab-hidden .stage-drift,
+.tab-hidden .panel-flare,
+.tab-hidden .panel-sheen {
   animation-play-state: paused !important;
 }
 
@@ -717,14 +935,28 @@ g[data-node-id]:hover {
   .panel-grow,
   .panel-shrink,
   .sheet-enter,
+  .sheet-rise,
   .drawer-enter,
   .backdrop-enter,
   .content-swap,
   .conn-draw,
   .ambient-breath,
   .canvas-reveal,
+  .reveal-item,
+  .reveal-svg,
+  .reveal-fade,
+  .ring-draw,
+  .stage-draw,
+  .conn-drift,
+  .glow-breathe,
+  .border-travel,
+  .stage-drift,
   .orbit-spin {
     animation: none !important;
+  }
+  .panel-sheen,
+  .panel-flare {
+    display: none;
   }
   *,
   *::before,
