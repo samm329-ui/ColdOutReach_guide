@@ -17,7 +17,7 @@ export default function TopBar({
   onToggleTabletNav,
 }: TopBarProps) {
   return (
-    <header className="relative z-30 flex h-[var(--topbar-h)] shrink-0 items-center justify-between gap-3 border-b border-[rgba(241,239,233,0.05)] bg-[var(--bg-2)]/55 px-4 shadow-[0_6px_20px_rgba(0,0,0,0.12)] backdrop-blur-lg">
+    <header className="reveal-item relative z-30 flex h-[var(--topbar-h)] shrink-0 items-center justify-between gap-3 border-b border-[rgba(241,239,233,0.05)] bg-[var(--bg-2)]/55 px-4 shadow-[0_6px_20px_rgba(0,0,0,0.12)] backdrop-blur-lg">
       {/* Tablet/Mobile brand & menu trigger (hidden on lg where sidebar holds identity) */}
       <div className="flex min-w-0 items-center gap-2 lg:hidden">
         <button
@@ -76,8 +76,11 @@ export default function TopBar({
         >
           <SearchIcon size={14} className="shrink-0 text-[var(--gold)]" />
           <span className="hidden sm:inline">Search</span>
-          <kbd className="hidden h-[18px] shrink-0 select-none items-center overflow-hidden rounded border border-[var(--line)] bg-[var(--bg)]/60 px-1.5 font-mono-tech text-[10px] leading-none text-[var(--muted)] xl:inline-flex">
-            ⌘K
+          <kbd className="hidden h-[18px] shrink-0 select-none items-center gap-1 overflow-hidden rounded border border-[var(--line)] bg-[var(--bg)]/60 px-1.5 font-mono-tech text-[10px] leading-none text-[var(--muted)] xl:inline-flex">
+            <span aria-hidden="true" className="font-sans text-[11px] leading-none">
+              ⌘
+            </span>
+            <span aria-hidden="true">K</span>
           </kbd>
         </button>
 
