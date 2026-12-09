@@ -29,10 +29,10 @@ npm run build
 
 ## Content source
 
-The source of truth is the Markdown manual in this folder:
+The source of truth is the Markdown manual in `docs/`:
 
 ```
-Cold Calling Playbook — Sales Team Training Manual.md
+docs/Cold Calling Playbook — Sales Team Training Manual.md
 ```
 
 Regenerate the app content file after any manual edit:
