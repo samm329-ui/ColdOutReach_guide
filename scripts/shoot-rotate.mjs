@@ -65,7 +65,7 @@ const out = await evalJs(`(async () => {
 })()`);
 console.log("rotation:", out);
 const shot = await send("Page.captureScreenshot", { format: "png" });
-fs.mkdirSync("artifacts/screenshots/after13", { recursive: true });
-fs.writeFileSync("artifacts/screenshots/after13/desktop-1440-wheel-rotated.png", Buffer.from(shot.data, "base64"));
+fs.mkdirSync("artifacts/screenshots/after20", { recursive: true });
+fs.writeFileSync("artifacts/screenshots/after20/desktop-1440-wheel-rotated.png", Buffer.from(shot.data, "base64"));
 console.log("shot saved");
 ws.close();
