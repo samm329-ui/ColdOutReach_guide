@@ -26,7 +26,7 @@ export function SidebarContent({
   return (
     <div className="flex h-full flex-col bg-[var(--bg-2)]/62 text-[var(--fg)] backdrop-blur-lg">
       {/* Application Identity */}
-      <div className="shrink-0 border-b border-[var(--line)] px-5 pb-4 pt-5">
+      <div className="reveal-item shrink-0 border-b border-[var(--line)] px-5 pb-4 pt-5">
         <button
           type="button"
           onClick={onSelectOverview}
@@ -53,7 +53,8 @@ export function SidebarContent({
           type="button"
           onClick={onSelectOverview}
           aria-current={isOverviewActive ? "page" : undefined}
-          className={`group relative flex min-h-[52px] w-full items-center gap-3 rounded-[10px] border px-3 py-2.5 text-left transition-all hover:translate-x-[2px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold)] ${
+          style={{ animationDelay: "70ms" }}
+          className={`reveal-item group relative flex min-h-[52px] w-full items-center gap-3 rounded-[10px] border px-3 py-2.5 text-left transition-all hover:translate-x-[2px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold)] ${
             isOverviewActive
               ? "border-transparent bg-[var(--panel-elev)] shadow-[0_2px_12px_rgba(0,0,0,0.25)]"
               : "border-transparent bg-[var(--panel)]/45 hover:bg-[var(--panel)]"
@@ -111,7 +112,7 @@ export function SidebarContent({
             const layout = SECTION_LAYOUTS[p];
             const isActive = activePart === p;
             return (
-              <li key={p}>
+              <li key={p} className="reveal-item" style={{ animationDelay: `${120 + p * 55}ms` }}>
                 <button
                   type="button"
                   onClick={() => onSelectPart(p)}
