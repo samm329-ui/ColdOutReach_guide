@@ -9,10 +9,13 @@ import {
   crossArcPath,
   hubArcControlPoint,
   polarToWorld,
+  portraitNodeInnerAnchor,
   ringArcPath,
   RADIAL,
   SECTION_LAYOUTS,
+  type MapLayoutMode,
   type ViewMode,
+  type WorldPoint,
 } from "@/lib/geometry";
 import { GRAPH } from "@/lib/relationships";
 import {
@@ -42,6 +45,9 @@ interface KnowledgeCanvasProps {
   onViewportResize: (w: number, h: number) => void;
   onSelectNode: (id: string) => void;
   onResetFit: () => void;
+  /** Portrait phones rearrange the part nodes radially (same world, same
+   *  camera); desktop/tablet keep the wide composition. Default "wide". */
+  layoutMode?: MapLayoutMode;
 }
 
 const WAVEFORM_HEIGHTS = [6, 11, 16, 9, 20, 13, 22, 14, 18, 10, 7];
@@ -60,7 +66,24 @@ export default function KnowledgeCanvas({
   onViewportResize,
   onSelectNode,
   onResetFit,
+  layoutMode = "wide",
 }: KnowledgeCanvasProps) {
+  const isPortrait = layoutMode === "portrait";
+  // Attachment point for a part's connection arcs: the desktop card edge
+  // (unchanged values on wide) or the portrait node's inner edge. Nodes and
+  // paths share this one anchor per part in every camera state.
+  const partAnchor = React.useCallback(
+    (part: number): WorldPoint | null => {
+      if (isPortrait) return part === 6 ? null : portraitNodeInnerAnchor(part);
+      const card = SECTION_LAYOUTS[part]?.card;
+      if (!card) return null;
+      if (part === 8) return { x: card.cx - card.w / 2, y: card.cy - 20 };
+      return card.cx > 0
+        ? { x: card.cx - card.w / 2, y: card.cy }
+        : { x: card.cx + card.w / 2, y: card.cy };
+    },
+    [isPortrait],
+  );
   const containerRef = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState({ w: 1100, h: 760 });
   const [hoverId, setHoverId] = useState<string | null>(null);
@@ -224,9 +247,11 @@ export default function KnowledgeCanvas({
       ps.moved = false;
       // Grabbing the wheel (near the hub ring) spins it; grabbing open
       // canvas pans. Hub-centre dead zone keeps plain hub clicks clean.
+      // Touch pointers always pan (mobile gesture spec: one-finger drag =
+      // pan) — wheel-spin stays a mouse/pen desktop interaction.
       const w = toWorldPoint(e.clientX, e.clientY);
       const r = w ? Math.hypot(w.x, w.y) : 0;
-      if (w && r > 40 && r <= 340) {
+      if (e.pointerType !== "touch" && w && r > 40 && r <= 340) {
         ps.mode = "rotate";
         ps.wheelLastAngle = angleOfPoint(w.x, w.y);
         ps.wheelVel = 0;
@@ -402,7 +427,6 @@ export default function KnowledgeCanvas({
 
   const activeCallNum = hoverCallNum ?? selectedCallNum;
   const focusId = hoverId ?? selectedId;
-
   const activeCallGeo = activeCallNum ? CALL_GEO_BY_NUM.get(activeCallNum) : null;
   // Selection draws in with the connection animation; hover is a static
   // preview (opacity transition only) that never restarts a draw.
@@ -411,6 +435,105 @@ export default function KnowledgeCanvas({
   const hubArcCtrl = activeCallGeo
     ? hubArcControlPoint(activeCallGeo.angle, RADIAL.hubRadius + 23)
     : null;
+
+  // Autoplay (idle only): every connecting line appears ONE BY ONE in turn
+  // — each call's hub spoke, cross-arcs and inner chords, in sequence —
+  // draw in, hold briefly, fade, move to the next. The moment the user
+  // hovers or selects anything, autoplay stops and lines behave exactly
+  // as before (that element's connections only).
+  type AutoStep =
+    | { key: string; kind: "spoke"; geo: (typeof CALL_GEOMETRIES)[number] }
+    | { key: string; kind: "arc"; fromX: number; fromY: number; geo: (typeof CALL_GEOMETRIES)[number] }
+    | { key: string; kind: "arcD"; d: string }
+    | { key: string; kind: "chord"; a: number; b: number };
+  const autoSteps = useMemo<AutoStep[]>(() => {
+    const steps: AutoStep[] = [];
+    const a2 = partAnchor(2)!;
+    const a3 = partAnchor(3)!;
+    const a4 = partAnchor(4)!;
+    for (const cg of CALL_GEOMETRIES) {
+      steps.push({ key: `auto-spoke-${cg.num}`, kind: "spoke", geo: cg });
+      if ((GRAPH.callToPrinciples.get(cg.num) ?? []).length > 0)
+        steps.push({ key: `auto-p2-${cg.num}`, kind: "arc", fromX: a2.x, fromY: a2.y, geo: cg });
+      if ((GRAPH.callToRecipes.get(cg.num) ?? []).length > 0)
+        steps.push({ key: `auto-p3-${cg.num}`, kind: "arc", fromX: a3.x, fromY: a3.y, geo: cg });
+      if ((GRAPH.callToCategories.get(cg.num) ?? []).length > 0)
+        steps.push({ key: `auto-p4-${cg.num}`, kind: "arc", fromX: a4.x, fromY: a4.y, geo: cg });
+      for (const ch of innerChords)
+        if (ch.a === cg.num) steps.push({ key: `auto-chord-${ch.a}-${ch.b}`, kind: "chord", a: ch.a, b: ch.b });
+    }
+    const from8 = partAnchor(8)!;
+    const to8 = { x: 280, y: -378 };
+    const cc8 = crossArcControlPoint(from8, to8);
+    steps.push({ key: "auto-p8-p1", kind: "arcD", d: `M ${from8.x} ${from8.y} Q ${cc8.x} ${cc8.y} ${to8.x} ${to8.y}` });
+    return steps;
+  }, [innerChords, partAnchor]);
+  const [autoIdx, setAutoIdx] = useState(0);
+  const [autoFade, setAutoFade] = useState(false);
+  const autoStep = autoSteps.length ? autoSteps[autoIdx % autoSteps.length] : null;
+  const idleRef = useRef({ hover: false, selected: false });
+  useEffect(() => {
+    // Portrait focused-region state has no selectedId yet (the sheet opens
+    // only on "Open"), so it must also count as non-idle — otherwise the
+    // idle autoplay would fade the focused part's connection arcs.
+    const focusedRegion = isPortrait && activePart !== null;
+    idleRef.current = {
+      hover: hoverId !== null,
+      selected: selectedId !== null || focusedRegion,
+    };
+    if (hoverId !== null || selectedId !== null || focusedRegion)
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setAutoFade(true);
+  }, [hoverId, selectedId, activePart, isPortrait]);
+  useEffect(() => {
+    if (reducedMotion) return;
+    let alive = true;
+    let t1: number | undefined;
+    let t2: number | undefined;
+    let t3: number | undefined;
+    const cycle = () => {
+      if (!alive) return;
+      if (idleRef.current.hover || idleRef.current.selected || document.hidden) {
+        t1 = window.setTimeout(cycle, 1200);
+        return;
+      }
+      setAutoFade(false);
+      t2 = window.setTimeout(() => {
+        if (!alive) return;
+        setAutoFade(true);
+        t3 = window.setTimeout(() => {
+          if (!alive) return;
+          setAutoIdx((i) => i + 1);
+          t1 = window.setTimeout(cycle, 60);
+        }, 420);
+      }, 1250);
+    };
+    t1 = window.setTimeout(cycle, 2400);
+    return () => {
+      alive = false;
+      window.clearTimeout(t1);
+      window.clearTimeout(t2);
+      window.clearTimeout(t3);
+    };
+  }, [reducedMotion]);
+
+  // Autoplay card glow: the six cards surrounding the ring take turns
+  // glowing/lifting slightly (same treatment as hover), in ring order,
+  // only while idle — pauses instantly on any hover/selection.
+  const AUTO_CARD_ORDER = [2, 8, 3, 4, 5, 7] as const;
+  const [autoCardIdx, setAutoCardIdx] = useState(0);
+  useEffect(() => {
+    if (reducedMotion) return;
+    const iv = window.setInterval(() => {
+      if (idleRef.current.hover || idleRef.current.selected || document.hidden) return;
+      setAutoCardIdx((i) => i + 1);
+    }, 2800);
+    return () => window.clearInterval(iv);
+  }, [reducedMotion]);
+  const autoPart =
+    hoverId !== null || selectedId !== null || reducedMotion
+      ? null
+      : AUTO_CARD_ORDER[autoCardIdx % AUTO_CARD_ORDER.length];
 
   // Cross-part connection curves for Connections mode or active selection
   const contextualArcs = useMemo(() => {
@@ -433,7 +556,8 @@ export default function KnowledgeCanvas({
         key,
         d: crossArcPath({ x: fromX, y: fromY }, endPt, endAngle),
         highlight,
-        fromSelection: highlight && activeFromSelection,
+        fromSelection:
+          highlight && (activeFromSelection || (!activeCallGeo && !focusId && autoStep !== null)),
       });
     };
 
@@ -442,54 +566,100 @@ export default function KnowledgeCanvas({
       const cats = GRAPH.callToCategories.get(activeCallGeo.num) ?? [];
       const principles = GRAPH.callToPrinciples.get(activeCallGeo.num) ?? [];
 
-      if (principles.length > 0 && SECTION_LAYOUTS[2].card) {
-        const c = SECTION_LAYOUTS[2].card;
-        addArc(c.cx + c.w / 2, c.cy, activeCallGeo, `arc-p2-${activeCallGeo.num}`, true);
+      const a2 = partAnchor(2);
+      const a3 = partAnchor(3);
+      const a4 = partAnchor(4);
+      if (principles.length > 0 && a2) {
+        addArc(a2.x, a2.y, activeCallGeo, `arc-p2-${activeCallGeo.num}`, true);
       }
-      if (recipes.length > 0 && SECTION_LAYOUTS[3].card) {
-        const c = SECTION_LAYOUTS[3].card;
-        addArc(c.cx + c.w / 2, c.cy, activeCallGeo, `arc-p3-${activeCallGeo.num}`, true);
+      if (recipes.length > 0 && a3) {
+        addArc(a3.x, a3.y, activeCallGeo, `arc-p3-${activeCallGeo.num}`, true);
       }
-      if (cats.length > 0 && SECTION_LAYOUTS[4].card) {
-        const c = SECTION_LAYOUTS[4].card;
-        addArc(c.cx - c.w / 2, c.cy, activeCallGeo, `arc-p4-${activeCallGeo.num}`, true);
+      if (cats.length > 0 && a4) {
+        addArc(a4.x, a4.y, activeCallGeo, `arc-p4-${activeCallGeo.num}`, true);
       }
-    } else if (focusId?.startsWith("recipe") && SECTION_LAYOUTS[3].card) {
+    } else if (focusId?.startsWith("recipe") && partAnchor(3)) {
       const code = focusId.replace("recipe", "");
       const nums = GRAPH.recipeToCalls.get(code) ?? [];
-      const c = SECTION_LAYOUTS[3].card;
+      const a = partAnchor(3)!;
       for (const n of nums) {
         const cg = CALL_GEO_BY_NUM.get(n);
-        if (cg) addArc(c.cx + c.w / 2, c.cy, cg, `arc-r-${code}-${n}`, true);
+        if (cg) addArc(a.x, a.y, cg, `arc-r-${code}-${n}`, true);
       }
-    } else if (focusId?.startsWith("principle") && SECTION_LAYOUTS[2].card) {
+    } else if (focusId?.startsWith("principle") && partAnchor(2)) {
       const pNum = Number(focusId.replace("principle", ""));
       const nums = GRAPH.principleToCalls.get(pNum) ?? [];
-      const c = SECTION_LAYOUTS[2].card;
+      const a = partAnchor(2)!;
       for (const n of nums) {
         const cg = CALL_GEO_BY_NUM.get(n);
-        if (cg) addArc(c.cx + c.w / 2, c.cy, cg, `arc-pr-${pNum}-${n}`, true);
+        if (cg) addArc(a.x, a.y, cg, `arc-pr-${pNum}-${n}`, true);
       }
-    } else if (focusId?.startsWith("cat") && SECTION_LAYOUTS[4].card) {
+    } else if (focusId?.startsWith("cat") && partAnchor(4)) {
       const cNum = Number(focusId.replace("cat", ""));
       const nums = (GRAPH.categoryToCalls.get(cNum) ?? []).slice(0, 8);
-      const c = SECTION_LAYOUTS[4].card;
+      const a = partAnchor(4)!;
       for (const n of nums) {
         const cg = CALL_GEO_BY_NUM.get(n);
-        if (cg) addArc(c.cx - c.w / 2, c.cy, cg, `arc-cat-${cNum}-${n}`, true);
+        if (cg) addArc(a.x, a.y, cg, `arc-cat-${cNum}-${n}`, true);
       }
-    } else if (viewMode === "connections") {
-      // Show curated representative cross-part connections in Connections View without visual clutter
-      for (const [code, nums] of GRAPH.recipeToCalls.entries()) {
-        const c = SECTION_LAYOUTS[3].card!;
-        for (const n of nums.slice(0, 2)) {
+    } else if (
+      isPortrait &&
+      !focusId &&
+      activePart !== null &&
+      (activePart === 2 || activePart === 3 || activePart === 4) &&
+      (viewMode === "region" || viewMode === "drills" || viewMode === "connections")
+    ) {
+      // Portrait focused region (State B): the active part's own cross-part
+      // arcs to its linked calls, anchored on the compact node's inner edge.
+      // Subtle while focused; the Connections toggle raises them to full
+      // highlight. Desktop wide mode is unchanged (no arc draw here).
+      const anchor = partAnchor(activePart);
+      if (anchor) {
+        const linked = new Set<number>();
+        if (activePart === 2) {
+          for (const nums of GRAPH.principleToCalls.values())
+            for (const n of nums) linked.add(n);
+        } else if (activePart === 3) {
+          for (const nums of GRAPH.recipeToCalls.values())
+            for (const n of nums) linked.add(n);
+        } else {
+          for (const nums of GRAPH.categoryToCalls.values())
+            for (const n of nums.slice(0, 3)) linked.add(n);
+        }
+        const bright = viewMode === "connections";
+        for (const n of [...linked].sort((x, y) => x - y).slice(0, 14)) {
           const cg = CALL_GEO_BY_NUM.get(n);
-          if (cg) addArc(c.cx + c.w / 2, c.cy, cg, `conn-r-${code}-${n}`, false);
+          if (!cg) continue;
+          const before = arcs.length;
+          addArc(anchor.x, anchor.y, cg, `parcf-${activePart}-${n}`, bright);
+          if (arcs.length > before && !bright) {
+            arcs[before] = { ...arcs[before], highlight: false, fromSelection: false };
+          }
         }
       }
-      if (SECTION_LAYOUTS[8].card) {
-        const c8 = SECTION_LAYOUTS[8].card;
-        const from = { x: c8.cx - c8.w / 2, y: c8.cy - 20 };
+    } else if (autoStep?.kind === "arc") {
+      // Idle autoplay: this step's single cross-arc, then the next.
+      addArc(autoStep.fromX, autoStep.fromY, autoStep.geo, `autoplay-${autoIdx}-${autoStep.key}`, true);
+    } else if (autoStep?.kind === "arcD") {
+      arcs.push({
+        key: `autoplay-${autoIdx}-${autoStep.key}`,
+        d: autoStep.d,
+        highlight: true,
+        fromSelection: true,
+      });
+    } else if (viewMode === "connections") {
+      // Show curated representative cross-part connections in Connections View without visual clutter
+      const a3 = partAnchor(3);
+      if (a3) {
+        for (const [code, nums] of GRAPH.recipeToCalls.entries()) {
+          for (const n of nums.slice(0, 2)) {
+            const cg = CALL_GEO_BY_NUM.get(n);
+            if (cg) addArc(a3.x, a3.y, cg, `conn-r-${code}-${n}`, false);
+          }
+        }
+      }
+      const from = partAnchor(8);
+      if (from) {
         const to = { x: 280, y: -378 };
         const cc = crossArcControlPoint(from, to);
         arcs.push({
@@ -502,7 +672,7 @@ export default function KnowledgeCanvas({
     }
 
     return arcs;
-  }, [activeCallGeo, activeFromSelection, focusId, viewMode, wheelRot]);
+  }, [activeCallGeo, activeFromSelection, focusId, viewMode, wheelRot, autoStep, autoIdx, activePart, isPortrait, partAnchor]);
 
   const hoverLabelText = useMemo(() => {
     if (!hoverId) return null;
@@ -603,8 +773,14 @@ export default function KnowledgeCanvas({
             <stop offset="55%" stopColor="var(--bg-2)" stopOpacity="0.22" />
             <stop offset="100%" stopColor="var(--bg)" stopOpacity="0.95" />
           </radialGradient>
+          <radialGradient id="coolHaze" cx="80%" cy="16%" r="78%">
+            <stop offset="0%" stopColor="#466ea0" stopOpacity="0.16" />
+            <stop offset="45%" stopColor="#2a4a6b" stopOpacity="0.07" />
+            <stop offset="75%" stopColor="#2a4a6b" stopOpacity="0" />
+          </radialGradient>
         </defs>
         <rect x="0" y="0" width="100" height="100" fill="url(#canvasVignette)" />
+        <rect x="0" y="0" width="100" height="100" fill="url(#coolHaze)" />
         {/* Delicate upper constellation lines */}
         <g className="constellation-lines" stroke="var(--gold)" strokeOpacity="0.09" strokeWidth="0.12">
           <line x1="2" y1="6" x2="14" y2="14" />
@@ -622,7 +798,7 @@ export default function KnowledgeCanvas({
 
       {/* Main Interactive World SVG (Single Coordinate System) */}
       <svg
-        className="canvas-reveal relative z-10 h-full w-full cursor-grab active:cursor-grabbing"
+        className="relative z-10 h-full w-full cursor-grab active:cursor-grabbing"
         viewBox={`0 0 ${size.w} ${size.h}`}
         role="img"
         aria-label="Cold Calling Playbook Radial Knowledge Canvas"
@@ -649,6 +825,12 @@ export default function KnowledgeCanvas({
           <radialGradient id="cardWash" cx="50%" cy="0%" r="85%">
             <stop offset="0%" style={{ stopColor: "var(--gold)" }} stopOpacity="0.26" />
             <stop offset="60%" style={{ stopColor: "var(--gold)" }} stopOpacity="0.09" />
+            <stop offset="100%" stopColor="var(--gold)" stopOpacity="0" />
+          </radialGradient>
+          <radialGradient id="flareGrad" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stopColor="#f3d9aa" stopOpacity="0.5" />
+            <stop offset="25%" stopColor="var(--gold)" stopOpacity="0.26" />
+            <stop offset="60%" stopColor="var(--gold)" stopOpacity="0.08" />
             <stop offset="100%" stopColor="var(--gold)" stopOpacity="0" />
           </radialGradient>
         </defs>
@@ -683,8 +865,10 @@ export default function KnowledgeCanvas({
             r={RADIAL.outerRing}
             fill="none"
             stroke="var(--gold)"
-            strokeOpacity={0.26}
-            strokeWidth={1}
+            strokeOpacity={isPortrait ? 0.42 : 0.26}
+            strokeWidth={isPortrait ? 2 : 1}
+            pathLength={100}
+            className="ring-draw"
           />
           <g className={reducedMotion ? "" : "orbit-spin"} pointerEvents="none">
             <circle
@@ -743,12 +927,33 @@ export default function KnowledgeCanvas({
             );
           })}
 
-          {/* LAYER 3: Inner Network Chord Paths (Progressive Disclosure) */}
+          {/* LAYER 3: Inner Network Chord Paths (Progressive Disclosure).
+              Portrait at low zoom reduces secondary density further; detail
+              returns as the user zooms in (see also call labels below). */}
           <g pointerEvents="none">
             {innerChords.map((ch) => {
               const isLinked =
-                activeCallNum !== null && (ch.a === activeCallNum || ch.b === activeCallNum);
-              const opacity = activeCallNum !== null ? (isLinked ? 0.62 : 0.04) : viewMode === "connections" ? 0.28 : 0.13;
+                activeCallNum !== null
+                  ? ch.a === activeCallNum || ch.b === activeCallNum
+                  : autoStep?.kind === "chord"
+                    ? ch.a === autoStep.a && ch.b === autoStep.b
+                    : false;
+              const portraitLowZoom =
+                isPortrait && camera.zoom < fitZoom * 1.5 && activeCallNum === null;
+              const opacity =
+                (activeCallNum !== null
+                  ? isLinked
+                    ? 0.62
+                    : 0.04
+                  : autoStep?.kind === "chord"
+                    ? isLinked
+                      ? autoFade
+                        ? 0.13
+                        : 0.62
+                      : 0.13
+                    : viewMode === "connections"
+                      ? 0.28
+                      : 0.13) * (portraitLowZoom ? 0.45 : 1);
               return (
                 <path
                   key={ch.key}
@@ -764,8 +969,15 @@ export default function KnowledgeCanvas({
 
           </g>
 
-          {/* Cross-part Contextual Connection Arcs (endpoints follow wheelRot) */}
-          <g pointerEvents="none">
+          {/* Cross-part Contextual Connection Arcs (endpoints follow wheelRot).
+              Autoplay arcs fade via group opacity; selected arcs stay lit. */}
+          <g
+            pointerEvents="none"
+            style={{
+              opacity: focusId || (isPortrait && activePart !== null) ? 1 : autoFade ? 0 : 1,
+              transition: "opacity 400ms ease",
+            }}
+          >
             {contextualArcs.map((arc) => (
               <path
                 key={arc.key}
@@ -794,8 +1006,11 @@ export default function KnowledgeCanvas({
             r={RADIAL.mainRing}
             fill="none"
             stroke="var(--gold)"
-            strokeOpacity={0.5}
-            strokeWidth={1.4}
+            strokeOpacity={isPortrait ? 0.68 : 0.5}
+            strokeWidth={isPortrait ? 2.4 : 1.4}
+            pathLength={100}
+            className="ring-draw"
+            style={{ animationDelay: "150ms" }}
           />
           <circle
             cx={0}
@@ -808,7 +1023,7 @@ export default function KnowledgeCanvas({
           />
 
           {/* LAYER 5: 33 Radial Data Histogram Bar Clusters */}
-          <g pointerEvents="none">
+          <g pointerEvents="none" className="reveal-fade" style={{ animationDelay: "250ms" }}>
             {CALL_GEOMETRIES.map((cg) => {
               const isSel = activeCallNum === cg.num;
               const isDim = !isSel && (activeCallNum !== null || selectedId !== null);
@@ -860,6 +1075,25 @@ export default function KnowledgeCanvas({
             />
           )}
 
+          {/* Autoplay spoke step (idle only, one line at a time) */}
+          {autoStep?.kind === "spoke" && !activeCallGeo && (
+            <path
+              key={`auto-hub-${autoIdx}-${autoStep.geo.num}`}
+              d={`M 0 0 Q ${hubArcControlPoint(autoStep.geo.angle, RADIAL.hubRadius + 23).x} ${hubArcControlPoint(autoStep.geo.angle, RADIAL.hubRadius + 23).y} ${autoStep.geo.ringPoint.x} ${autoStep.geo.ringPoint.y}`}
+              fill="none"
+              pathLength={100}
+              className="conn-draw"
+              stroke="var(--gold-bright)"
+              strokeOpacity={0.75}
+              strokeWidth={1.2}
+              style={{
+                opacity: autoFade ? 0 : 1,
+                transition: "opacity 400ms ease",
+              }}
+              pointerEvents="none"
+            />
+          )}
+
           {/* LAYER 6: 33 Call Markers & Identifiers */}
           {CALL_GEOMETRIES.map((cg) => {
             const id = `call${cg.num}`;
@@ -887,7 +1121,8 @@ export default function KnowledgeCanvas({
                 }}
                 onMouseEnter={() => setHoverId(id)}
                 onMouseLeave={() => setHoverId(null)}
-                className="cursor-pointer outline-none"
+                className="reveal-fade cursor-pointer outline-none"
+                style={{ animationDelay: `${200 + cg.num * 14}ms` }}
               >
                 {/* Invisible hit wedge covering bar, dot & label */}
                 <line
@@ -939,19 +1174,24 @@ export default function KnowledgeCanvas({
                     strokeWidth={1.6}
                   />
                 )}
-                <text
-                  x={cg.labelPoint.x}
-                  y={cg.labelPoint.y + 3.5}
-                  transform={`rotate(${((-wheelRot * 180) / Math.PI).toFixed(3)} ${cg.labelPoint.x} ${cg.labelPoint.y})`}
-                  textAnchor="middle"
-                  className="font-mono-tech"
-                  fontSize={isActive ? 12.5 : 11.5}
-                  fontWeight={isActive ? 700 : 600}
-                  fill={isActive ? "var(--gold-bright)" : "var(--fg)"}
-                  fillOpacity={activeCallNum !== null && !isActive ? 0.68 : 0.94}
-                >
-                  {cg.code}
-                </text>
+                {/* Portrait phones hide call codes at overview zoom (they
+                    would render at ~3px); they return when zoomed in or
+                    when the call is active. Desktop always shows them. */}
+                {!(isPortrait && !isActive && camera.zoom < fitZoom * 1.7) && (
+                  <text
+                    x={cg.labelPoint.x}
+                    y={cg.labelPoint.y + 3.5}
+                    transform={`rotate(${((-wheelRot * 180) / Math.PI).toFixed(3)} ${cg.labelPoint.x} ${cg.labelPoint.y})`}
+                    textAnchor="middle"
+                    className="font-mono-tech"
+                    fontSize={isActive ? 12.5 : 11.5}
+                    fontWeight={isActive ? 700 : 600}
+                    fill={isActive ? "var(--gold-bright)" : "var(--fg)"}
+                    fillOpacity={activeCallNum !== null && !isActive ? 0.68 : 0.94}
+                  >
+                    {cg.code}
+                  </text>
+                )}
               </g>
             );
           })}
@@ -977,8 +1217,14 @@ export default function KnowledgeCanvas({
             }}
             onMouseEnter={() => setHoverId("callInfo")}
             onMouseLeave={() => setHoverId(null)}
-            className="cursor-pointer outline-none"
+            className="reveal-svg cursor-pointer outline-none"
+            style={{ animationDelay: "320ms" }}
           >
+            {/* Portrait phones render the hub content at 1.55× (same world
+                centre, same camera): at portrait fit zoom the desktop hub
+                type would land at ~6px. The inner group carries the scale
+                so the CSS hover lift on the button group cannot drop it. */}
+            <g transform={isPortrait ? "scale(1.55)" : undefined}>
             <circle
               cx={0}
               cy={0}
@@ -1094,6 +1340,7 @@ export default function KnowledgeCanvas({
                 );
               })}
             </g>
+            </g>
           </g>
 
           {/* LAYER 8: All 8 Section Nodes & Custom Data Motifs */}
@@ -1104,6 +1351,9 @@ export default function KnowledgeCanvas({
             viewMode={viewMode}
             onSelectNode={onSelectNode}
             onHoverNode={setHoverId}
+            reducedMotion={reducedMotion}
+            autoPart={autoPart}
+            layoutMode={layoutMode}
           />
         </g>
       </svg>
