@@ -4,7 +4,7 @@ import fs from "node:fs";
 
 const chromePort = Number(process.argv[2] ?? 9333);
 const appPort = Number(process.argv[3] ?? 3100);
-const OUT = "artifacts/screenshots/after13";
+const OUT = "artifacts/screenshots/after20";
 fs.mkdirSync(OUT, { recursive: true });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
