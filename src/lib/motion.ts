@@ -8,7 +8,7 @@ export const MOTION = {
   duration: {
     buttonMs: 180,
     iconMs: 220,
-    cardEnterMs: 450,
+    cardEnterMs: 300,
     cardExitMs: 340,
     sheetSnapMs: 420,
     cameraNavMs: 800,
@@ -21,9 +21,9 @@ export const MOTION = {
     ambientBreathSec: 12,
   },
   easing: {
-    out: "cubic-bezier(0.22, 1, 0.36, 1)",
+    out: "cubic-bezier(0.25, 0.1, 0.25, 1)",
     inOut: "cubic-bezier(0.45, 0, 0.2, 1)",
-    sheet: "cubic-bezier(0.2, 0.9, 0.25, 1)",
+    sheet: "cubic-bezier(0.25, 0.1, 0.25, 1)",
   },
 } as const;
 
