@@ -52,6 +52,19 @@ export default function SearchModal({ open, onClose, onSelectResult }: SearchMod
     return byCategory.filter((e) => e.searchText.includes(q)).slice(0, 30);
   }, [filter, query]);
 
+  // Group hits by playbook part (primary mobile search presentation; the
+  // same grouping reads well on desktop too).
+  const groupedResults = useMemo(() => {
+    const groups = new Map<number, typeof results>();
+    for (const item of results) {
+      const arr = groups.get(item.part) ?? [];
+      arr.push(item);
+      groups.set(item.part, arr);
+    }
+    return [...groups.entries()].sort((a, b) => a[0] - b[0]);
+  }, [results]);
+  const showGroups = query.trim().length > 0 && groupedResults.length > 1;
+
   if (!open) return null;
 
   const filters: { id: SearchFilter; label: string }[] = [
@@ -120,50 +133,59 @@ export default function SearchModal({ open, onClose, onSelectResult }: SearchMod
             {query.trim() || filter !== "all" ? `${results.length} RESULTS` : "QUICK JUMP"}
           </p>
           <div className="space-y-1">
-            {results.map((item) => (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => {
-                  onSelectResult(item.id);
-                  onClose();
-                }}
-                className="flex min-h-[52px] w-full items-start gap-3 rounded-lg border border-transparent px-3 py-2 text-left transition hover:border-[var(--line)] hover:bg-[var(--gold-soft)]"
-              >
-                <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-[var(--line)] bg-[var(--panel-elev)] text-[var(--gold)]">
-                  <PartIcon part={item.part} size={14} />
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="flex items-center gap-2">
-                    <span className="font-mono-tech text-[10.5px] font-semibold text-[var(--gold)]">
-                      {item.kindLabel}
+            {(showGroups ? groupedResults : [[0, results] as const]).map(([part, items]) => (
+              <React.Fragment key={`group-${part}`}>
+                {showGroups && (
+                  <p className="px-2.5 pb-1 pt-3 font-mono-tech text-[10px] font-semibold tracking-[0.16em] text-[var(--gold)]">
+                    PART {part}
+                  </p>
+                )}
+                {items.map((item) => (
+                  <button
+                    key={item.id}
+                    type="button"
+                    onClick={() => {
+                      onSelectResult(item.id);
+                      onClose();
+                    }}
+                    className="flex min-h-[52px] w-full items-start gap-3 rounded-lg border border-transparent px-3 py-2 text-left transition hover:border-[var(--line)] hover:bg-[var(--gold-soft)]"
+                  >
+                    <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-[var(--line)] bg-[var(--panel-elev)] text-[var(--gold)]">
+                      <PartIcon part={item.part} size={14} />
                     </span>
-                    {item.badge && (
-                      <span className="rounded-full border border-[var(--line-strong)] px-1.5 py-px text-[9px] font-semibold text-[var(--fg-secondary)]">
-                        {item.badge}
+                    <span className="min-w-0 flex-1">
+                      <span className="flex items-center gap-2">
+                        <span className="font-mono-tech text-[10.5px] font-semibold text-[var(--gold)]">
+                          {item.kindLabel}
+                        </span>
+                        {item.badge && (
+                          <span className="rounded-full border border-[var(--line-strong)] px-1.5 py-px text-[9px] font-semibold text-[var(--fg-secondary)]">
+                            {item.badge}
+                          </span>
+                        )}
                       </span>
-                    )}
-                  </span>
-                  <span className="mt-0.5 block truncate text-[13.5px] font-medium text-[var(--fg)]">
-                    {item.title}
-                  </span>
-                  <span className="mt-0.5 block truncate text-[11.5px] text-[var(--muted)]">
-                    {item.subtitle}
-                  </span>
-                </span>
-                <svg
-                  width="14"
-                  height="14"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.8"
-                  className="mt-2 shrink-0 text-[var(--muted)]"
-                  aria-hidden="true"
-                >
-                  <path d="M9 6l6 6-6 6" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-              </button>
+                      <span className="mt-0.5 block truncate text-[13.5px] font-medium text-[var(--fg)]">
+                        {item.title}
+                      </span>
+                      <span className="mt-0.5 block truncate text-[11.5px] text-[var(--muted)]">
+                        {item.subtitle}
+                      </span>
+                    </span>
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.8"
+                      className="mt-2 shrink-0 text-[var(--muted)]"
+                      aria-hidden="true"
+                    >
+                      <path d="M9 6l6 6-6 6" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </button>
+                ))}
+              </React.Fragment>
             ))}
             {results.length === 0 && (
               <p className="px-3 py-6 text-center text-[13.5px] text-[var(--muted)]">
