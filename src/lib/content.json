@@ -621,19 +621,63 @@
       "paras": [
        "My name is \\[Name\\], and I'm calling from \\[Company Name\\].",
        "This is a cold call, and I'm not going to take more than 60 seconds. This is going to be extremely beneficial for you.",
-       "Can I speak with you, Mr. \\[Person A\\]?",
-       "Okay. So, I was searching for hospitals on the internet — I couldn't see anything. The hospital doesn't have much of a social media presence. That's it.",
+       "Can I speak with you, Mr. \\[Person A\\]?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yes, speaking. You have 60 seconds — what is this about?"
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Okay. So, I was searching for hospitals on the internet — I couldn't see anything. The hospital doesn't have much of a social media presence. That's it."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Actually, we do have social media pages — we just haven't been very active on them."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "No? Okay. You do? Understood.",
-       "Can I ask you to join a Google Meet in the next 15–20 minutes? I'll give you a walkthrough of how I can help you grow your social media presence with the help of AI.",
-       "Looking forward to this meeting. Maybe in 15–20 minutes, yeah?",
+       "Can I ask you to join a Google Meet in the next 15–20 minutes? I'll give you a walkthrough of how I can help you grow your social media presence with the help of AI."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Sure, I can spare 15 minutes to see what you have."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Looking forward to this meeting. Maybe in 15–20 minutes, yeah?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yes, 15–20 minutes works. Please send the link."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "All right. Thank you."
       ]
      }
     ],
     "endState": "Immediate Google Meet requested.",
     "lineStart": 336,
-    "lineEnd": 359,
-    "segmentLines": 24
+    "lineEnd": 367,
+    "segmentLines": 32
    },
    {
     "num": 2,
@@ -643,24 +687,90 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, am I talking to \\[Person A\\]?",
+       "Hi, am I talking to \\[Person A\\]?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yes, speaking."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\].",
        "You don't know me, but I definitely know that you want to increase your social media presence and improve your business. I can help you do that.",
-       "Is this a good time to talk?",
-       "I'll take two minutes of your time, but I guarantee that you won't regret giving me those two minutes.",
-       "I was just trying to find your social media presence, but I couldn't see much of it.",
+       "Is this a good time to talk?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "I'm a little busy right now — how long will this take?"
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "I'll take two minutes of your time, but I guarantee that you won't regret giving me those two minutes."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Alright, you have two minutes. Go ahead."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "I was just trying to find your social media presence, but I couldn't see much of it."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yeah, we haven't really focused on social media yet because we don't have the time to manage it."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "Understood.",
-       "I would like you to join a quick 15–20-minute meeting on Google Meet, where I can give you a complete walkthrough of how I can help you grow your social media presence with the help of AI.",
-       "Six-thirty today, the 9th of January, at 6:30.",
+       "I would like you to join a quick 15–20-minute meeting on Google Meet, where I can give you a complete walkthrough of how I can help you grow your social media presence with the help of AI."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Sure, that sounds interesting. What time were you thinking?"
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Six-thirty today, the 9th of January, at 6:30."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yes, 6:30 today works for me."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "Absolutely fine.",
        "All right, thank you."
       ]
      }
     ],
     "endState": "Meeting fixed for 6:30.",
-    "lineStart": 360,
-    "lineEnd": 389,
-    "segmentLines": 30
+    "lineStart": 368,
+    "lineEnd": 409,
+    "segmentLines": 42
    },
    {
     "num": 3,
@@ -668,16 +778,22 @@
     "useItWhen": "Use it when: the prospect asks a genuine question and you need to force a decision date.",
     "blocks": [
      {
-      "speaker": "Speaker 1 (Caller)",
+      "speaker": "Speaker 2 (Prospect)",
       "paras": [
        "How do you think one can stand out from the crowd in terms of social media?",
        "I've just come back from Europe. I was working with the biomedical team in Dortmund. When I put out my content, my competitor and I might be making the same kind of content — how do I create something different?"
       ]
      },
      {
-      "speaker": "Speaker 2 (Prospect)",
+      "speaker": "Speaker 1 (Caller)",
       "paras": [
        "You need to be great in terms of your background and achievements. But people don't care about that. All people care about is whether they can relate to you. For you to be different, you have to be relatable. They should feel that you're speaking for them. If you can do that, great. But if you can't, it's not going to work."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "That makes sense — being relatable really is the difference."
       ]
      },
      {
@@ -700,9 +816,9 @@
      }
     ],
     "endState": "Decision date requested.",
-    "lineStart": 390,
-    "lineEnd": 409,
-    "segmentLines": 20
+    "lineStart": 410,
+    "lineEnd": 431,
+    "segmentLines": 22
    },
    {
     "num": 4,
@@ -712,7 +828,18 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, am I talking to Miss \\[Person A\\]?",
+       "Hi, am I talking to Miss \\[Person A\\]?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yes, speaking."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. It's a cold call, and I know it's a Tuesday morning and you might be practising right now. I just want to make sure I'm catching you at the right time."
       ]
      },
@@ -778,9 +905,9 @@
      }
     ],
     "endState": "Callback agreed, meeting idea planted.",
-    "lineStart": 410,
-    "lineEnd": 441,
-    "segmentLines": 32
+    "lineStart": 432,
+    "lineEnd": 465,
+    "segmentLines": 34
    },
    {
     "num": 5,
@@ -870,8 +997,8 @@
      }
     ],
     "endState": "Meeting after 2 PM.",
-    "lineStart": 442,
-    "lineEnd": 481,
+    "lineStart": 466,
+    "lineEnd": 505,
     "segmentLines": 40
    },
    {
@@ -882,7 +1009,18 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello, am I talking to Dr. \\[Person A\\]?",
+       "Hello, am I talking to Dr. \\[Person A\\]?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Doctor)",
+      "paras": [
+       "Yes, speaking."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "My name is \\[Name\\], and I'm calling from \\[Company Name\\]. We help build personal brands with the help of AI.",
        "I know it's a Thursday morning and you must be quite busy. But if I'm not sounding like someone trying to sell you a credit card, I'd like you to give me just two minutes of your time.",
        "I searched for you on Google, but I couldn't find any significant online presence.",
@@ -917,9 +1055,9 @@
      }
     ],
     "endState": "Meeting at 12:15.",
-    "lineStart": 482,
-    "lineEnd": 511,
-    "segmentLines": 30
+    "lineStart": 506,
+    "lineEnd": 537,
+    "segmentLines": 32
    },
    {
     "num": 7,
@@ -996,8 +1134,8 @@
      }
     ],
     "endState": "Immediate Google Meet.",
-    "lineStart": 512,
-    "lineEnd": 545,
+    "lineStart": 538,
+    "lineEnd": 571,
     "segmentLines": 34
    },
    {
@@ -1097,8 +1235,8 @@
      }
     ],
     "endState": "Zoom link to be sent on WhatsApp.",
-    "lineStart": 546,
-    "lineEnd": 583,
+    "lineStart": 572,
+    "lineEnd": 609,
     "segmentLines": 38
    },
    {
@@ -1204,8 +1342,8 @@
      }
     ],
     "endState": "Decision date requested, warm exit.",
-    "lineStart": 584,
-    "lineEnd": 623,
+    "lineStart": 610,
+    "lineEnd": 649,
     "segmentLines": 40
    },
    {
@@ -1306,8 +1444,8 @@
      }
     ],
     "endState": "Five-day decision date.",
-    "lineStart": 624,
-    "lineEnd": 663,
+    "lineStart": 650,
+    "lineEnd": 689,
     "segmentLines": 40
    },
    {
@@ -1432,8 +1570,8 @@
      }
     ],
     "endState": "Meeting on the 28th.",
-    "lineStart": 664,
-    "lineEnd": 711,
+    "lineStart": 690,
+    "lineEnd": 737,
     "segmentLines": 48
    },
    {
@@ -1539,8 +1677,8 @@
      }
     ],
     "endState": "Call at 1:30.",
-    "lineStart": 712,
-    "lineEnd": 751,
+    "lineStart": 738,
+    "lineEnd": 777,
     "segmentLines": 40
    },
    {
@@ -1628,8 +1766,8 @@
      }
     ],
     "endState": "Meeting at 5:30 after research.",
-    "lineStart": 752,
-    "lineEnd": 785,
+    "lineStart": 778,
+    "lineEnd": 811,
     "segmentLines": 34
    },
    {
@@ -1759,8 +1897,8 @@
      }
     ],
     "endState": "Invoice then payment link.",
-    "lineStart": 786,
-    "lineEnd": 833,
+    "lineStart": 812,
+    "lineEnd": 859,
     "segmentLines": 48
    },
    {
@@ -1861,8 +1999,8 @@
      }
     ],
     "endState": "Sample first, then invoice and QR code.",
-    "lineStart": 834,
-    "lineEnd": 873,
+    "lineStart": 860,
+    "lineEnd": 899,
     "segmentLines": 40
    },
    {
@@ -1950,8 +2088,8 @@
      }
     ],
     "endState": "Immediate Google Meet, prospect sends link.",
-    "lineStart": 874,
-    "lineEnd": 907,
+    "lineStart": 900,
+    "lineEnd": 933,
     "segmentLines": 34
    },
    {
@@ -2028,8 +2166,8 @@
      }
     ],
     "endState": "Call after 7 PM.",
-    "lineStart": 908,
-    "lineEnd": 939,
+    "lineStart": 934,
+    "lineEnd": 965,
     "segmentLines": 32
    },
    {
@@ -2081,8 +2219,8 @@
      }
     ],
     "endState": "No contact; reschedule by message.",
-    "lineStart": 940,
-    "lineEnd": 961,
+    "lineStart": 966,
+    "lineEnd": 987,
     "segmentLines": 22
    },
    {
@@ -2170,8 +2308,8 @@
      }
     ],
     "endState": "Meeting to be scheduled.",
-    "lineStart": 962,
-    "lineEnd": 995,
+    "lineStart": 988,
+    "lineEnd": 1021,
     "segmentLines": 34
    },
    {
@@ -2236,8 +2374,8 @@
      }
     ],
     "endState": "Research first, then reconnect.",
-    "lineStart": 996,
-    "lineEnd": 1023,
+    "lineStart": 1022,
+    "lineEnd": 1049,
     "segmentLines": 28
    },
    {
@@ -2338,8 +2476,8 @@
      }
     ],
     "endState": "Meeting around 3:30 or 4:00.",
-    "lineStart": 1024,
-    "lineEnd": 1061,
+    "lineStart": 1050,
+    "lineEnd": 1087,
     "segmentLines": 38
    },
    {
@@ -2427,8 +2565,8 @@
      }
     ],
     "endState": "Timing to be finalised on WhatsApp.",
-    "lineStart": 1062,
-    "lineEnd": 1095,
+    "lineStart": 1088,
+    "lineEnd": 1121,
     "segmentLines": 34
    },
    {
@@ -2517,8 +2655,8 @@
      }
     ],
     "endState": "Call tomorrow morning.",
-    "lineStart": 1096,
-    "lineEnd": 1131,
+    "lineStart": 1122,
+    "lineEnd": 1157,
     "segmentLines": 36
    },
    {
@@ -2644,8 +2782,8 @@
      }
     ],
     "endState": "Meeting to be scheduled.",
-    "lineStart": 1132,
-    "lineEnd": 1181,
+    "lineStart": 1158,
+    "lineEnd": 1207,
     "segmentLines": 50
    },
    {
@@ -2758,8 +2896,8 @@
      }
     ],
     "endState": "Samples to official address, coordination on WhatsApp.",
-    "lineStart": 1182,
-    "lineEnd": 1225,
+    "lineStart": 1208,
+    "lineEnd": 1251,
     "segmentLines": 44
    },
    {
@@ -2814,8 +2952,8 @@
      }
     ],
     "endState": "Referral contact to be shared.",
-    "lineStart": 1226,
-    "lineEnd": 1253,
+    "lineStart": 1252,
+    "lineEnd": 1279,
     "segmentLines": 28
    },
    {
@@ -2891,8 +3029,8 @@
      }
     ],
     "endState": "Calendar invite for Thursday 3 p.m.",
-    "lineStart": 1254,
-    "lineEnd": 1283,
+    "lineStart": 1280,
+    "lineEnd": 1309,
     "segmentLines": 30
    },
    {
@@ -2992,8 +3130,8 @@
      }
     ],
     "endState": "Meeting Monday, calendar invite to \\[Email Address\\].",
-    "lineStart": 1284,
-    "lineEnd": 1321,
+    "lineStart": 1310,
+    "lineEnd": 1347,
     "segmentLines": 38
    },
    {
@@ -3107,13 +3245,13 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "CEO on Tuesday at 2 p.m."
+       "See you on Tuesday at 2 p.m."
       ]
      }
     ],
     "endState": "Meeting Tuesday at 2 p.m., custom invite title.",
-    "lineStart": 1322,
-    "lineEnd": 1367,
+    "lineStart": 1348,
+    "lineEnd": 1393,
     "segmentLines": 46
    },
    {
@@ -3249,8 +3387,8 @@
      }
     ],
     "endState": "Call back on the 27th, rapport built.",
-    "lineStart": 1368,
-    "lineEnd": 1417,
+    "lineStart": 1394,
+    "lineEnd": 1443,
     "segmentLines": 50
    },
    {
@@ -3316,8 +3454,8 @@
      }
     ],
     "endState": "Meeting on Thursday.",
-    "lineStart": 1418,
-    "lineEnd": 1447,
+    "lineStart": 1444,
+    "lineEnd": 1473,
     "segmentLines": 30
    },
    {
@@ -3358,7 +3496,19 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
+       "\\[Laughs\\] Wait, really?"
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "No, no. I got it from this app called \\[App Name\\]."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "\\[Laughs\\] Fair enough."
       ]
      },
      {
@@ -3431,9 +3581,9 @@
      }
     ],
     "endState": "Pitch deck sent, call back in a couple of weeks.",
-    "lineStart": 1448,
-    "lineEnd": 1493,
-    "segmentLines": 46
+    "lineStart": 1474,
+    "lineEnd": 1523,
+    "segmentLines": 50
    },
    {
     "num": 33,
@@ -3545,8 +3695,8 @@
      }
     ],
     "endState": "Biryani meeting Saturday at 5.",
-    "lineStart": 1494,
-    "lineEnd": 1535,
+    "lineStart": 1524,
+    "lineEnd": 1565,
     "segmentLines": 42
    }
   ]
