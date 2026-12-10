@@ -40,7 +40,18 @@ export default function HelpModal({ open, onClose }: HelpModalProps) {
         </header>
 
         <div className="playbook-scroll min-h-0 flex-1 overflow-y-auto px-6 py-5 [overscroll-behavior:contain]">
-          <div className="grid gap-2.5 rounded-[var(--radius-md)] border border-[var(--line)] bg-[var(--bg)]/60 p-4 text-[13.5px] leading-relaxed">
+          <div className="grid gap-2.5 rounded-[var(--radius-md)] border border-[var(--line)] bg-[var(--bg)]/60 p-4 text-[13.5px] leading-relaxed md:hidden">
+            <p>
+              <strong className="text-[var(--gold)]">Navigate:</strong> Use the bottom bar (<strong className="text-[var(--fg)]">Explore</strong>, <strong className="text-[var(--fg)]">Parts</strong>, <strong className="text-[var(--fg)]">Practice</strong>, <strong className="text-[var(--fg)]">Library</strong>) or tap the search icon to jump to any principle, recipe, phrase, drill, or call.
+            </p>
+            <p>
+              <strong className="text-[var(--gold)]">Practice &amp; Transcripts:</strong> Calls include a synchronized transcript player, analysis, and takeaways. Rejection drills reveal responses step by step.
+            </p>
+            <p>
+              <strong className="text-[var(--gold)]">Source Distinction:</strong> <span className="font-semibold text-[var(--fg)]">Real Call</span> = Part 6 transcripts. <span className="font-semibold text-[var(--fg)]">NEW PRACTICE TEXT</span> = Part 7 rejection drills. <span className="font-semibold text-[var(--fg)]">Document Text</span> = Parts 1–5 &amp; 8.
+            </p>
+          </div>
+          <div className="hidden gap-2.5 rounded-[var(--radius-md)] border border-[var(--line)] bg-[var(--bg)]/60 p-4 text-[13.5px] leading-relaxed md:grid">
             <p>
               <strong className="text-[var(--gold)]">Navigate:</strong> Use the left sidebar to jump to any of the 8 Parts, or switch views with <strong className="text-[var(--fg)]">Fit View</strong>, <strong className="text-[var(--fg)]">Region View</strong>, <strong className="text-[var(--fg)]">Connections</strong>, and <strong className="text-[var(--fg)]">Drills</strong>.
             </p>
