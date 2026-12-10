@@ -161,10 +161,13 @@ for l in lines[321:326]:
 data["part5"] = p5
 
 # ---------- Part 6 ----------
-p6 = {"intro": [lines[329].strip(), lines[331].strip()], "calls": []}
-call_starts = [k for k in range(328, 1535) if lines[k].startswith("### Call")]
+p6_idx = find_heading("## Part 6")
+p7_idx = find_heading("## Part 7")
+p8_idx = find_heading("## Part 8")
+p6 = {"intro": [lines[p6_idx + 2].strip(), lines[p6_idx + 4].strip()], "calls": []}
+call_starts = [k for k in range(p6_idx, p7_idx) if lines[k].startswith("### Call")]
 for n, s in enumerate(call_starts):
-    e = call_starts[n+1] if n + 1 < len(call_starts) else 1535
+    e = call_starts[n+1] if n + 1 < len(call_starts) else p7_idx
     m = re.match(r"### Call (\d+) — (.*)", lines[s])
     num = int(m.group(1)) if m else n + 1
     title = m.group(2).strip() if m else lines[s]
@@ -212,10 +215,10 @@ for n, s in enumerate(call_starts):
 data["part6"] = p6
 
 # ---------- Part 7 ----------
-p7 = {"intro": lines[1537].strip(), "drills": []}
-drill_starts = [k for k in range(1536, 1647) if lines[k].startswith("### Drill")]
+p7 = {"intro": lines[p7_idx + 2].strip(), "drills": []}
+drill_starts = [k for k in range(p7_idx, p8_idx) if lines[k].startswith("### Drill")]
 for n, s in enumerate(drill_starts):
-    e = drill_starts[n+1] if n + 1 < len(drill_starts) else 1647
+    e = drill_starts[n+1] if n + 1 < len(drill_starts) else p8_idx
     m = re.match(r"### Drill ([A-H]) — (.*)", lines[s])
     code = m.group(1) if m else chr(65+n)
     title = m.group(2).strip() if m else lines[s]
@@ -247,19 +250,23 @@ data["part7"] = p7
 
 # ---------- Part 8 ----------
 p8 = {}
-p8["intro"] = italic_text(lines[1649].strip())
+p8_lines = [l.strip() for l in lines[p8_idx + 1:] if l.strip()]
+p8["intro"] = italic_text(p8_lines[0])
 p8["steps"] = []
-for l in lines[1653:1661]:
+for l in lines[p8_idx:len(lines)]:
     mm = re.match(r"\d+\.\s*(.*)", l.strip())
     if mm:
         p8["steps"].append(mm.group(1).strip())
 p8["objects"] = []
-for l in lines[1666:1674]:
-    cells = parse_table_cells(l)
-    if len(cells) >= 2:
-        p8["objects"].append({"say": cells[0], "youSay": cells[1]})
-p8["rules"] = [l.strip()[2:].strip() for l in lines[1677:1685] if l.strip().startswith("- ")]
-p8["closing"] = italic_text(lines[1688].strip())
+obj_start = find_heading("### When They Object", p8_idx)
+rules_start = find_heading("### The Rules", p8_idx)
+for l in lines[obj_start + 3:rules_start]:
+    if l.strip().startswith("|") and "---" not in l:
+        cells = parse_table_cells(l)
+        if len(cells) >= 2 and cells[0].lower() != "if they say":
+            p8["objects"].append({"say": cells[0], "youSay": cells[1]})
+p8["rules"] = [l.strip()[2:].strip() for l in lines[rules_start:len(lines)] if l.strip().startswith("- ")]
+p8["closing"] = italic_text(lines[-1].strip())
 data["part8"] = p8
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
