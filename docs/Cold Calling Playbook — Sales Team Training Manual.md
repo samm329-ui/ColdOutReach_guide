@@ -343,15 +343,23 @@ This is a cold call, and I'm not going to take more than 60 seconds. This is goi
 
 Can I speak with you, Mr. \[Person A\]?
 
-Okay. So, I was searching for hospitals on the internet — I couldn't see anything. The hospital doesn't have much of a social media presence. That's it.
+**Speaker 2 (Prospect):** Yes, speaking. You have 60 seconds — what is this about?
 
-No? Okay. You do? Understood.
+**Speaker 1 (Caller):** Okay. So, I was searching for hospitals on the internet — I couldn't see anything. The hospital doesn't have much of a social media presence. That's it.
+
+**Speaker 2 (Prospect):** Actually, we do have social media pages — we just haven't been very active on them.
+
+**Speaker 1 (Caller):** No? Okay. You do? Understood.
 
 Can I ask you to join a Google Meet in the next 15–20 minutes? I'll give you a walkthrough of how I can help you grow your social media presence with the help of AI.
 
-Looking forward to this meeting. Maybe in 15–20 minutes, yeah?
+**Speaker 2 (Prospect):** Sure, I can spare 15 minutes to see what you have.
 
-All right. Thank you.
+**Speaker 1 (Caller):** Looking forward to this meeting. Maybe in 15–20 minutes, yeah?
+
+**Speaker 2 (Prospect):** Yes, 15–20 minutes works. Please send the link.
+
+**Speaker 1 (Caller):** All right. Thank you.
 
 **End state:** Immediate Google Meet requested.
 
@@ -363,23 +371,35 @@ All right. Thank you.
 
 **Speaker 1 (Caller):** Hi, am I talking to \[Person A\]?
 
-Hi, my name is \[Name\], and I'm calling from \[Company Name\].
+**Speaker 2 (Prospect):** Yes, speaking.
+
+**Speaker 1 (Caller):** Hi, my name is \[Name\], and I'm calling from \[Company Name\].
 
 You don't know me, but I definitely know that you want to increase your social media presence and improve your business. I can help you do that.
 
 Is this a good time to talk?
 
-I'll take two minutes of your time, but I guarantee that you won't regret giving me those two minutes.
+**Speaker 2 (Prospect):** I'm a little busy right now — how long will this take?
 
-I was just trying to find your social media presence, but I couldn't see much of it.
+**Speaker 1 (Caller):** I'll take two minutes of your time, but I guarantee that you won't regret giving me those two minutes.
 
-Understood.
+**Speaker 2 (Prospect):** Alright, you have two minutes. Go ahead.
+
+**Speaker 1 (Caller):** I was just trying to find your social media presence, but I couldn't see much of it.
+
+**Speaker 2 (Prospect):** Yeah, we haven't really focused on social media yet because we don't have the time to manage it.
+
+**Speaker 1 (Caller):** Understood.
 
 I would like you to join a quick 15–20-minute meeting on Google Meet, where I can give you a complete walkthrough of how I can help you grow your social media presence with the help of AI.
 
-Six-thirty today, the 9th of January, at 6:30.
+**Speaker 2 (Prospect):** Sure, that sounds interesting. What time were you thinking?
 
-Absolutely fine.
+**Speaker 1 (Caller):** Six-thirty today, the 9th of January, at 6:30.
+
+**Speaker 2 (Prospect):** Yes, 6:30 today works for me.
+
+**Speaker 1 (Caller):** Absolutely fine.
 
 All right, thank you.
 
@@ -391,11 +411,13 @@ All right, thank you.
 
 *Use it when: the prospect asks a genuine question and you need to force a decision date.*
 
-**Speaker 1 (Caller):** How do you think one can stand out from the crowd in terms of social media?
+**Speaker 2 (Prospect):** How do you think one can stand out from the crowd in terms of social media?
 
 I've just come back from Europe. I was working with the biomedical team in Dortmund. When I put out my content, my competitor and I might be making the same kind of content — how do I create something different?
 
-**Speaker 2 (Prospect):** You need to be great in terms of your background and achievements. But people don't care about that. All people care about is whether they can relate to you. For you to be different, you have to be relatable. They should feel that you're speaking for them. If you can do that, great. But if you can't, it's not going to work.
+**Speaker 1 (Caller):** You need to be great in terms of your background and achievements. But people don't care about that. All people care about is whether they can relate to you. For you to be different, you have to be relatable. They should feel that you're speaking for them. If you can do that, great. But if you can't, it's not going to work.
+
+**Speaker 2 (Prospect):** That makes sense — being relatable really is the difference.
 
 **Speaker 1 (Caller):** Just in case everything aligns — by when can you give me a yes or a no?
 
@@ -413,7 +435,9 @@ I've just come back from Europe. I was working with the biomedical team in Dortm
 
 **Speaker 1 (Caller):** Hi, am I talking to Miss \[Person A\]?
 
-Hi, my name is \[Name\], and I'm calling from \[Company Name\]. It's a cold call, and I know it's a Tuesday morning and you might be practising right now. I just want to make sure I'm catching you at the right time.
+**Speaker 2 (Prospect):** Yes, speaking.
+
+**Speaker 1 (Caller):** Hi, my name is \[Name\], and I'm calling from \[Company Name\]. It's a cold call, and I know it's a Tuesday morning and you might be practising right now. I just want to make sure I'm catching you at the right time.
 
 **Speaker 2 (Prospect):** Yes. I'm a bit busy right now.
 
@@ -485,7 +509,9 @@ Do you use this page for promotions? Do you boost your posts?
 
 **Speaker 1 (Caller):** Hello, am I talking to Dr. \[Person A\]?
 
-My name is \[Name\], and I'm calling from \[Company Name\]. We help build personal brands with the help of AI.
+**Speaker 2 (Doctor):** Yes, speaking.
+
+**Speaker 1 (Caller):** My name is \[Name\], and I'm calling from \[Company Name\]. We help build personal brands with the help of AI.
 
 I know it's a Thursday morning and you must be quite busy. But if I'm not sounding like someone trying to sell you a credit card, I'd like you to give me just two minutes of your time.
 
@@ -1359,7 +1385,7 @@ What I'd recommend is a quick 15-minute call. I can put something more specific 
 
 **Speaker 1 (Caller):** Yeah, I think that's always a good one!
 
-**Speaker 2 (Prospect):** CEO on Tuesday at 2 p.m.
+**Speaker 2 (Prospect):** See you on Tuesday at 2 p.m.
 
 **End state:** Meeting Tuesday at 2 p.m., custom invite title.
 
@@ -1459,7 +1485,11 @@ Here's what I'd like to do. I'd love to say hello properly at some point. When w
 
 **Speaker 1 (Caller):** Do you know how I got it? I was Googling who the best marketing managers in Dubai were, and your name popped up!
 
-**Speaker 2 (Prospect):** No, no. I got it from this app called \[App Name\].
+**Speaker 2 (Prospect):** \[Laughs\] Wait, really?
+
+**Speaker 1 (Caller):** No, no. I got it from this app called \[App Name\].
+
+**Speaker 2 (Prospect):** \[Laughs\] Fair enough.
 
 **Speaker 1 (Caller):** I did hear you laugh, so I'm assuming we're going to be great friends!
 
