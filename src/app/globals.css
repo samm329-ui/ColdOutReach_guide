@@ -965,4 +965,40 @@ g[data-node-id]:hover {
   }
 }
 
+/* Mobile editorial animations (subtle ambient drift & screen entrance) */
+@keyframes mobile-wave-drift {
+  0% {
+    stroke-dasharray: 22 78;
+    stroke-dashoffset: 100;
+  }
+  100% {
+    stroke-dasharray: 22 78;
+    stroke-dashoffset: 0;
+  }
+}
+.mobile-wave-drift {
+  animation: mobile-wave-drift 9s linear infinite;
+}
+
+@keyframes mobile-screen-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.mobile-screen-enter {
+  animation: mobile-screen-enter 260ms var(--ease-standard) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-wave-drift,
+  .mobile-screen-enter {
+    animation: none !important;
+  }
+}
+
 
