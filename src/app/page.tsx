@@ -29,7 +29,7 @@ import KnowledgeCanvas from "@/components/KnowledgeCanvas";
 import ContextPanel from "@/components/ContextPanel";
 import SearchModal from "@/components/SearchModal";
 import HelpModal from "@/components/HelpModal";
-import MobileShell from "@/components/MobileShell";
+import MobileApp, { type MobileNavSignal } from "@/components/mobile/MobileApp";
 
 /** Portrait phones (<768px, near-square or taller) get the rearranged radial
  *  composition; everything else keeps the wide desktop/tablet composition.
@@ -82,6 +82,8 @@ export default function Home() {
   const [reducedMotion, setReducedMotion] = useState(false);
   const [tabHidden, setTabHidden] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
+  const [mobileNavSignal, setMobileNavSignal] = useState<MobileNavSignal | null>(null);
+  const mobileNavNonceRef = useRef(0);
   const [layoutMode, setLayoutMode] = useState<MapLayoutMode>("wide");
   const layoutModeRef = useRef<MapLayoutMode>("wide");
   const isMobileRef = useRef(false);
@@ -384,33 +386,6 @@ export default function Home() {
     [animateCameraTo, flyToNode, rememberOverviewCamera],
   );
 
-  // Back from a focused region / open sheet (breadcrumb, title tap):
-  // restore the exact camera pose captured when the flight started, and
-  // clear the focus/sheet state. Falls back to Fit when no pose was saved
-  // (e.g. focus entered via a path that never left the overview pose).
-  const goBackToMap = useCallback(() => {
-    const prev = prevCameraRef.current;
-    if (!prev) {
-      goFitView();
-      return;
-    }
-    prevCameraRef.current = null;
-    consumeMobileHistory();
-    panelOpenTokenRef.current += 1;
-    setPanelClosing(false);
-    selectedIdRef.current = null;
-    setSelectedId(null);
-    setActivePart(null);
-    setViewMode("fit");
-    lastPartTapRef.current = null;
-    userMovedRef.current = true;
-    if (!cameraNear(camRef.current, prev)) {
-      animateCameraTo(prev, MOTION.duration.cameraNavMs);
-    } else {
-      updateCamera(prev);
-    }
-  }, [animateCameraTo, consumeMobileHistory, goFitView, updateCamera]);
-
   const handleSelectOverview = useCallback(() => {
     goFitView();
   }, [goFitView]);
@@ -420,52 +395,6 @@ export default function Home() {
       focusPartRegion(part, defaultNodeForPart(part, selectedId));
     },
     [focusPartRegion, selectedId],
-  );
-
-  // Mobile State B → C: "Open <part>" raises the detail sheet for the
-  // focused part. The camera is already there — opening must not re-zoom.
-  const openFocusedPart = useCallback(() => {
-    const part = activePartRef.current;
-    if (part === null) return;
-    const id =
-      part === 7 ? "part7" : defaultNodeForPart(part, selectedIdRef.current);
-    panelOpenTokenRef.current += 1;
-    setPanelClosing(false);
-    selectedIdRef.current = id;
-    setSelectedId(id);
-  }, []);
-
-  // Mobile connections toggle: on → full representative/highlighted arcs;
-  // off → back to the focused region (or overview).
-  const toggleConnections = useCallback(() => {
-    setViewMode((prev) => {
-      if (prev === "connections") {
-        const p = activePartRef.current;
-        return p === 7 ? "drills" : p !== null ? "region" : "fit";
-      }
-      return "connections";
-    });
-  }, []);
-
-  // Mobile Drills button: focus the Rejection Drills region (State B).
-  const focusDrillsRegion = useCallback(() => {
-    selectedIdRef.current = null;
-    setSelectedId(null);
-    setPanelClosing(false);
-    lastPartTapRef.current = null;
-    focusPartRegion(7);
-  }, [focusPartRegion]);
-
-  // Mobile drawer/search part navigation: focus the region, don't open.
-  const handleNavigatePartMobile = useCallback(
-    (part: number) => {
-      selectedIdRef.current = null;
-      setSelectedId(null);
-      setPanelClosing(false);
-      lastPartTapRef.current = null;
-      focusPartRegion(part);
-    },
-    [focusPartRegion],
   );
 
   // The one selection router. Every entry point — canvas nodes, panel
@@ -549,6 +478,13 @@ export default function Home() {
 
   const handleSelectFromSearch = useCallback(
     (id: string) => {
+      // Dedicated mobile experience owns its own navigation (no canvas):
+      // hand the selection to MobileApp instead of flying a camera.
+      if (isMobileRef.current) {
+        mobileNavNonceRef.current += 1;
+        setMobileNavSignal({ id, nonce: mobileNavNonceRef.current });
+        return;
+      }
       handleSelectNode(id);
     },
     [handleSelectNode],
@@ -845,36 +781,15 @@ export default function Home() {
         </div>
       </div>
 
-      {/* ================= MOBILE PURPOSE-BUILT SHELL (< md) ================= */}
-      {isMobile && (
-        <MobileShell
-          activePart={activePart}
-          selectedNode={selectedNode}
-          cycle={cycle}
-          cycleIndex={cycleIndex}
-          viewMode={viewMode}
-          camera={camera}
-          fitZoom={fitZoom}
-          reducedMotion={reducedMotion}
-          onSelectOverview={handleSelectOverview}
-          onBackToMap={goBackToMap}
-          onNavigatePart={handleNavigatePartMobile}
-          onSelectNode={handleSelectNode}
-          onOpenFocusedPart={openFocusedPart}
-          onToggleConnections={toggleConnections}
-          onDrills={focusDrillsRegion}
-          onZoomBy={zoomBy}
-          onCameraChange={handleManualCamera}
-          onWheelZoom={handleWheelZoom}
-          onViewportResize={handleViewportResize}
-          onResetFit={() => goFitView()}
-          onClosePanel={closePanel}
-          onPrev={() => stepCycle(-1)}
-          onNext={() => stepCycle(1)}
-          onOpenSearch={() => setSearchOpen(true)}
-          onOpenHelp={() => setHelpOpen(true)}
-        />
-      )}
+      {/* ============ MOBILE DEDICATED EXPERIENCE (< md) ============
+          Screen-based editorial shell (home / parts / principles /
+          reader / practice / library). Rendered immediately with md:hidden
+          so SSR/first paint on mobile has zero blank-screen flash. */}
+      <MobileApp
+        onOpenSearch={() => setSearchOpen(true)}
+        onOpenHelp={() => setHelpOpen(true)}
+        navSignal={mobileNavSignal}
+      />
 
       {/* ================= MODALS ================= */}
       <SearchModal
