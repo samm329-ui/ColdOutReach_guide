@@ -2122,19 +2122,19 @@
    },
    {
     "num": 16,
-    "title": "Skin Clinic in Pune: Three Years, Immediate Google Meet",
+    "title": "Skin clinic in Pune: three years, immediate Google Meet",
     "useItWhen": "Use it when: the prospect admits they cannot manage the clinic and content at the same time.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. This is a cold call, and you can hang up within 30 seconds if you feel I'm sounding stupid. But here's the thing: people don't necessarily trust you when they come across your business online, and I think I can help fix that. Is this a good time to talk?"
+       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. This is a cold call, and you can hang up within 30 seconds if you feel I'm sounding stupid. But here's the thing: people don't necessarily trust you when they come across your business online, and I think I can help fix that. I hope this is a good time to talk."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, go ahead."
+       "Yes, yes. Go ahead."
       ]
      },
      {
@@ -2158,7 +2158,7 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Three years now."
+       "I've been practising here for three years. It's been three years now."
       ]
      },
      {
@@ -2170,13 +2170,13 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "It's a little difficult to manage both things together. Managing the clinic and creating content takes time, so I haven't been able to focus on it."
+       "It's a little difficult to manage both things together. Managing the clinic and creating content takes time, so I haven't really been able to focus on it."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I understand. But if you don't start building your personal brand now, the impact could become much more noticeable over the next two years. Are you serious about taking this forward?"
+       "I understand. But if you don't start building your personal brand now, the impact could become much more noticeable over the next two years. Are you completely serious about taking this forward and actually doing it?"
       ]
      },
      {
@@ -2188,7 +2188,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Correct. Then can we quickly connect on a Google Meet?"
+       "Correct. Then can we quickly connect over a Google Meet?"
       ]
      },
      {
@@ -2204,7 +2204,7 @@
       ]
      }
     ],
-    "endState": "Immediate Google Meet, prospect sends link.",
+    "endState": "immediate Google Meet, prospect sends link",
     "lineStart": 900,
     "lineEnd": 933,
     "segmentLines": 34
