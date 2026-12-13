@@ -331,7 +331,7 @@ export default function MobileApp({ onOpenSearch, onOpenHelp, navSignal }: Mobil
   const activeTab = activeTabForRoute(route);
 
   return (
-    <div className="relative flex h-full w-full flex-col overflow-hidden bg-[#080B10] text-[#F4F0E8] md:hidden">
+    <div className="mobile-app relative flex h-full w-full flex-col overflow-hidden bg-[#080B10] text-[#F4F0E8] md:hidden">
       {/* Subtle atmospheric midnight-navy + warm gold ambient backdrop */}
       <div
         aria-hidden="true"
