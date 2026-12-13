@@ -26,6 +26,7 @@ import { GRAPH } from "@/lib/relationships";
 import Sidebar from "@/components/Sidebar";
 import TopBar from "@/components/TopBar";
 import KnowledgeCanvas from "@/components/KnowledgeCanvas";
+import CallFlow from "@/components/CallFlow";
 import ContextPanel from "@/components/ContextPanel";
 import SearchModal from "@/components/SearchModal";
 import HelpModal from "@/components/HelpModal";
@@ -73,6 +74,8 @@ function defaultNodeForPart(part: number, current: string | null): string {
 }
 
 export default function Home() {
+  const [surface, setSurface] = useState<"flow" | "map">("flow");
+  const [flowNonce, setFlowNonce] = useState(0);
   const [viewMode, setViewMode] = useState<ViewMode>("fit");
   const [activePart, setActivePart] = useState<number | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
