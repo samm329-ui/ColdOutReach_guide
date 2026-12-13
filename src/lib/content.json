@@ -749,32 +749,43 @@
    },
    {
     "num": 3,
-    "title": "\"How Do You Stand Out from the Crowd?\"",
+    "title": "\"How do you stand out from the crowd?\"",
     "useItWhen": "Use it when: the prospect asks a genuine question and you need to force a decision date.",
     "blocks": [
      {
-      "speaker": "Speaker 2 (Prospect)",
+      "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "How do you think one can stand out from the crowd in terms of social media?",
-       "I've just come back from Europe. I was working with the biomedical team in Dortmund. When I put out my content, my competitor and I might be making the same kind of content — how do I create something different?"
+       "How do you think one can stand out from the crowd in terms of social media?"
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "You need to be great in terms of your background and achievements. But people don't care about that. All people care about is whether they can relate to you. For you to be different, you have to be relatable. They should feel that you're speaking for them. If you can do that, great. But if you can't, it's not going to work."
+       "I've just come back from Europe about a month ago, and I was working with the biomedical team. I was in Dortmund, and the guys would treat them. So, when I'm putting out my content, my competitor and I might be making the same kind of content, right? How do you think I can create something different?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "That makes sense — being relatable really is the difference."
+       "You need to be great in terms of your background and achievements. But people don't care about that. All people care about is whether they are able to relate to you."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "For you to be different, you have to be relatable to them. They should feel that you're speaking for them, right?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "If you can do that, great. But if you cannot do that, it's not going to work."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Just in case everything aligns — by when can you give me a yes or a no?"
+       "Okay. So, just in case everything aligns, by when can you give me a yes or a no?"
       ]
      },
      {
@@ -790,7 +801,7 @@
       ]
      }
     ],
-    "endState": "Decision date requested.",
+    "endState": "decision date requested",
     "lineStart": 410,
     "lineEnd": 431,
     "segmentLines": 22
