@@ -2668,37 +2668,37 @@
    },
    {
     "num": 22,
-    "title": "Hospital: Organic Zero Hurts Performance Marketing Too",
+    "title": "Hospital: organic zero hurts performance marketing too",
     "useItWhen": "Use it when: the prospect wants to run ads but has no organic foundation.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. I'll keep this very quick. I've looked at your online presence, and honestly, it gives the impression that your hospital may not be doing a very good job of treating patients. If that's not the case and you'd like to correct that perception, I'm someone who can help. Is this a good time to talk?"
+       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. I'll keep this very quick. I've looked at your online presence, and honestly, it gives the impression that your hospital may not be doing a very good job of treating patients. Now, if that's not the case and you'd like to correct that perception through your social media presence, I'm someone who can help you. Let me know if this is a good time to talk."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yeah, please send me the details."
+       "Yeah, yeah. Please send me the details."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Great. So this is personal branding using AI — we create an AI clone of you and use it to produce videos. Is there any particular reason you haven't built much of a social media presence until now?"
+       "Okay, great. So, this is basically personal branding using AI. We create an AI clone of you and use it to produce videos. Is there any particular reason why you haven't built much of a social media presence until now?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "We don't really have the time. We were actually looking to get into performance-based marketing only."
+       "We don't really have the time to create videos. We were actually looking to get into performance-based marketing only."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I understand. But if your organic presence is practically zero, that can affect your performance marketing as well. The idea isn't to burn money — if you run advertisements without building a foundation, you could end up spending money without getting the results you're looking for."
+       "I understand. But if your organic presence is practically zero, that can affect your performance marketing as well. Because at the end of the day, the idea is not to burn money, right? If you simply run advertisements without building a foundation, you could end up spending money without getting the results you're looking for."
       ]
      },
      {
@@ -2710,7 +2710,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "So you're interested in exploring this now, right?"
+       "So, you're interested in exploring this now, right?"
       ]
      },
      {
@@ -2722,35 +2722,47 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Could you give me 15–20 minutes whenever you're free? We can sit together and discuss how this would work for your hospital."
+       "Okay. Could you give me 15–20 minutes whenever you're free? We can sit together and discuss how this would work for your hospital."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I'm heading out for my OPD — would 9 o'clock work?"
+       "I'm heading out for my OPD, so would 9 o'clock work for you?"
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I'll coordinate with you on WhatsApp and we can finalise the timing there."
+       "I'll coordinate with you on WhatsApp, and we can finalise the timing there."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Sure. Even 10 or 10:30 would be fine. Just message me and I'll be available."
+       "Sure, sure. Even 10 or 10:30 would be fine. Whatever works, just message me and I'll be available."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Done. I'll coordinate with you on WhatsApp. See you then! Thank you so much. Bye!"
+       "Done. Wonderful. I'll coordinate with you on WhatsApp. See you then!"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Sure."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Thank you so much. Bye!"
       ]
      }
     ],
-    "endState": "Timing to be finalised on WhatsApp.",
+    "endState": "timing to be finalised on WhatsApp",
     "lineStart": 1088,
     "lineEnd": 1121,
     "segmentLines": 34
