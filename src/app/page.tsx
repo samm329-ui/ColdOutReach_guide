@@ -307,6 +307,18 @@ export default function Home() {
     [animateCameraTo, cancelCamAnim, cancelGlide, updateCamera, viewMode],
   );
 
+  // The flow board is the first surface, but the reveal flag used to be set
+  // only by KnowledgeCanvas's resize callback. On a cold load that left the
+  // entire main column at opacity 0 with no canvas mounted to clear it.
+  // Measure the flow column here so the camera is fitted and the workspace is
+  // revealed even when the user never opens the map.
+  useEffect(() => {
+    if (surface !== "flow") return;
+    const element = mainRef.current;
+    if (!element) return;
+    handleViewportResize(element.clientWidth, element.clientHeight);
+  }, [handleViewportResize, surface]);
+
   // Consume the mobile history entry pushed for the focus/sheet stack
   // (programmatic close: the resulting popstate is expected and ignored).
   const consumeMobileHistory = useCallback(() => {
@@ -738,7 +750,7 @@ export default function Home() {
 
   return (
     <div
-      data-theme="dark"
+      data-theme="light"
       className={`h-dvh w-full overflow-hidden bg-[var(--bg)] text-[var(--fg)] ${tabHidden ? "tab-hidden" : ""}`}
     >
       {/* ================= DESKTOP & TABLET THREE-ZONE SHELL (md+) ================= */}
