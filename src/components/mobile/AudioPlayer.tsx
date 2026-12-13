@@ -13,11 +13,8 @@ interface AudioPlayerProps {
   isPlaying: boolean;
   currentTime: number;
   totalDuration: number;
-  voiceSupported: boolean;
-  voiceEnabled: boolean;
   onTogglePlay: () => void;
   onSeek: (timeSeconds: number) => void;
-  onToggleVoice: () => void;
   /** Deterministic heights derived from turn word counts (no random noise). */
   barHeights: number[];
 }
@@ -30,11 +27,8 @@ export default function AudioPlayer({
   isPlaying,
   currentTime,
   totalDuration,
-  voiceSupported,
-  voiceEnabled,
   onTogglePlay,
   onSeek,
-  onToggleVoice,
   barHeights,
 }: AudioPlayerProps) {
   const progress = totalDuration > 0 ? Math.min(1, Math.max(0, currentTime / totalDuration)) : 0;
@@ -61,7 +55,7 @@ export default function AudioPlayer({
         <button
           type="button"
           onClick={onTogglePlay}
-          aria-label={isPlaying ? "Pause call walkthrough" : "Play call walkthrough"}
+          aria-label={isPlaying ? "Pause transcript walkthrough" : "Play transcript walkthrough"}
           className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[linear-gradient(135deg,#E8B74E,#FFD978)] text-[#1A1408] shadow-[0_4px_18px_rgba(242,196,93,0.34)] transition active:scale-95"
         >
           {isPlaying ? (
@@ -120,20 +114,6 @@ export default function AudioPlayer({
           <span className="font-mono-tech text-[10px] tracking-[0.12em] text-[#777E88]">
             TIMED TRANSCRIPT
           </span>
-          {voiceSupported && (
-            <button
-              type="button"
-              onClick={onToggleVoice}
-              aria-pressed={voiceEnabled}
-              className={`rounded-full border px-2 py-0.5 font-mono-tech text-[9.5px] tracking-[0.08em] transition ${
-                voiceEnabled
-                  ? "border-[rgba(230,183,88,0.5)] bg-[rgba(242,196,93,0.12)] text-[#FFD978]"
-                  : "border-white/[0.12] text-[#777E88]"
-              }`}
-            >
-              {voiceEnabled ? "VOICE ON" : "SILENT"}
-            </button>
-          )}
         </div>
         <span className="font-mono-tech tracking-[0.06em] text-[#B9BAC0]">
           {formatTime(currentTime)} / {formatTime(totalDuration)}

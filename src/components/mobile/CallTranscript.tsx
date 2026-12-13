@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import { content, unescapeText } from "@/lib/model";
 import { getRelatedForNode } from "@/lib/relationships";
 import { PartIcon } from "../PlaybookIcons";
@@ -83,16 +83,6 @@ export default function CallTranscript({
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
   const [speedIdx, setSpeedIdx] = useState(1);
-  const [voiceEnabled, setVoiceEnabled] = useState(true);
-  const voiceSupported = useSyncExternalStore(
-    () => () => {},
-    () =>
-      typeof window !== "undefined" &&
-      "speechSynthesis" in window &&
-      typeof SpeechSynthesisUtterance !== "undefined",
-    () => false,
-  );
-  const lastSpokenTurnRef = useRef<number>(-1);
   const speed = SPEEDS[speedIdx];
 
   const { turns, totalDuration, barHeights } = useMemo(() => buildTurnTimings(num), [num]);
@@ -102,20 +92,6 @@ export default function CallTranscript({
     const found = turns.findIndex((t) => currentTime >= t.start && currentTime < t.end);
     return found >= 0 ? found : Math.max(0, turns.length - 1);
   }, [currentTime, turns]);
-
-  const stopSpeech = useCallback(() => {
-    if (typeof window !== "undefined" && "speechSynthesis" in window) {
-      try {
-        window.speechSynthesis.cancel();
-      } catch {
-        /* speechSynthesis unavailable */
-      }
-    }
-    lastSpokenTurnRef.current = -1;
-  }, []);
-
-  // Cleanup speechSynthesis on unmount or call switch
-  useEffect(() => () => stopSpeech(), [num, stopSpeech]);
 
   // Synchronized playback clock
   useEffect(() => {
@@ -129,53 +105,30 @@ export default function CallTranscript({
         const next = prev + dt;
         if (next >= totalDuration) {
           setIsPlaying(false);
-          stopSpeech();
           return totalDuration;
         }
         return next;
       });
     }, 100);
     return () => window.clearInterval(timer);
-  }, [isPlaying, speed, stopSpeech, totalDuration]);
-
-  // Optional browser speech synthesis synced to active turn
-  useEffect(() => {
-    if (!isPlaying || !voiceEnabled || !voiceSupported) return;
-    if (lastSpokenTurnRef.current === activeTurnIndex) return;
-    const turn = turns[activeTurnIndex];
-    if (!turn) return;
-    lastSpokenTurnRef.current = activeTurnIndex;
-    try {
-      window.speechSynthesis.cancel();
-      const utter = new SpeechSynthesisUtterance(turn.spokenText);
-      utter.rate = speed;
-      utter.pitch = turn.isProspect ? 0.94 : 1.04;
-      window.speechSynthesis.speak(utter);
-    } catch {
-      /* ignore speech errors */
-    }
-  }, [activeTurnIndex, isPlaying, speed, turns, voiceEnabled, voiceSupported]);
+  }, [isPlaying, speed, totalDuration]);
 
   const togglePlay = () => {
     if (isPlaying) {
       setIsPlaying(false);
-      stopSpeech();
     } else {
       if (currentTime >= totalDuration - 0.3) setCurrentTime(0);
-      lastSpokenTurnRef.current = -1;
       setIsPlaying(true);
     }
   };
 
   const seekTo = (nextTime: number) => {
     const clamped = Math.max(0, Math.min(totalDuration, nextTime));
-    stopSpeech();
     setCurrentTime(clamped);
   };
 
   const cycleSpeed = () => {
     setSpeedIdx((i) => (i + 1) % SPEEDS.length);
-    lastSpokenTurnRef.current = -1;
   };
 
   if (!call) return null;
@@ -196,16 +149,8 @@ export default function CallTranscript({
         isPlaying={isPlaying}
         currentTime={currentTime}
         totalDuration={totalDuration}
-        voiceSupported={voiceSupported}
-        voiceEnabled={voiceEnabled}
         onTogglePlay={togglePlay}
         onSeek={seekTo}
-        onToggleVoice={() => {
-          setVoiceEnabled((v) => {
-            if (v) stopSpeech();
-            return !v;
-          });
-        }}
         barHeights={barHeights}
       />
 
