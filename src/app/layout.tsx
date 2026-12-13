@@ -43,9 +43,9 @@ const marker = Permanent_Marker({
 });
 
 export const metadata: Metadata = {
-  title: "Cold Calling Playbook — Interactive Knowledge Canvas",
+  title: "Cold Calling Playbook — Objection-First Call Flow",
   description:
-    "Interactive Knowledge Canvas for the Cold Calling Playbook: 8 parts, 33 real cold calls, and 8 rejection drills with verbatim dialogue and structured navigation.",
+    "What did they just say? Read the objection, copy the line, and open the real cold call where it worked — 13 objections, 8 scripts and 33 verbatim calls.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
