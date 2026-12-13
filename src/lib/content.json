@@ -3037,7 +3037,7 @@
    },
    {
     "num": 25,
-    "title": "Protein Powder: Email Becomes a Sample Pack",
+    "title": "Protein powder: email becomes a sample pack",
     "useItWhen": "Use it when: the prospect asks for a brochure and you can offer a better experience instead.",
     "blocks": [
      {
@@ -3055,7 +3055,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I'm \\[Name\\]. I'm calling from \\[Company Name\\]."
+       "I'm \\[Name\\]. I'm calling you from \\[Company Name\\]."
       ]
      },
      {
@@ -3085,13 +3085,13 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "No. Whatever you want to market — just include the product specifications."
+       "No, no. Whatever you want to market, just include the specifications of the new product."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Sure, I'll send you all of that. But can I do something a little better than just an email, if that's okay with you?"
+       "Sure, I'll send you all of that. But can I do something a little better than just sending an email, if that's okay with you?"
       ]
      },
      {
@@ -3103,7 +3103,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Can I send you a sample pack so you can actually try the product? After all, what could be better than experiencing it yourself?"
+       "Can I send you a sample pack so you can actually try the product? After all, what could be better than experiencing the product yourself? What do you think?"
       ]
      },
      {
@@ -3115,7 +3115,12 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Thank you so much! Just to give you a quick overview — it's a fermented yeast-based protein. It's gut-friendly, lactose-free, contains no artificial sweeteners, no added preservatives, and is gluten-free.",
+       "Thank you so much. That sounds amazing! Just to give you a quick overview, it's a fermented yeast-based protein. It's gut-friendly, lactose-free, contains no artificial sweeteners, has no added preservatives, and is gluten-free."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "How many samples would you like me to send?"
       ]
      },
@@ -3128,23 +3133,41 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Would you prefer I coordinate over email or WhatsApp?"
+       "Amazing. Would you prefer that I coordinate with you over email or WhatsApp?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "WhatsApp is fine. You already have my number."
+       "WhatsApp is fine as well. You already have my number."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Perfect. I'll send you a WhatsApp message and we'll coordinate everything from there. Thank you so much, sir. Have a nice day!"
+       "Perfect. I'll send you a WhatsApp message, and we'll coordinate everything from there."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "All right."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Thank you so much, sir. Have a nice day!"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Thank you. You too."
       ]
      }
     ],
-    "endState": "Samples to official address, coordination on WhatsApp.",
+    "endState": "samples to official address, coordination on WhatsApp",
     "lineStart": 1208,
     "lineEnd": 1251,
     "segmentLines": 44
