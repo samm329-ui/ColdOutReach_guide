@@ -2484,26 +2484,31 @@
    },
    {
     "num": 20,
-    "title": "World-Record Coach: A Niche Audience, Reconnect Later",
+    "title": "World-record coach: a niche audience, reconnect later",
     "useItWhen": "Use it when: the prospect's work is unusual and you need to understand it before pitching.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello! Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. From your current personal branding and positioning, I understood that you help people achieve world records — but honestly, I found it a little confusing. I generally help people with their personal branding, so I wanted to understand your work better. Is this a good time to talk?"
+       "Hello! Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. From your current personal branding and positioning, I understood that you help people achieve world records, but honestly, I found it a little confusing. I generally help people with their personal branding, so I wanted to understand your work better. Let me know if this is a good time to talk."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Right. Listen, \\[Name\\], I've seen your work. I don't have any problem with it. Your work is good. I'm a sports person, and I'm now looking to get into coaching.",
-       "I train people who want to attempt world records — the kind recognised by the Guinness Book of World Records."
+       "Right. Listen, \\[Name\\], I've seen your work. I don't have any problem with it. Your work is good. Actually, I'm a sports person, and I'm now looking to get into coaching."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "I train people who want to attempt world records, like those recognised by the Guinness Book of World Records."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "That's interesting. I personally feel this is a compelling space because there must be so many people who feel they have some unique talent or ability, but don't know how to turn it into a recognised record."
+       "That's interesting. I personally feel this is a very interesting space because there must be so many people who feel they have some unique talent or ability, but they don't necessarily know how to turn it into a recognised record."
       ]
      },
      {
@@ -2515,7 +2520,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Right. The audience in this niche might be relatively small, but it could be a very effective and relevant one. These are people who are genuinely interested in achieving something unique."
+       "Right. The audience in this niche might be relatively small, but it could be a very effective and relevant audience to reach. These are people who are genuinely interested in achieving something unique."
       ]
      },
      {
@@ -2527,7 +2532,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Perfect. Let me go through everything once, understand your positioning properly, and then I'll reconnect with you. We can discuss this in more detail when we speak again."
+       "Perfect, perfect. So, let me go through everything once, understand your positioning properly, and then I'll reconnect with you. We can discuss this in more detail when we speak again."
       ]
      },
      {
@@ -2541,9 +2546,15 @@
       "paras": [
        "Great. I'll reconnect with you. Thank you!"
       ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yes, thank you."
+      ]
      }
     ],
-    "endState": "Research first, then reconnect.",
+    "endState": "research first, then reconnect",
     "lineStart": 1022,
     "lineEnd": 1049,
     "segmentLines": 28
