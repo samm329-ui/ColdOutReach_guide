@@ -155,10 +155,15 @@ export const SECTION_LAYOUTS: Record<number, SectionLayout> = {
   },
 };
 
+/** Round to 1/1000 world unit. Node and browsers can disagree in the last
+ *  float digits of sin/cos; rounding keeps SSR markup identical to the client
+ *  (no hydration mismatch) and is visually lossless. `+ 0` folds -0 into 0. */
+const r3 = (n: number) => Math.round(n * 1000) / 1000 + 0;
+
 export function polarToWorld(angleRad: number, radius: number): WorldPoint {
   return {
-    x: Math.sin(angleRad) * radius,
-    y: -Math.cos(angleRad) * radius,
+    x: r3(Math.sin(angleRad) * radius),
+    y: r3(-Math.cos(angleRad) * radius),
   };
 }
 
