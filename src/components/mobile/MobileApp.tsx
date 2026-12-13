@@ -53,6 +53,8 @@ export default function MobileApp({ onOpenSearch, onOpenHelp, navSignal }: Mobil
   const [route, setRoute] = useState<MobileRoute>({ name: "home" });
   const routeRef = useRef<MobileRoute>({ name: "home" });
   const stackRef = useRef<MobileRoute[]>([]);
+  // Mirror of stackRef.length for render (refs can't be read during render).
+  const [stackDepth, setStackDepth] = useState(0);
   const [menuOpen, setMenuOpen] = useState(false);
   const [callMenuOpen, setCallMenuOpen] = useState(false);
   const [activePrinciple, setActivePrinciple] = useState(1);
@@ -88,6 +90,7 @@ export default function MobileApp({ onOpenSearch, onOpenHelp, navSignal }: Mobil
   const push = useCallback(
     (next: MobileRoute) => {
       stackRef.current.push(routeRef.current);
+      setStackDepth(stackRef.current.length);
       if (typeof window !== "undefined") {
         try {
           window.history.pushState({ playbookMobileRoute: next.name }, "");
@@ -104,6 +107,7 @@ export default function MobileApp({ onOpenSearch, onOpenHelp, navSignal }: Mobil
 
   const goBack = useCallback(() => {
     const prev = stackRef.current.pop();
+    setStackDepth(stackRef.current.length);
     if (prev) {
       if (typeof window !== "undefined" && window.history.state?.playbookMobileRoute) {
         expectPopRef.current = true;
@@ -124,6 +128,7 @@ export default function MobileApp({ onOpenSearch, onOpenHelp, navSignal }: Mobil
       }
       if (stackRef.current.length > 0) {
         const prev = stackRef.current.pop()!;
+        setStackDepth(stackRef.current.length);
         navigate(prev);
       }
     };
@@ -135,6 +140,7 @@ export default function MobileApp({ onOpenSearch, onOpenHelp, navSignal }: Mobil
     (tab: TopTab) => {
       setMenuOpen(false);
       stackRef.current = [];
+      setStackDepth(0);
       if (tab === "home") navigate({ name: "home" });
       else if (tab === "parts") navigate({ name: "parts" });
       else if (tab === "practice") navigate({ name: "drills" });
@@ -308,11 +314,18 @@ export default function MobileApp({ onOpenSearch, onOpenHelp, navSignal }: Mobil
         onOverflow: () => setCallMenuOpen(true),
       };
     }
-    if (route.name === "home" || route.name === "parts") {
+    // Tab roots show the menu; drills/calls only show "back" when they were
+    // pushed from somewhere deeper (e.g. a Part card), not when reached via tab.
+    if (
+      route.name === "home" ||
+      route.name === "parts" ||
+      (route.name === "calls" && stackDepth === 0) ||
+      (route.name === "drills" && !route.practicing && stackDepth === 0)
+    ) {
       return { kind: "menu" };
     }
     return { kind: "back" };
-  }, [bookmarks, route, shareNode, toggleBookmark]);
+  }, [bookmarks, route, shareNode, toggleBookmark, stackDepth]);
 
   const showNav = showBottomNavForRoute(route);
   const activeTab = activeTabForRoute(route);
