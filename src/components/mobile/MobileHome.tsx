@@ -139,7 +139,7 @@ export default function MobileHome({
               <span className="block font-sans text-[13.5px] font-semibold leading-tight text-[#F4F0E8]">
                 {continueEntry.kindLabel}
               </span>
-              <span className="mt-0.5 text-[12.5px] leading-snug text-[#B9BAC0]">
+              <span className="mt-0.5 line-clamp-2 text-[12.5px] leading-snug text-[#B9BAC0]">
                 {continueEntry.label}
               </span>
               <span className="mt-2 flex items-center gap-2.5">
