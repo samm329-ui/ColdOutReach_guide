@@ -3174,13 +3174,13 @@
    },
    {
     "num": 26,
-    "title": "Malt Drink Protein: Get the Relevant Contact",
+    "title": "Malt drink protein: get the relevant contact",
     "useItWhen": "Use it when: a warm yes needs to be turned into a concrete next action.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Good afternoon! How's it going? This is \\[Name\\], calling from \\[Company Name\\]."
+       "Good afternoon! How's it going? This is \\[Name\\]. I'm calling from \\[Company Name\\]."
       ]
      },
      {
@@ -3192,9 +3192,24 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Do you remember that amazing malt drink we used to have during childhood? Well, we're actually launching a new flavour called \\[Product Name\\] Protein.",
-       "It's a fermented yeast-based, gut-friendly protein — no artificial sweeteners, no added preservatives, and it's gluten-free.",
-       "Protein by itself is great, but we wanted to take it a step further by combining it with fibre, because most of us don't get enough fibre in our daily diet.",
+       "Do you remember that amazing malt drink we used to have during our childhood? Well, we're actually launching a new flavour called \\[Product Name\\] Protein."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "It's a fermented yeast-based, gut-friendly protein. It doesn't contain artificial sweeteners or added preservatives, and it's also gluten-free."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Protein by itself is great, but we wanted to take it a step further by combining protein with fibre, because most of us don't get enough fibre in our daily diet."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "I wanted to check whether you'd be open to keeping this product in your pantry."
       ]
      },
@@ -3207,7 +3222,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Amazing! Can I make the process a little easier? If you could share a contact number, I can get in touch with the relevant person directly and take things forward myself."
+       "Amazing! Can I make the process a little easier? If you could share a contact number, I can probably get in touch with the relevant person directly and take things forward myself."
       ]
      },
      {
@@ -3221,9 +3236,15 @@
       "paras": [
        "Perfect. Thank you so much. Have an amazing day!"
       ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Thank you. You too."
+      ]
      }
     ],
-    "endState": "Referral contact to be shared.",
+    "endState": "referral contact to be shared",
     "lineStart": 1252,
     "lineEnd": 1279,
     "segmentLines": 28
