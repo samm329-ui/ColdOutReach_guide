@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Geist_Mono, Inter } from "next/font/google";
+import {
+  Cormorant_Garamond,
+  Geist_Mono,
+  Inter,
+  Patrick_Hand,
+  Permanent_Marker,
+} from "next/font/google";
 import "./globals.css";
 
 const serif = Cormorant_Garamond({
@@ -22,6 +28,20 @@ const mono = Geist_Mono({
   display: "swap",
 });
 
+const hand = Patrick_Hand({
+  weight: "400",
+  subsets: ["latin"],
+  variable: "--font-hand",
+  display: "swap",
+});
+
+const marker = Permanent_Marker({
+  weight: "400",
+  subsets: ["latin"],
+  variable: "--font-marker",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
   title: "Cold Calling Playbook — Interactive Knowledge Canvas",
   description:
@@ -32,7 +52,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${serif.variable} ${sans.variable} ${mono.variable} h-full antialiased`}
+      className={`${serif.variable} ${sans.variable} ${mono.variable} ${hand.variable} ${marker.variable} h-full antialiased`}
     >
       <body className="min-h-full">{children}</body>
     </html>
