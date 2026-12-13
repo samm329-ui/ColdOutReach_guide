@@ -143,6 +143,7 @@ export default function Home() {
   const animRafRef = useRef<number | null>(null);
   const initializedRef = useRef(false);
   const mountAtRef = useRef(0);
+  const mainRef = useRef<HTMLElement>(null);
   const [canvasReady, setCanvasReady] = useState(false);
 
   // Sync mobile breakpoint & reduced-motion preference on mount
@@ -767,23 +768,33 @@ export default function Home() {
           {/* Center Workspace: Visualization Canvas + Contextual Right Panel */}
           <div className="relative flex min-h-0 flex-1">
             <main
+              ref={mainRef}
               className="relative min-w-0 flex-1 transition-opacity duration-300"
-              style={{ opacity: canvasReady ? 1 : 0 }}
+              style={{ opacity: surface === "flow" || canvasReady ? 1 : 0 }}
             >
-              <KnowledgeCanvas
-                activePart={activePart}
-                selectedId={selectedId}
-                viewMode={viewMode}
-                camera={camera}
-                fitZoom={fitZoom}
-                reducedMotion={reducedMotion}
-                onCameraChange={handleManualCamera}
-                onWheelZoom={handleWheelZoom}
-                onViewportResize={handleViewportResize}
-                onSelectNode={handleSelectNode}
-                onResetFit={() => goFitView()}
-                layoutMode={layoutMode}
-              />
+              {surface === "flow" ? (
+                <CallFlow
+                  key={flowNonce}
+                  onOpenNode={handleSelectNode}
+                  onOpenMap={openMapView}
+                  onOpenSearch={() => setSearchOpen(true)}
+                />
+              ) : (
+                <KnowledgeCanvas
+                  activePart={activePart}
+                  selectedId={selectedId}
+                  viewMode={viewMode}
+                  camera={camera}
+                  fitZoom={fitZoom}
+                  reducedMotion={reducedMotion}
+                  onCameraChange={handleManualCamera}
+                  onWheelZoom={handleWheelZoom}
+                  onViewportResize={handleViewportResize}
+                  onSelectNode={handleSelectNode}
+                  onResetFit={() => goFitView()}
+                  layoutMode={layoutMode}
+                />
+              )}
             </main>
 
             {/* Zone C: Desktop Side Contextual Panel (inline flex on xl+, floating right drawer on md..xl) */}
