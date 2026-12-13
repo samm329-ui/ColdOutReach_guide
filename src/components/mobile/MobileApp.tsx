@@ -359,6 +359,7 @@ export default function MobileApp({ onOpenSearch, onOpenHelp, navSignal }: Mobil
           <MobileHome
             continueEntry={continueEntry}
             onExplore={() => push({ name: "parts" })}
+            onObjections={() => openPart(3)}
             onContinue={(entry) => openNodeId(entry.id)}
           />
         )}
