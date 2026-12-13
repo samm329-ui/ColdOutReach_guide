@@ -1569,3 +1569,77 @@ g[data-node-id]:hover {
   opacity: 1;
 }
 
+.flow-move {
+  margin-top: 12px;
+  border: 1.5px dashed var(--line-strong);
+  border-radius: 12px;
+  background: var(--panel);
+  padding: 12px;
+}
+
+.flow-story-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.flow-solid-btn,
+.flow-outline-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: transform 150ms ease, box-shadow 150ms ease, border-color 150ms ease,
+    color 150ms ease;
+}
+.flow-solid-btn {
+  border: 1.5px solid var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+  box-shadow: 2px 2px 0 rgba(15, 118, 110, 0.22);
+}
+.flow-outline-btn {
+  border: 1.5px solid var(--line-neutral-strong);
+  background: var(--panel);
+  color: var(--fg);
+  box-shadow: 2px 2px 0 var(--accent-subtle);
+}
+.flow-solid-btn:hover,
+.flow-outline-btn:hover {
+  transform: translate(-1px, -1px);
+}
+.flow-outline-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.flow-empty {
+  border: 1.5px dashed var(--line-strong);
+  border-radius: 18px 22px 20px 16px;
+  background: color-mix(in srgb, var(--panel) 82%, transparent);
+  padding: 22px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-live-dot,
+  .flow-story {
+    animation: none !important;
+  }
+  .flow-card,
+  .flow-card-main,
+  .flow-filter,
+  .flow-ghost-btn,
+  .flow-search,
+  .flow-expand {
+    transition: none !important;
+  }
+  .flow-card:hover {
+    transform: none;
+  }
+}
