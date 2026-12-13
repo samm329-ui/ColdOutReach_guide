@@ -3435,7 +3435,7 @@
    },
    {
     "num": 29,
-    "title": "Transparent Pricing, and \"The Best Cold Caller Ever\" Invite Title",
+    "title": "Transparent pricing, and \"the best cold caller ever\" invite title",
     "useItWhen": "Use it when: they say they already work with an agency, and you want to personalise the calendar invite.",
     "blocks": [
      {
@@ -3471,7 +3471,7 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "We work with an agency. Any activity we do will have to go through them."
+       "We work with an agency. Any activity that we do will have to go through them."
       ]
      },
      {
@@ -3489,20 +3489,25 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "One of the models we've introduced addresses a problem most brands face: they don't really know how much they're paying the creator. So we've introduced transparent pricing — you never pay us directly; you always pay the creator, and the creator pays us. Think of us like brokers in real estate. The brand never overpays."
+       "One of the models we've introduced addresses a problem most brands face: they don't really know how much they're paying the creator. So we've introduced something called transparent pricing. Basically, you never pay us directly; you always pay the creator, and the creator pays us. Think of us like brokers in real estate. The brand never overpays."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "So what we can do is — you can email me your details."
+       "So, what we can do is, you can email me your details."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Absolutely. I'll send you an email immediately. But what I'd really like to do is make sure the information I send is actually relevant to you. What often happens with emails is that people receive a lot of random information and it's difficult to know what's useful.",
-       "What I'd recommend is a quick 15-minute call. I can put something more specific together for you, so when I send the email afterwards, it'll actually match your requirements. Does that make sense?"
+       "Absolutely. I'll send you an email immediately. But what I'd really like to do is make sure the information I send is actually relevant to you. What often happens with emails is that people receive a lot of random information, and it's difficult to know what's useful."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "What I'd recommend is that we have a quick 15-minute call. I can put together something more specific for you, so when I send the email afterwards, it'll be relevant to your requirements. Does that make sense?"
       ]
      },
      {
@@ -3544,11 +3549,11 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "See you on Tuesday at 2 p.m."
+       "CEO on Tuesday at 2 p.m."
       ]
      }
     ],
-    "endState": "Meeting Tuesday at 2 p.m., custom invite title.",
+    "endState": "meeting Tuesday at 2 p.m., custom invite title",
     "lineStart": 1348,
     "lineEnd": 1393,
     "segmentLines": 46
