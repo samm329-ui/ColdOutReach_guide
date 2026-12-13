@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { objectionStats } from "@/lib/objections";
 import { HelpIcon, PartIcon, SearchIcon } from "./PlaybookIcons";
 
 interface TopBarProps {
@@ -8,6 +9,9 @@ interface TopBarProps {
   onOpenSearch: () => void;
   onOpenHelp: () => void;
   onToggleTabletNav: () => void;
+  surface: "flow" | "map";
+  onShowFlow: () => void;
+  onShowMap: () => void;
 }
 
 export default function TopBar({
@@ -15,6 +19,9 @@ export default function TopBar({
   onOpenSearch,
   onOpenHelp,
   onToggleTabletNav,
+  surface,
+  onShowFlow,
+  onShowMap,
 }: TopBarProps) {
   return (
     <header className="reveal-item relative z-30 flex h-[var(--topbar-h)] shrink-0 items-center justify-between gap-3 border-b border-[rgba(241,239,233,0.05)] bg-[var(--bg-2)]/55 px-4 shadow-[0_6px_20px_rgba(0,0,0,0.12)] backdrop-blur-lg">
@@ -43,7 +50,7 @@ export default function TopBar({
               COLD CALLING PLAYBOOK
             </span>
             <span className="mt-0.5 block truncate font-serif text-[11px] italic leading-none text-[var(--gold)]">
-              Interactive Knowledge Canvas
+              Objection-first call flow
             </span>
           </span>
         </button>
@@ -56,18 +63,60 @@ export default function TopBar({
       <button
         type="button"
         onClick={onFitView}
-        title="Reset to complete overview"
+        title={surface === "flow" ? "Back to the answer board" : "Reset to complete overview"}
         className="hidden lg:inline-flex shrink-0 items-center gap-2.5 whitespace-nowrap rounded-full border border-[var(--line-strong)] bg-[var(--panel)]/80 px-5 py-1.5 text-[11px] font-medium tracking-[0.22em] text-[var(--fg-secondary)] shadow-[inset_0_1px_0_rgba(213,166,90,0.12)] transition hover:border-[var(--gold)] hover:text-[var(--fg)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold)]"
       >
-        <span><span className="text-[var(--gold-bright)]">8</span> PARTS</span>
-        <span aria-hidden="true" className="text-[var(--gold)]">•</span>
-        <span><span className="text-[var(--gold-bright)]">33</span> CALLS</span>
-        <span aria-hidden="true" className="text-[var(--gold)]">•</span>
-        <span><span className="text-[var(--gold-bright)]">8</span> DRILLS</span>
+        {surface === "flow" ? (
+          <>
+            <span><span className="text-[var(--gold-bright)]">{objectionStats.objections}</span> OBJECTIONS</span>
+            <span aria-hidden="true" className="text-[var(--gold)]">•</span>
+            <span><span className="text-[var(--gold-bright)]">{objectionStats.recipes}</span> SCRIPTS</span>
+            <span aria-hidden="true" className="text-[var(--gold)]">•</span>
+            <span><span className="text-[var(--gold-bright)]">{objectionStats.calls}</span> CALLS</span>
+          </>
+        ) : (
+          <>
+            <span><span className="text-[var(--gold-bright)]">8</span> PARTS</span>
+            <span aria-hidden="true" className="text-[var(--gold)]">•</span>
+            <span><span className="text-[var(--gold-bright)]">33</span> CALLS</span>
+            <span aria-hidden="true" className="text-[var(--gold)]">•</span>
+            <span><span className="text-[var(--gold-bright)]">8</span> DRILLS</span>
+          </>
+        )}
       </button>
 
       {/* Right Action Controls */}
       <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+        <div
+          className="hidden sm:flex items-center rounded-full border border-[var(--line)] bg-[var(--panel)]/70 p-0.5"
+          role="group"
+          aria-label="Switch between the answer board and the map"
+        >
+          <button
+            type="button"
+            onClick={onShowFlow}
+            aria-pressed={surface === "flow"}
+            className={`rounded-full px-2.5 py-1 text-[11px] font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold)] ${
+              surface === "flow"
+                ? "bg-[var(--accent)] text-white shadow-[1px_1px_0_rgba(15,118,110,0.2)]"
+                : "text-[var(--fg-secondary)] hover:text-[var(--accent)]"
+            }`}
+          >
+            Flow
+          </button>
+          <button
+            type="button"
+            onClick={onShowMap}
+            aria-pressed={surface === "map"}
+            className={`rounded-full px-2.5 py-1 text-[11px] font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold)] ${
+              surface === "map"
+                ? "bg-[var(--accent)] text-white shadow-[1px_1px_0_rgba(15,118,110,0.2)]"
+                : "text-[var(--fg-secondary)] hover:text-[var(--accent)]"
+            }`}
+          >
+            Map
+          </button>
+        </div>
         <button
           type="button"
           onClick={onOpenSearch}
