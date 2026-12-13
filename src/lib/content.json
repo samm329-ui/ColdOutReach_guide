@@ -1034,7 +1034,7 @@
    },
    {
     "num": 6,
-    "title": "Doctor with No Time: Introduce the AI Clone",
+    "title": "Doctor with no time: introduce the AI clone",
     "useItWhen": "Use it when: the objection is \"I don't have time to create content\".",
     "blocks": [
      {
@@ -1044,18 +1044,33 @@
       ]
      },
      {
-      "speaker": "Speaker 2 (Doctor)",
+      "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Yes, speaking."
+       "My name is \\[Name\\], and I'm calling from \\[Company Name\\]. We help build personal brands with the help of AI."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "My name is \\[Name\\], and I'm calling from \\[Company Name\\]. We help build personal brands with the help of AI.",
-       "I know it's a Thursday morning and you must be quite busy. But if I'm not sounding like someone trying to sell you a credit card, I'd like you to give me just two minutes of your time.",
-       "I searched for you on Google, but I couldn't find any significant online presence.",
-       "We all know how important an online presence is for a business to grow today. Despite that, is there any particular reason yours is so weak?"
+       "I know it's a Thursday morning, and I'm sure you must be quite busy. But if I'm not sounding like someone trying to sell you a credit card, I'd like you to give me just two minutes of your time."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "I searched for you on Google, but I couldn't find any significant online presence."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Now, sir, we all know how important an online presence is for a business to grow in today's world."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Despite that, is there any particular reason why your online presence is so weak?"
       ]
      },
      {
@@ -1067,8 +1082,18 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "As you mentioned, you don't have time. So what we can do is create your AI clone.",
-       "Your AI clone will speak on your behalf and create content without requiring your personal time in the process.",
+       "As you mentioned, you don't have time. So, in this case, what we can do is create your AI clone."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Your AI clone will speak on your behalf and create content for you without requiring you to invest your personal time in the process."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "To discuss this further, can we meet sometime within the next hour, around 12:15 PM?"
       ]
      },
@@ -1081,11 +1106,11 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Great. I'll see you at 12:15."
+       "Great. So, I'll see you at 12:15."
       ]
      }
     ],
-    "endState": "Meeting at 12:15.",
+    "endState": "meeting at 12:15",
     "lineStart": 506,
     "lineEnd": 537,
     "segmentLines": 32
