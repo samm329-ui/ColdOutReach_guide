@@ -909,14 +909,19 @@
    },
    {
     "num": 5,
-    "title": "Festival at Home, Boosted Posts, After-Lunch Meeting",
-    "useItWhen": "Use it when: the prospect can't talk now, but you can diagnose a real problem in one minute.",
+    "title": "Festival at home, boosted posts, after-lunch meeting",
+    "useItWhen": "Use it when: the prospect cannot talk now, but you can diagnose a real problem in one minute.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello. Hi, Mr. \\[Person A\\]. How are you, sir?",
-       "My name is \\[Name\\], and I'm calling from \\[Company Name\\]. Just let me know if I'm catching you at the right time."
+       "Hello. Hi, Mr. \\[Person A\\]. How are you, sir?"
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "My name is \\[Name\\], and I'm calling you from \\[Company Name\\]. Just let me know if I'm catching you at the right time."
       ]
      },
      {
@@ -928,9 +933,25 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "No problem, sir. Just before I hang up, let me tell you why I called.",
-       "I checked your social media. You post quite frequently, but somewhere along the way, you're not really growing. And until people start coming to your page, it simply won't grow.",
-       "Do you use this page for promotions? Do you boost your posts?"
+       "No problem, sir. Just before I hang up, let me tell you why I called."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Basically, I checked your social media. You post quite frequently there, but somewhere along the way, you're not really able to grow."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "And until people start coming to your page, it simply won't grow."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Do you use this page for promotions? Do you boost your posts on this page?"
       ]
      },
      {
@@ -966,7 +987,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Then why isn't it working despite that?"
+       "Okay, then why isn't it working despite that?"
       ]
      },
      {
@@ -978,13 +999,25 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Absolutely. So I can help you grow your personal brand. If what I'm saying makes logical sense to you, can we meet sometime today, around 2–3 PM?"
+       "Absolutely."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "So, I can help you grow your personal brand."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "If what I'm saying makes logical sense to you, can we meet sometime today, around 2–3 PM?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "After lunch would be fine. Anytime after 2 PM works."
+       "After lunch would be fine. No problem. Anytime after 2 PM works."
       ]
      },
      {
@@ -994,7 +1027,7 @@
       ]
      }
     ],
-    "endState": "Meeting after 2 PM.",
+    "endState": "meeting after 2 PM",
     "lineStart": 466,
     "lineEnd": 505,
     "segmentLines": 40
