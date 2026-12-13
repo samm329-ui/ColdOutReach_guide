@@ -3334,13 +3334,13 @@
    },
    {
     "num": 28,
-    "title": "Paddle Follow-Up: Year-End Freeze, Book Next Week",
+    "title": "Paddle follow-up: year-end freeze, book next week",
     "useItWhen": "Use it when: a known prospect says everything is frozen. Aim for the introduction, not the business.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Is that \\[Name\\] speaking? We spoke a while back — you were playing paddle when I cold-called you. Is this a good time to speak?"
+       "Is that \\[Name\\] speaking? We spoke a while back. You were playing paddle when I cold-called you. Is this a good time to speak?"
       ]
      },
      {
@@ -3352,43 +3352,43 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "We run an influencer marketing and talent management company out of Dubai. I wanted to find out whether you're currently looking for any kind of influencer marketing or talent management services."
+       "So, we run an influencer marketing and talent management company out of Dubai. I wanted to find out whether you guys are currently looking for any kind of influencer marketing or talent management services."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "As of now, we're at the end of the year and I think everything is frozen."
+       "As of now, we're at the end of the year, and I think everything is frozen."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Of course, 100%. I understand. There's probably nothing much happening right now. And I don't expect to get your business today through a cold call. My hope with this conversation is to schedule a quick 15-minute call, introduce you to the talent I work with, and see whether that might even be relevant to you. Does that make sense?"
+       "Of course, 100%. I understand. There's probably nothing much that's going to happen right now. The thing is, I don't expect to get your business today through a cold call. My hope with this conversation is to see if we can schedule a quick 15-minute call, introduce you to the talent I work with, and see whether that might even be relevant to you. Does that make sense?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Okay, we can do it next week."
+       "Okay, we can do it next week, if possible."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "100%. Next week works. When do you think would be the best time?"
+       "100%. Next week works. When do you think would be the best time for you?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Monday would be all right."
+       "Monday, would be all right."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Would the second half of the day work?"
+       "Would the second half of the day work for you?"
       ]
      },
      {
@@ -3400,7 +3400,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Can I get your email address so I can send a calendar invite?"
+       "Can I get your email address so I can send you a calendar invitation?"
       ]
      },
      {
@@ -3412,7 +3412,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "All right, awesome. I'll see you on Monday the second, then."
+       "All right, awesome. I'll see you on Monday the second, then. All right?"
       ]
      },
      {
@@ -3428,7 +3428,7 @@
       ]
      }
     ],
-    "endState": "Meeting Monday, calendar invite to \\[Email Address\\].",
+    "endState": "meeting Monday, calendar invite to \\[Email Address\\]",
     "lineStart": 1310,
     "lineEnd": 1347,
     "segmentLines": 38
