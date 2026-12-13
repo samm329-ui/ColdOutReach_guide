@@ -1307,7 +1307,7 @@
    },
    {
     "num": 9,
-    "title": "Doctor Who Shoots His Own Videos: Honest Answer, Graceful Close",
+    "title": "Doctor who shoots his own videos: honest answer, graceful close",
     "useItWhen": "Use it when: the prospect already does the work themselves and you must say what is genuinely true.",
     "blocks": [
      {
@@ -1325,7 +1325,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hey, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. This is a cold call, but I promise this won't be a typical sales call. We help professionals build their personal brands with the help of AI. I wanted to understand something from you: what's the biggest challenge you face when it comes to creating content?"
+       "Hey, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. So, this is a cold call, but I promise this won't be a typical sales call. We're looking at helping professionals build their personal brands with the help of AI. I wanted to understand something from you. What's the biggest challenge you face when it comes to creating content?"
       ]
      },
      {
@@ -1349,7 +1349,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Can I be completely honest with you? If you have the time and you're comfortable shooting your own videos, there's honestly nothing better than that. No AI in the world can replace your originality. But that shouldn't mean your content becomes inconsistent."
+       "Can I be completely honest with you? If you have the time and you're comfortable shooting your own videos, there's honestly nothing better than that. No AI in the world can replace your originality. But at the same time, that shouldn't mean your content becomes inconsistent."
       ]
      },
      {
@@ -1361,7 +1361,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "That's a fair question. It's not just about your camera quality or how you shoot the video. It's really about the content itself — how it's structured, what you're communicating, and how consistently you're reaching your audience. That's where we can help."
+       "That's a fair question. It's not just about your camera quality or how you're shooting the video. It's really about the content itself, how it's structured, what you're communicating, and how consistently you're reaching your audience. That's where we can help you."
       ]
      },
      {
@@ -1407,7 +1407,7 @@
       ]
      }
     ],
-    "endState": "Decision date requested, warm exit.",
+    "endState": "decision date requested, warm exit",
     "lineStart": 610,
     "lineEnd": 649,
     "segmentLines": 40
