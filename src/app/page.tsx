@@ -755,10 +755,13 @@ export default function Home() {
         {/* Right Main Column (TopBar + Center Canvas/Panel) */}
         <div className="flex min-w-0 flex-1 flex-col">
           <TopBar
-            onFitView={handleSelectOverview}
+            onFitView={handleFitView}
             onOpenSearch={() => setSearchOpen(true)}
             onOpenHelp={() => setHelpOpen(true)}
             onToggleTabletNav={() => setTabletNavOpen(true)}
+            surface={surface}
+            onShowFlow={openFlowHome}
+            onShowMap={openMapView}
           />
 
           {/* Center Workspace: Visualization Canvas + Contextual Right Panel */}
