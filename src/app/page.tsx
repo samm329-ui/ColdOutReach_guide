@@ -337,6 +337,33 @@ export default function Home() {
     animateCameraTo(fit, MOTION.duration.cameraNavMs);
   }, [animateCameraTo, consumeMobileHistory]);
 
+  // The objection board is home. Opening it clears the detail panel, the
+  // focused map region and any search inside the board (via a remount key).
+  const openFlowHome = useCallback(() => {
+    panelOpenTokenRef.current += 1;
+    setPanelClosing(false);
+    selectedIdRef.current = null;
+    setSelectedId(null);
+    setActivePart(null);
+    setViewMode("fit");
+    userMovedRef.current = false;
+    prevCameraRef.current = null;
+    setFlowNonce((nonce) => nonce + 1);
+    setSurface("flow");
+  }, []);
+
+  const openMapView = useCallback(() => {
+    setSurface("map");
+    goFitView();
+  }, [goFitView]);
+
+  // "Fit" means: back to the board while reading answers, reset the map
+  // while exploring the canvas.
+  const handleFitView = useCallback(() => {
+    if (surface === "map") goFitView();
+    else openFlowHome();
+  }, [goFitView, openFlowHome, surface]);
+
   // Single flight path for every selection entry point (canvas click,
   // panel links, search, arrows, sidebar): set selection and fly the
   // camera to the target. The panel reveals immediately and grows
@@ -390,11 +417,13 @@ export default function Home() {
   );
 
   const handleSelectOverview = useCallback(() => {
-    goFitView();
-  }, [goFitView]);
+    openFlowHome();
+  }, [openFlowHome]);
 
   const handleSelectPartFromNav = useCallback(
     (part: number) => {
+      // Sidebar parts are map regions; the answer board stays the home.
+      setSurface("map");
       focusPartRegion(part, defaultNodeForPart(part, selectedId));
     },
     [focusPartRegion, selectedId],
@@ -699,16 +728,16 @@ export default function Home() {
         zoomBy(0.8);
       } else if (e.key === "0") {
         e.preventDefault();
-        goFitView();
+        handleFitView();
       }
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [closePanel, goFitView, helpOpen, searchOpen, selectedId, stepCycle, tabletNavOpen, zoomBy]);
+  }, [closePanel, goFitView, handleFitView, helpOpen, searchOpen, selectedId, stepCycle, tabletNavOpen, zoomBy]);
 
   return (
     <div
-      data-theme="light"
+      data-theme="dark"
       className={`h-dvh w-full overflow-hidden bg-[var(--bg)] text-[var(--fg)] ${tabHidden ? "tab-hidden" : ""}`}
     >
       {/* ================= DESKTOP & TABLET THREE-ZONE SHELL (md+) ================= */}
