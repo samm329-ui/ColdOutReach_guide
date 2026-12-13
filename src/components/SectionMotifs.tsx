@@ -457,7 +457,7 @@ export default function SectionMotifs({
                 x={x0 + 58}
                 y={y0 + 70}
                 className="font-serif"
-                fontSize={12}
+                fontSize={13.5}
                 fontStyle="italic"
                 fill="var(--fg-secondary)"
               >
@@ -677,7 +677,7 @@ export default function SectionMotifs({
                 x={x0 + 56}
                 y={y0 + 89}
                 className="font-serif"
-                fontSize={11.5}
+                fontSize={13.5}
                 fontStyle="italic"
                 fill="var(--fg-secondary)"
               >
@@ -941,7 +941,7 @@ export default function SectionMotifs({
                 x={x0 + 64}
                 y={y0 + 70}
                 className="font-serif"
-                fontSize={12}
+                fontSize={13.5}
                 fontStyle="italic"
                 fill="var(--fg-secondary)"
               >
@@ -1146,7 +1146,7 @@ export default function SectionMotifs({
                 x={x0 + 22}
                 y={y0 + 70}
                 className="font-serif"
-                fontSize={11.5}
+                fontSize={13.5}
                 fontStyle="italic"
                 fill="var(--fg-secondary)"
               >
@@ -1350,7 +1350,7 @@ export default function SectionMotifs({
                 x={x0 + 22}
                 y={y0 + 70}
                 className="font-serif"
-                fontSize={12}
+                fontSize={13.5}
                 fontStyle="italic"
                 fill="var(--fg-secondary)"
               >
@@ -1583,7 +1583,7 @@ export default function SectionMotifs({
                 x={x0 + 56}
                 y={y0 + 67}
                 className="font-serif"
-                fontSize={11.5}
+                fontSize={13.5}
                 fontStyle="italic"
                 fill="var(--fg-secondary)"
               >
