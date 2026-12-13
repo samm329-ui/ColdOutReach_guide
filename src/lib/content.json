@@ -3780,8 +3780,8 @@
    },
    {
     "num": 32,
-    "title": "Personal Number: Send the Deck, Call Back Later",
-    "useItWhen": "Use it when: they won't take a call right now. Take the small win and include the post-call reflection.",
+    "title": "Personal number: send the deck, call back later",
+    "useItWhen": "Use it when: they will not take a call right now. Take the small win and include the post-call reflection.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
@@ -3798,7 +3798,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "This is \\[Name\\]. I'm calling from \\[Company Name\\]."
+       "This is \\[Name\\]. I'm calling you from \\[Company Name\\]."
       ]
      },
      {
@@ -3816,19 +3816,7 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "\\[Laughs\\] Wait, really?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
        "No, no. I got it from this app called \\[App Name\\]."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "\\[Laughs\\] Fair enough."
       ]
      },
      {
@@ -3852,32 +3840,37 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I see. We just ended our contract with one agency, and we might consider getting another."
+       "I see. Let me tell you something. We just ended our contract with one agency, and we might consider getting another agency."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Oh, that's great!",
+       "Oh, that's awesome!"
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "As much as I'd love to send you a random pitch deck, everybody in the influencer marketing space seems to have the same pitch deck. What I'd genuinely suggest is that we hop on a quick 15-minute call. I can walk you through what makes us different."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I agree with what you're saying, but we're currently quite tied up. Over the next few weeks, jumping on a call would be impossible."
+       "I agree with what you're saying, but we're currently quite tied up with a lot of things. At least over the next few weeks, jumping on a call would be impossible."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "That's completely understandable. So the only way I can help right now is by sending you the pitch deck."
+       "That's completely understandable. So, the only way I can help right now is by sending you the pitch deck."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "That would definitely help. That's more than enough."
+       "That would definitely help. That's more than enough from you."
       ]
      },
      {
@@ -3893,14 +3886,19 @@
       ]
      },
      {
-      "speaker": "Speaker 1 (Caller — Post-Call Reflection)",
+      "speaker": "Speaker 1 (Caller - Post-call reflection)",
       "paras": [
-       "I hate sending pitch decks, but he was actually super sweet about it, even when I tried to push for a meeting. I genuinely feel what he's saying is truthful. I'd rather just send him the deck and call him back a couple of weeks from now.",
+       "I hate sending pitch decks, but he was actually super sweet about it, even when I tried to push for a meeting. I genuinely feel that what he's saying is truthful. I'd rather just send him the deck and call him back a couple of weeks from now."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "There are times when you let somebody go, and there are times when you fucking hold on to their ass!"
       ]
      }
     ],
-    "endState": "Pitch deck sent, call back in a couple of weeks.",
+    "endState": "pitch deck sent, call back in a couple of weeks",
     "lineStart": 1474,
     "lineEnd": 1523,
     "segmentLines": 50
