@@ -2353,7 +2353,7 @@
    },
    {
     "num": 19,
-    "title": "44,000 Followers but Dead-End Leads",
+    "title": "44,000 followers but dead-end leads",
     "useItWhen": "Use it when: the prospect confuses followers with patients and needs the branding-versus-ads distinction.",
     "blocks": [
      {
@@ -2371,31 +2371,43 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "My name is \\[Name\\], and I'm calling from \\[Company Name\\]. You can hang up immediately if you don't need any help increasing the number of leads for your clinic. Is this a good time to talk?"
+       "My name is \\[Name\\], and I'm calling from \\[Company Name\\]. You can hang up immediately if you don't need any help increasing the number of leads for your clinic. So, let me know if this is a good time to talk."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, go ahead."
+       "Yes, yes. Go ahead."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I noticed you have around 44,000 followers. You've had this account for about one and a half to two years, right?"
+       "I noticed you have around 44,000 followers. You've had this account for about one and a half to two years now, right?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes. As a doctor, what I really need is patients. I've been getting a lot of enquiries, but most turn out to be dead-end leads."
+       "Yes. As a doctor, what I really need is patients. I've been getting a lot of enquiries about consultations, but most of them turn out to be dead-end leads."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I understand. Take a doctor with 1.5 million followers — she has a lot of authority in the market. But when we evaluate how many people actually visit her clinic, that number doesn't even reach one percent."
+       "I understand. For example, if I talk about a doctor who has around 1.5 million followers, she has a lot of authority in the market."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yes."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Right. But at the same time, when we evaluate how many people actually visit her clinic from among her followers, that number doesn't even reach one percent."
       ]
      },
      {
@@ -2407,19 +2419,31 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "People can follow you from anywhere, but that doesn't mean they'll come to your clinic. So personal branding is absolutely important — but you cannot directly correlate it with patient footfall. For increasing direct footfall, you have to work with advertisements as well."
+       "And there's a simple reason for that. People can follow you from anywhere, but that doesn't necessarily mean they'll come to your clinic. Correct?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, I understand. I'd like to explore how this works."
+       "Correct."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Absolutely. Rather than getting into all the details over the phone, let's connect for a short meeting. I can understand your requirements better and show you how we can approach this."
+       "So, personal branding is absolutely important, but you cannot directly correlate it with patient footfall. For increasing direct footfall, you have to work with advertisements as well."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yes, I understand. I'd like to explore how this works and what you can do for my clinic."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Absolutely. Rather than getting into all the details over a phone call, let's connect for a short meeting. I can understand your requirements better and show you how we can approach this."
       ]
      },
      {
@@ -2431,11 +2455,29 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Perfect. I'll schedule a meeting and share the details with you. Thank you. Looking forward to speaking with you this evening. Have a good day!"
+       "Perfect. I'll schedule a meeting and share the details with you."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Sure, all right."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Thank you. Looking forward to speaking with you today evening. Have a good day!"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Thank you. You too. Bye!"
       ]
      }
     ],
-    "endState": "Meeting to be scheduled.",
+    "endState": "meeting to be scheduled",
     "lineStart": 988,
     "lineEnd": 1021,
     "segmentLines": 34
