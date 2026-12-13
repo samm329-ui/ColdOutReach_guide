@@ -38,7 +38,7 @@ export function SidebarContent({
             PLAYBOOK
           </span>
           <span className="mt-1.5 block font-serif text-[13px] italic leading-none text-[var(--gold)]">
-            Interactive Knowledge Canvas
+            Objection-first call flow
           </span>
         </button>
       </div>
@@ -80,7 +80,7 @@ export function SidebarContent({
               Overview
             </span>
             <span className="mt-0.5 block truncate text-[11px] leading-tight text-[var(--fg-secondary)]">
-              The complete map
+              Start with what they said
             </span>
           </span>
           <svg

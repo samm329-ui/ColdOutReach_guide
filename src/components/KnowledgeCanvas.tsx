@@ -774,9 +774,9 @@ export default function KnowledgeCanvas({
             <stop offset="100%" stopColor="var(--bg)" stopOpacity="0.95" />
           </radialGradient>
           <radialGradient id="coolHaze" cx="80%" cy="16%" r="78%">
-            <stop offset="0%" stopColor="#466ea0" stopOpacity="0.16" />
-            <stop offset="45%" stopColor="#2a4a6b" stopOpacity="0.07" />
-            <stop offset="75%" stopColor="#2a4a6b" stopOpacity="0" />
+            <stop offset="0%" stopColor="#0f766e" stopOpacity="0.08" />
+            <stop offset="45%" stopColor="#0f766e" stopOpacity="0.035" />
+            <stop offset="75%" stopColor="#0f766e" stopOpacity="0" />
           </radialGradient>
         </defs>
         <rect x="0" y="0" width="100" height="100" fill="url(#canvasVignette)" />
@@ -816,7 +816,7 @@ export default function KnowledgeCanvas({
             <stop offset="100%" stopColor="var(--gold)" stopOpacity="0" />
           </radialGradient>
           <filter id="pbCardGlow" x="-40%" y="-60%" width="180%" height="220%">
-            <feDropShadow dx="0" dy="2" stdDeviation="16" floodColor="#c49a5a" floodOpacity="0.38" />
+            <feDropShadow dx="0" dy="2" stdDeviation="16" floodColor="#0f766e" floodOpacity="0.24" />
           </filter>
           <linearGradient id="cardGlass" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" style={{ stopColor: "var(--panel-elev)" }} stopOpacity="0.97" />
@@ -828,7 +828,7 @@ export default function KnowledgeCanvas({
             <stop offset="100%" stopColor="var(--gold)" stopOpacity="0" />
           </radialGradient>
           <radialGradient id="flareGrad" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor="#f3d9aa" stopOpacity="0.5" />
+            <stop offset="0%" stopColor="#c9e8e4" stopOpacity="0.55" />
             <stop offset="25%" stopColor="var(--gold)" stopOpacity="0.26" />
             <stop offset="60%" stopColor="var(--gold)" stopOpacity="0.08" />
             <stop offset="100%" stopColor="var(--gold)" stopOpacity="0" />

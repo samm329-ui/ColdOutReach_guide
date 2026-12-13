@@ -26,6 +26,7 @@ import { GRAPH } from "@/lib/relationships";
 import Sidebar from "@/components/Sidebar";
 import TopBar from "@/components/TopBar";
 import KnowledgeCanvas from "@/components/KnowledgeCanvas";
+import CallFlow from "@/components/CallFlow";
 import ContextPanel from "@/components/ContextPanel";
 import SearchModal from "@/components/SearchModal";
 import HelpModal from "@/components/HelpModal";
@@ -73,6 +74,8 @@ function defaultNodeForPart(part: number, current: string | null): string {
 }
 
 export default function Home() {
+  const [surface, setSurface] = useState<"flow" | "map">("flow");
+  const [flowNonce, setFlowNonce] = useState(0);
   const [viewMode, setViewMode] = useState<ViewMode>("fit");
   const [activePart, setActivePart] = useState<number | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -140,6 +143,7 @@ export default function Home() {
   const animRafRef = useRef<number | null>(null);
   const initializedRef = useRef(false);
   const mountAtRef = useRef(0);
+  const mainRef = useRef<HTMLElement>(null);
   const [canvasReady, setCanvasReady] = useState(false);
 
   // Sync mobile breakpoint & reduced-motion preference on mount
@@ -303,6 +307,18 @@ export default function Home() {
     [animateCameraTo, cancelCamAnim, cancelGlide, updateCamera, viewMode],
   );
 
+  // The flow board is the first surface, but the reveal flag used to be set
+  // only by KnowledgeCanvas's resize callback. On a cold load that left the
+  // entire main column at opacity 0 with no canvas mounted to clear it.
+  // Measure the flow column here so the camera is fitted and the workspace is
+  // revealed even when the user never opens the map.
+  useEffect(() => {
+    if (surface !== "flow") return;
+    const element = mainRef.current;
+    if (!element) return;
+    handleViewportResize(element.clientWidth, element.clientHeight);
+  }, [handleViewportResize, surface]);
+
   // Consume the mobile history entry pushed for the focus/sheet stack
   // (programmatic close: the resulting popstate is expected and ignored).
   const consumeMobileHistory = useCallback(() => {
@@ -333,6 +349,33 @@ export default function Home() {
     userMovedRef.current = false;
     animateCameraTo(fit, MOTION.duration.cameraNavMs);
   }, [animateCameraTo, consumeMobileHistory]);
+
+  // The objection board is home. Opening it clears the detail panel, the
+  // focused map region and any search inside the board (via a remount key).
+  const openFlowHome = useCallback(() => {
+    panelOpenTokenRef.current += 1;
+    setPanelClosing(false);
+    selectedIdRef.current = null;
+    setSelectedId(null);
+    setActivePart(null);
+    setViewMode("fit");
+    userMovedRef.current = false;
+    prevCameraRef.current = null;
+    setFlowNonce((nonce) => nonce + 1);
+    setSurface("flow");
+  }, []);
+
+  const openMapView = useCallback(() => {
+    setSurface("map");
+    goFitView();
+  }, [goFitView]);
+
+  // "Fit" means: back to the board while reading answers, reset the map
+  // while exploring the canvas.
+  const handleFitView = useCallback(() => {
+    if (surface === "map") goFitView();
+    else openFlowHome();
+  }, [goFitView, openFlowHome, surface]);
 
   // Single flight path for every selection entry point (canvas click,
   // panel links, search, arrows, sidebar): set selection and fly the
@@ -387,11 +430,13 @@ export default function Home() {
   );
 
   const handleSelectOverview = useCallback(() => {
-    goFitView();
-  }, [goFitView]);
+    openFlowHome();
+  }, [openFlowHome]);
 
   const handleSelectPartFromNav = useCallback(
     (part: number) => {
+      // Sidebar parts are map regions; the answer board stays the home.
+      setSurface("map");
       focusPartRegion(part, defaultNodeForPart(part, selectedId));
     },
     [focusPartRegion, selectedId],
@@ -696,16 +741,16 @@ export default function Home() {
         zoomBy(0.8);
       } else if (e.key === "0") {
         e.preventDefault();
-        goFitView();
+        handleFitView();
       }
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [closePanel, goFitView, helpOpen, searchOpen, selectedId, stepCycle, tabletNavOpen, zoomBy]);
+  }, [closePanel, goFitView, handleFitView, helpOpen, searchOpen, selectedId, stepCycle, tabletNavOpen, zoomBy]);
 
   return (
     <div
-      data-theme="dark"
+      data-theme="light"
       className={`h-dvh w-full overflow-hidden bg-[var(--bg)] text-[var(--fg)] ${tabHidden ? "tab-hidden" : ""}`}
     >
       {/* ================= DESKTOP & TABLET THREE-ZONE SHELL (md+) ================= */}
@@ -723,32 +768,45 @@ export default function Home() {
         {/* Right Main Column (TopBar + Center Canvas/Panel) */}
         <div className="flex min-w-0 flex-1 flex-col">
           <TopBar
-            onFitView={handleSelectOverview}
+            onFitView={handleFitView}
             onOpenSearch={() => setSearchOpen(true)}
             onOpenHelp={() => setHelpOpen(true)}
             onToggleTabletNav={() => setTabletNavOpen(true)}
+            surface={surface}
+            onShowFlow={openFlowHome}
+            onShowMap={openMapView}
           />
 
           {/* Center Workspace: Visualization Canvas + Contextual Right Panel */}
           <div className="relative flex min-h-0 flex-1">
             <main
+              ref={mainRef}
               className="relative min-w-0 flex-1 transition-opacity duration-300"
-              style={{ opacity: canvasReady ? 1 : 0 }}
+              style={{ opacity: surface === "flow" || canvasReady ? 1 : 0 }}
             >
-              <KnowledgeCanvas
-                activePart={activePart}
-                selectedId={selectedId}
-                viewMode={viewMode}
-                camera={camera}
-                fitZoom={fitZoom}
-                reducedMotion={reducedMotion}
-                onCameraChange={handleManualCamera}
-                onWheelZoom={handleWheelZoom}
-                onViewportResize={handleViewportResize}
-                onSelectNode={handleSelectNode}
-                onResetFit={() => goFitView()}
-                layoutMode={layoutMode}
-              />
+              {surface === "flow" ? (
+                <CallFlow
+                  key={flowNonce}
+                  onOpenNode={handleSelectNode}
+                  onOpenMap={openMapView}
+                  onOpenSearch={() => setSearchOpen(true)}
+                />
+              ) : (
+                <KnowledgeCanvas
+                  activePart={activePart}
+                  selectedId={selectedId}
+                  viewMode={viewMode}
+                  camera={camera}
+                  fitZoom={fitZoom}
+                  reducedMotion={reducedMotion}
+                  onCameraChange={handleManualCamera}
+                  onWheelZoom={handleWheelZoom}
+                  onViewportResize={handleViewportResize}
+                  onSelectNode={handleSelectNode}
+                  onResetFit={() => goFitView()}
+                  layoutMode={layoutMode}
+                />
+              )}
             </main>
 
             {/* Zone C: Desktop Side Contextual Panel (inline flex on xl+, floating right drawer on md..xl) */}

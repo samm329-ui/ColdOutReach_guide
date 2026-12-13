@@ -168,7 +168,7 @@ export default function SearchModal({ open, onClose, onSelectResult }: SearchMod
                         {item.title}
                       </span>
                       <span className="mt-0.5 block truncate text-[11.5px] text-[var(--muted)]">
-                        {item.subtitle}
+                        {item.subtitle.replace(/\*\*|__|`/g, "")}
                       </span>
                     </span>
                     <svg

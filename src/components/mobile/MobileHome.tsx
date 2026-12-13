@@ -11,12 +11,14 @@ export { GoldWave };
 interface MobileHomeProps {
   continueEntry: ContinueEntry;
   onExplore: () => void;
+  onObjections: () => void;
   onContinue: (entry: ContinueEntry) => void;
 }
 
 export default function MobileHome({
   continueEntry,
   onExplore,
+  onObjections,
   onContinue,
 }: MobileHomeProps) {
   const stats: { value: number; label: string }[] = [
@@ -86,6 +88,36 @@ export default function MobileHome({
         </button>
       </section>
 
+      {/* One-tap objection answers — the same idea as the desktop flow board */}
+      <section className="px-5 pb-1 pt-5" aria-label="Objection answers">
+        <button
+          type="button"
+          onClick={onObjections}
+          className="w-full text-left transition active:scale-[0.99]"
+          aria-label="What did they just say? Open objection answers"
+        >
+          <span className="relative block overflow-hidden rounded-[18px_22px_20px_16px] border-[1.5px] border-[var(--line-strong)] bg-[var(--panel)] px-4 py-4 shadow-[3px_4px_0_var(--accent-subtle)]">
+            <span className="flex items-center justify-between gap-2">
+              <span className="pb-label-sm">LIVE CALL COMPANION</span>
+              <span className="flex rotate-[2deg] items-center gap-1 rounded-full border border-[var(--accent)] bg-[var(--accent-subtle)] px-2 py-1 text-[var(--accent)]">
+                <span className="font-serif text-[13px] font-semibold leading-none">
+                  {content.part3.table.length}
+                </span>
+                <span className="font-mono-tech text-[8px] font-semibold uppercase tracking-[0.12em]">
+                  answers
+                </span>
+              </span>
+            </span>
+            <span className="mt-1.5 block font-serif text-[24px] font-semibold leading-[1.08] text-[var(--fg)]">
+              What did they just say?
+            </span>
+            <span className="font-hand mt-1 block text-[16px] leading-snug text-[var(--accent)]">
+              Read their line. Copy your reply.
+            </span>
+          </span>
+        </button>
+      </section>
+
       {/* Continue Where You Left Off */}
       <section className="px-5 pb-7 pt-5" aria-label="Continue where you left off">
         <h2 className="font-serif text-[20px] font-medium leading-tight text-[#F4F0E8]">
@@ -107,7 +139,7 @@ export default function MobileHome({
               <span className="block font-sans text-[13.5px] font-semibold leading-tight text-[#F4F0E8]">
                 {continueEntry.kindLabel}
               </span>
-              <span className="mt-0.5 block truncate text-[12.5px] leading-snug text-[#B9BAC0]">
+              <span className="mt-0.5 line-clamp-2 text-[12.5px] leading-snug text-[#B9BAC0]">
                 {continueEntry.label}
               </span>
               <span className="mt-2 flex items-center gap-2.5">
