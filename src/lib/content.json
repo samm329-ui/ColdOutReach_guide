@@ -1521,13 +1521,19 @@
    },
    {
     "num": 11,
-    "title": "Ten Years with No Social Media, and Not Bringing the Doctors in Yet",
+    "title": "Ten years with no social media, and not bringing the doctors in yet",
     "useItWhen": "Use it when: the business has no presence at all and wants to pull senior people into the next call.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello! My name is \\[Name\\], and I'm calling from \\[Company Name\\]. This is a cold call, but I just want to tell you one thing: your competitors probably look smarter than you online, and I think I can help fix that. Would this be a good time if I only need two minutes?"
+       "Hello! My name is \\[Name\\], and I'm calling from \\[Company Name\\]. This is a cold call, but I just want to tell you one thing: your competitors probably look smarter than you online, and I think I can help fix that."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Would this be a good time to talk if I only need two minutes of your time?"
       ]
      },
      {
@@ -1539,7 +1545,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Great! Does your business currently have any social media presence?"
+       "Great! Just wanted to ask you something. Does your business currently have any social media presence?"
       ]
      },
      {
@@ -1551,7 +1557,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Is there any particular reason you haven't started?"
+       "Oh, is there any particular reason you haven't started?"
       ]
      },
      {
@@ -1569,38 +1575,49 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Maybe, but we've been managing through our existing network and referrals, so it hasn't really been a priority."
+       "Maybe, but we've been managing things through our existing network and referrals, so it hasn't really been a priority."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I understand. But how long has it been like this?"
+       "I understand. But how long has it been like this? Have you been operating without any social media presence for quite some time?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "More than ten years. We've never really focused on it."
+       "Yes, it's been more than ten years. We've never really focused on it."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "More than ten years! I'm sure there must have been business opportunities you've missed simply because people couldn't discover you online. Anyway — when would you be available for a discussion? I'd like to show you how we could help."
+       "More than ten years! I'm sure there must have been some business opportunities you've missed simply because people couldn't discover you online. Anyway, when would you be available for a discussion? I'd like to show you how we could help."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Okay, but who would I be speaking with? Should I involve our doctors as well?"
+       "Okay, but who exactly would I be speaking with? Should I involve our doctors as well?"
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "That's exactly why I'd suggest we don't jump into that conversation just yet. Even if you bring your doctors in — what would we talk about? I haven't shown you the strategy or explained what we're proposing.",
-       "I think it makes much more sense if you joined me on a Google Meet first. I'll walk you through the strategy and explain how we can help. Then you can decide — you can even tell me, \"No, \\[Name\\], I don't think this makes sense for us.\" Wouldn't that be a more meaningful conversation than asking you to decide right now without enough information?"
+       "That's exactly why I'd suggest we don't jump into that conversation just yet. Even if you bring your doctors into the discussion, what would we talk about? I haven't shown you the strategy or explained what we're proposing."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "So, I think it would make much more sense if you joined me on a Google Meet first. I'll walk you through the strategy, explain how we can help, and then you can decide. You can even tell me, \"No, \\[Name\\], I don't think this makes sense for us. We'd rather continue the way we've been doing things.\""
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Wouldn't that be a more meaningful conversation than asking you to make a decision right now without having enough information?"
       ]
      },
      {
@@ -1612,7 +1629,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Perfect. Would the 27th or the 28th work better?"
+       "Perfect. Would the 27th or 28th work better for you?"
       ]
      },
      {
@@ -1624,13 +1641,13 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Great — let's plan for the 28th. I'll share the meeting details with you."
+       "Great, let's plan for the 28th, then. I'll share the meeting details with you."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Okay. Thank you."
+       "Okay, I'll do that. Thank you."
       ]
      },
      {
@@ -1640,7 +1657,7 @@
       ]
      }
     ],
-    "endState": "Meeting on the 28th.",
+    "endState": "meeting on the 28th",
     "lineStart": 690,
     "lineEnd": 737,
     "segmentLines": 48
