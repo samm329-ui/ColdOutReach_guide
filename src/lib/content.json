@@ -2211,13 +2211,13 @@
    },
    {
     "num": 17,
-    "title": "\"You're Losing Thousands of Patients\": Position as a Credible Expert",
-    "useItWhen": "Use it when: the doctor agrees with you but can't meet right now.",
+    "title": "\"You're losing thousands of patients\": position as a credible expert",
+    "useItWhen": "Use it when: the doctor agrees with you but cannot meet right now.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, Doctor. My name is \\[Name\\], and I'm calling from \\[Company Name\\]. You're potentially losing thousands of patients simply because you haven't built your online presence properly. I believe I can help you with that."
+       "Hi, Doctor. My name is \\[Name\\], and I'm calling from \\[Company Name\\]. You're potentially losing thousands of patients simply because you haven't built your online presence properly. And I believe I can help you with that."
       ]
      },
      {
@@ -2229,7 +2229,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Do you agree that patients nowadays tend to choose doctors they can find and learn about online?"
+       "There's one thing I'd like to ask. Do you agree that patients nowadays tend to choose doctors they can find and learn about online?"
       ]
      },
      {
@@ -2241,7 +2241,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Even if you're one of the best doctors, people might not know that if they can't find enough information about you. And if they don't know, they may not choose you. Correct?"
+       "Even if you're one of the best doctors, people might not know that if they can't find enough information about you online. And if they don't know about your expertise, they may not choose you. Correct?"
       ]
      },
      {
@@ -2253,8 +2253,13 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "So what we do isn't aggressive marketing for doctors. We focus on positioning you as a credible expert, so patients already feel confident about your expertise before they even approach you.",
-       "We can show you exactly how this works if you can join us for a 15-minute meeting."
+       "So, what's our idea? It's not that we've started aggressive marketing campaigns for doctors. That's not what we're trying to do. We focus on positioning you in a way that establishes you as a credible expert, so patients already feel confident about your expertise before they approach you."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "We can show you exactly how all of this works if you can join us for a 15-minute meeting."
       ]
      },
      {
@@ -2272,7 +2277,7 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Anytime after 7 PM works."
+       "it will work anytime after 7 pm."
       ]
      },
      {
@@ -2282,7 +2287,7 @@
       ]
      }
     ],
-    "endState": "Call after 7 PM.",
+    "endState": "call after 7 PM",
     "lineStart": 934,
     "lineEnd": 965,
     "segmentLines": 32
