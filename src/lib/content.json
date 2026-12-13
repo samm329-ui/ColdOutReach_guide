@@ -1206,7 +1206,7 @@
    },
    {
     "num": 8,
-    "title": "AI Clone Explained, Rights Concern, Zoom Link on WhatsApp",
+    "title": "AI clone explained, rights concern, Zoom link on WhatsApp",
     "useItWhen": "Use it when: the prospect asks how realistic the clone is and worries about ownership of their face and voice.",
     "blocks": [
      {
@@ -1224,7 +1224,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hey, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. This is a cold call, and you might feel like disconnecting — please feel free to do that if you're already happy with how your personal branding is going."
+       "Hey, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. So, this is a cold call, and you might feel like disconnecting, but please feel free to do that if you're already happy with how your personal branding is going."
       ]
      },
      {
@@ -1236,7 +1236,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I came across your social media presence, and I felt there's something we could help you with. We work on personal branding using AI, and I thought it might be relevant to what you're doing."
+       "So, I came across your social media presence, and I felt there's actually something we could help you with. We work on personal branding using AI, and I thought it might be relevant to what you're doing."
       ]
      },
      {
@@ -1248,19 +1248,19 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "We take some of your existing footage and use it to create an AI clone that looks and speaks just like you. So even when you're busy, you can still create content without recording everything yourself."
+       "Basically, we take some of your existing footage and use it to create an AI clone that looks and speaks just like you. So, even when you're busy, you can still create content without having to record everything yourself."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Okay, but how realistic is it? Will it actually look and sound like me?"
+       "Okay, but how realistic is it? I mean, will it actually look and sound like me?"
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Yes, that's the idea. We create the clone from your footage and voice samples, so it represents you. And to be clear, you always retain the legal rights to your face, your image, and your voice. Those rights remain yours."
+       "Yes, that's the idea. We create the clone using your footage and voice samples, so it represents you. And just to be clear, you always retain the legal rights to your face, your image, and your voice. Those rights remain yours."
       ]
      },
      {
@@ -1272,7 +1272,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Absolutely, that's a fair concern. Rather than explaining everything over a phone call, I think it'll be easier if we connect over Zoom and I show you how it actually works."
+       "Yeah, absolutely. That's a fair concern. Anyway, rather than explaining everything over a phone call, I think it'll be easier if we connect over Zoom and I show you how it actually works."
       ]
      },
      {
@@ -1300,7 +1300,7 @@
       ]
      }
     ],
-    "endState": "Zoom link to be sent on WhatsApp.",
+    "endState": "Zoom link to be sent on WhatsApp",
     "lineStart": 572,
     "lineEnd": 609,
     "segmentLines": 38
