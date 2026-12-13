@@ -3905,7 +3905,7 @@
    },
    {
     "num": 33,
-    "title": "Two Seconds, Nashik, Saturday at 5",
+    "title": "Two seconds, Nashik, Saturday at 5",
     "useItWhen": "Use it when: the prospect has no time, but a single personal question can reopen the conversation.",
     "blocks": [
      {
@@ -3935,7 +3935,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "You don't know me. It's a cold call. I'm calling from \\[Company Name\\]. You have two seconds only — I'm really pressed for time. Is that okay? Can we have a discussion tomorrow?"
+       "You don't know me. It's a cold call. I'm calling from \\[Company Name\\]. You have two seconds only. I'm really pressed for time. Is that okay? Can we have a discussion tomorrow?"
       ]
      },
      {
@@ -3947,7 +3947,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Before I let you go — just one quick question. We sell biryani, and we'd love to get in touch with you and send you some free biryani. Would you be open to that tomorrow?"
+       "Before I let you go, just one quick question. We sell biryani, and we'd love to get in touch with you and send you some free biryani. Would you be open to that tomorrow?"
       ]
      },
      {
@@ -3971,7 +3971,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Amazing! Lunch is on me on Saturday. By the way, this is the same company that \\[Name\\] has invested in. We have some amazing biryanis — you're absolutely going to love them. I'll call you on Saturday. Is that okay?"
+       "Amazing! Lunch is on me on Saturday. By the way, this is the same company that \\[Name\\] has invested in. We have some amazing biryanis. You're absolutely going to love them. I'll call you on Saturday. Is that okay?"
       ]
      },
      {
@@ -3983,7 +3983,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I'm speaking from their direct-order team, based in Mumbai."
+       "I'm speaking from their direct-order team, which is based in Mumbai."
       ]
      },
      {
@@ -3995,7 +3995,12 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "So I actually have an offer for you. Would you consider joining our company in the same position? And don't worry — if you need people, I have a bunch of amazing folks who are great at making calls.",
+       "So, I actually have an offer for you. Would you consider joining our company in the same position? And don't worry, if you need people, I have a bunch of amazing folks who are great at making calls."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "Let's have a chat over a plate of biryani. We'll share it on Saturday at 5 o'clock."
       ]
      },
@@ -4012,7 +4017,7 @@
       ]
      }
     ],
-    "endState": "Biryani meeting Saturday at 5.",
+    "endState": "biryani meeting Saturday at 5",
     "lineStart": 1524,
     "lineEnd": 1565,
     "segmentLines": 42
