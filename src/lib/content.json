@@ -613,58 +613,49 @@
   "calls": [
    {
     "num": 1,
-    "title": "Cold Call Demonstration: The 60-Second Hospital Call",
+    "title": "Cold call demonstration: the 60-second hospital call",
     "useItWhen": "Use it when: you need a fast, polite opener that asks for a Google Meet immediately.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "My name is \\[Name\\], and I'm calling from \\[Company Name\\].",
-       "This is a cold call, and I'm not going to take more than 60 seconds. This is going to be extremely beneficial for you.",
+       "My name is \\[Name\\], and I'm calling from \\[Company Name\\]."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "This is a cold call, and I'm not going to take more than 60 seconds. This is going to be extremely beneficial for you."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "Can I speak with you, Mr. \\[Person A\\]?"
       ]
      },
      {
-      "speaker": "Speaker 2 (Prospect)",
+      "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Yes, speaking. You have 60 seconds — what is this about?"
+       "Okay. So, I was searching for hospitals on the internet. Currently, when I searched on the internet, I couldn't see anything. The hospital doesn't have much of a social media presence. That's it."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Okay. So, I was searching for hospitals on the internet — I couldn't see anything. The hospital doesn't have much of a social media presence. That's it."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Actually, we do have social media pages — we just haven't been very active on them."
+       "No? Okay. You do? Understood."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "No? Okay. You do? Understood.",
        "Can I ask you to join a Google Meet in the next 15–20 minutes? I'll give you a walkthrough of how I can help you grow your social media presence with the help of AI."
       ]
      },
      {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Sure, I can spare 15 minutes to see what you have."
-      ]
-     },
-     {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Looking forward to this meeting. Maybe in 15–20 minutes, yeah?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, 15–20 minutes works. Please send the link."
+       "So, looking forward to this meeting. Maybe in 15–20 minutes, yeah?"
       ]
      },
      {
@@ -674,7 +665,7 @@
       ]
      }
     ],
-    "endState": "Immediate Google Meet requested.",
+    "endState": "immediate Google Meet requested",
     "lineStart": 336,
     "lineEnd": 367,
     "segmentLines": 32
