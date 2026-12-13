@@ -44,6 +44,69 @@
   --ease-sheet: cubic-bezier(0.25, 0.1, 0.25, 1);
 }
 
+/* Focus light utility palette: a quiet paper canvas, ink typography and one
+   clear teal accent shared by desktop navigation, the map and mobile screens. */
+[data-theme="light"] {
+  --bg: #f6f9f8;
+  --bg-2: #eef3f2;
+  --panel: #ffffff;
+  --panel-elev: #f5f8f7;
+  --panel-glass: rgba(255, 255, 255, 0.94);
+  --fg: #1b2a28;
+  --fg-secondary: #586b67;
+  --muted: #7c8c88;
+  --gold: #0f766e;
+  --gold-primary: #0f766e;
+  --gold-secondary: #287f78;
+  --gold-muted: #719b96;
+  --gold-light: #d9f0ed;
+  --gold-dim: #17645e;
+  --gold-bright: #0b6a62;
+  --gold-soft: rgba(15, 118, 110, 0.09);
+  --line: rgba(15, 118, 110, 0.14);
+  --line-strong: rgba(15, 118, 110, 0.28);
+  --grid-line: rgba(15, 118, 110, 0.07);
+  --shadow-panel: 0 18px 48px rgba(28, 55, 50, 0.11);
+  --line-neutral: rgba(26, 56, 51, 0.1);
+  --line-neutral-strong: rgba(26, 56, 51, 0.18);
+  --panel-navy: #f3f8f7;
+  --panel-elev-navy: #eaf3f1;
+  --panel-edge-cool: rgba(15, 118, 110, 0.18);
+  --panel-marker-cyan: #16776f;
+  --danger: #b84f43;
+  --danger-soft: rgba(184, 79, 67, 0.09);
+  --surface-app: var(--bg);
+  --surface-region: var(--bg-2);
+  --surface-1: var(--panel);
+  --surface-2: var(--panel-elev);
+  --surface-raised: #ffffff;
+  --surface-hover: #edf5f3;
+  --surface-active: var(--gold-soft);
+  --text-1: var(--fg);
+  --text-2: var(--fg-secondary);
+  --text-3: var(--muted);
+  --accent: var(--gold-primary);
+  --accent-hover: #0a625b;
+  --accent-pressed: #095c56;
+  --accent-subtle: var(--gold-soft);
+  --border-subtle: var(--line-neutral);
+  --border-strong: var(--line-neutral-strong);
+  --border-selected: rgba(15, 118, 110, 0.42);
+  --border-focus: var(--gold);
+  --success: #3f8066;
+  --warning: #9a6a16;
+  --error: var(--danger);
+  color-scheme: light;
+}
+
+[data-theme="light"] [class*="border-[rgba(241,239,233,0.05)]"] {
+  border-color: var(--line-neutral) !important;
+}
+[data-theme="light"] [class*="shadow-[12px_0_32px"],
+[data-theme="light"] [class*="shadow-[0_6px_20px"] {
+  box-shadow: 0 4px 18px rgba(28, 55, 50, 0.055) !important;
+}
+
 [data-theme="dark"] {
   --bg: #0a0d12;
   --bg-2: #0f1319;
