@@ -2009,19 +2009,25 @@
    },
    {
     "num": 15,
-    "title": "45-Year Rack Business: Sample, Pro Forma Invoice, QR Code",
+    "title": "45-year rack business: sample, pro forma invoice, QR code",
     "useItWhen": "Use it when: the prospect has no reason to trust you yet, so you sell the quality of the work first.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello, hi! My name is \\[Name\\], and I'm calling from \\[Company Name\\]. Gujaratis understand business better than anyone — but your online presence isn't really doing justice to that. Please don't take it the wrong way, but I think I can help. Is this a good time to talk?"
+       "Hello, hi! Yes, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. Gujaratis understand business better than anyone. But your online presence isn't really doing justice to that. Please don't take it the wrong way, but I think I can help you with that. Is this a good time to talk?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, go ahead. How exactly does this work?"
+       "Yes, yes. Go ahead."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "How exactly does this work?"
       ]
      },
      {
@@ -2033,7 +2039,7 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "We manufacture storage racks and retail display racks — the kind you see installed in supermarkets and superstores."
+       "We manufacture storage racks and retail display racks—the kind of racks you see installed in supermarkets and superstores."
       ]
      },
      {
@@ -2069,13 +2075,13 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "It could become twice as big. Easily grow twofold."
+       "It could become twice as big. It could easily grow twofold."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Exactly. And if we still don't start using social media, we'll keep falling behind — potentially ten years behind the competition."
+       "Exactly. And if we still don't start using social media, we'll keep falling behind. We could end up ten years behind the competition."
       ]
      },
      {
@@ -2087,8 +2093,13 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Let me explain how we work. Right now, you have no reason to blindly trust me. So first, look at the quality of our work. Based on that, make your own decision.",
-       "First, we'll show you a sample. After that, I'll send you a pro forma invoice along with a QR code. If you like what you see and feel it's right, you can make the payment. Once that's done, you'll receive the complete service."
+       "Let me explain how we work. Basically, you don't have any reason to blindly trust me right now. So first, look at the quality of our work. Based on that, you can make your own decision."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "First, we'll show you a sample. After that, I'll send you a pro forma invoice along with a QR code. If you like what you see and feel it's right, you can make the payment. Once that's done, you'll receive the complete service from us."
       ]
      },
      {
@@ -2104,7 +2115,7 @@
       ]
      }
     ],
-    "endState": "Sample first, then invoice and QR code.",
+    "endState": "sample first, then invoice and QR code",
     "lineStart": 860,
     "lineEnd": 899,
     "segmentLines": 40
