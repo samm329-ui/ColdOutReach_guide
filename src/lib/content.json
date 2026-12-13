@@ -2294,13 +2294,13 @@
    },
    {
     "num": 18,
-    "title": "Scheduled Meeting, Unclear Audio, Call Disconnected",
+    "title": "Scheduled meeting, unclear audio, call disconnected",
     "useItWhen": "Use it when: the line fails. Learn when to stop trying.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello? Am I speaking with \\[Name\\]? This is \\[Name\\] calling from \\[Company Name\\]. You had scheduled a meeting with us regarding the orthopaedic centre."
+       "Hello? Hello, am I speaking with \\[Name\\]? This is \\[Name\\] calling from \\[Company Name\\]. You had scheduled a meeting with us regarding the orthopaedic centre."
       ]
      },
      {
@@ -2336,11 +2336,17 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello? *\\[Call disconnected.\\]*"
+       "Hello?"
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "\\[Call disconnected.\\]"
       ]
      }
     ],
-    "endState": "No contact; reschedule by message.",
+    "endState": "no contact; reschedule by message",
     "lineStart": 966,
     "lineEnd": 987,
     "segmentLines": 22
