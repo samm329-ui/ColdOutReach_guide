@@ -708,7 +708,7 @@ export default function Home() {
 
   return (
     <div
-      data-theme="dark"
+      data-theme="light"
       className={`h-dvh w-full overflow-hidden bg-[var(--bg)] text-[var(--fg)] ${tabHidden ? "tab-hidden" : ""}`}
     >
       {/* ================= DESKTOP & TABLET THREE-ZONE SHELL (md+) ================= */}
