@@ -808,7 +808,7 @@
    },
    {
     "num": 4,
-    "title": "Busy Prospect, Callback Tomorrow, Holiday Conflict",
+    "title": "Busy prospect, callback tomorrow, holiday conflict",
     "useItWhen": "Use it when: they are busy but you can still leave the reason and get a callback time.",
     "blocks": [
      {
@@ -818,15 +818,15 @@
       ]
      },
      {
-      "speaker": "Speaker 2 (Prospect)",
+      "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Yes, speaking."
+       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. It's a cold call, and I know it's a Tuesday morning and you might be practising right now. I just want to make sure I'm catching you at the right time."
+       "It's a cold call, and I know it's a Tuesday morning and you might be practising at the moment. So, I just want to make sure that I'm catching you at the right time."
       ]
      },
      {
@@ -838,19 +838,19 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Completely fine. Just before I hang up, I wanted to make sure you know why I called."
+       "Completely fine. So, just before I hang up, I wanted to make sure that you know why I called."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, go ahead."
+       "yes go ahead"
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I went through your personal branding, and I see that there is a lot that can be improved. I'm someone who can help you do that using AI."
+       "I basically went through your personal branding, and I see that there is a lot that can be improved. I'm someone who can help you do that using AI."
       ]
      },
      {
@@ -862,7 +862,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Tomorrow — what time would you prefer a callback?"
+       "Tomorrow, what time would you prefer a callback?"
       ]
      },
      {
@@ -874,23 +874,35 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Okay. I believe in expediting things — after this quick call tomorrow, I might ask you to join a Google Meet as well. Will you be able to attend?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Actually, it's a holiday tomorrow. I have to be with my family."
+       "Okay. So, I'm someone who believes in expediting things. After this quick call tomorrow, I might ask you to join a Google Meet as well."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Not an issue. We'll catch up tomorrow at three o'clock, and then we'll decide. All right, thanks."
+       "Will you be able to attend the meeting tomorrow?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Actually, it's holiday tomorrow. I have to be with my family."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Cool. Not an issue. So, we'll catch up tomorrow at three o'clock, and then we'll decide."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "All right, thanks."
       ]
      }
     ],
-    "endState": "Callback agreed, meeting idea planted.",
+    "endState": "callback agreed, meeting idea planted",
     "lineStart": 432,
     "lineEnd": 465,
     "segmentLines": 34
