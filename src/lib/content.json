@@ -3560,7 +3560,7 @@
    },
    {
     "num": 30,
-    "title": "Busy for Three Weeks: Children, Biryani and Dosa",
+    "title": "Busy for three weeks: children, biryani and dosa",
     "useItWhen": "Use it when: the prospect is leaving and is not the decision maker. Leave with warmth and a date.",
     "blocks": [
      {
@@ -3590,7 +3590,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Would it be okay if I called you then? One last thing before I let you go — just so I know whether this will still be relevant: is influencer marketing something you're even considering?"
+       "Would it be okay if I called you then? One last thing before I let you go, just so I know whether this will still be relevant when I call: is influencer marketing something you're even considering?"
       ]
      },
      {
@@ -3674,7 +3674,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "That means you haven't really found a place that completely satisfies you. I'm going to find you the best dosa place. We'll do a taste test together, and I'll see you on the 27th, sir."
+       "Okay, that means you haven't really found a place that completely satisfies you. I'm going to find you the best dosa place. We'll do a taste test together, and then I'll see you on the 27th, sir."
       ]
      },
      {
@@ -3690,7 +3690,7 @@
       ]
      }
     ],
-    "endState": "Call back on the 27th, rapport built.",
+    "endState": "call back on the 27th, rapport built",
     "lineStart": 1394,
     "lineEnd": 1443,
     "segmentLines": 50
