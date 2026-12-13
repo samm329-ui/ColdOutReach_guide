@@ -2561,7 +2561,7 @@
    },
    {
     "num": 21,
-    "title": "Indian Founder, 180K on YouTube: Why They Keep Posting",
+    "title": "Indian founder, 180k on YouTube: why they keep posting",
     "useItWhen": "Use it when: the prospect already has a strong presence and the real problem is time and consistency.",
     "blocks": [
      {
@@ -2579,7 +2579,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. Sat Sri Akal! I generally help Indian founders build their personal brands. I had a look at your online presence, and initially I couldn't find much — even though you seem to be doing good work. I thought I might be able to help. Is this a good time?"
+       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. Sat Sri Akal! I generally help Indian founders build their personal brands. I had a look at your online presence, and initially, I couldn't find much, even though you seem to be doing good work. So I thought I might be able to help you. Let me know if this is a good time to talk."
       ]
      },
      {
@@ -2603,7 +2603,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Oh — you've already built a strong presence, then. In that case, help me understand: what challenges are you facing right now?"
+       "Oh, you've already built a pretty good online presence, then. In that case, help me understand: what challenges are you facing right now?"
       ]
      },
      {
@@ -2615,20 +2615,25 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I understand. What motivates you to keep building your presence online?"
+       "I understand. What motivates you to keep building your presence in the online space?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "It helps build authority. Even Elon Musk puts out his own content because, these days, people connect more with a person than just a company or a brand."
+       "It helps build authority. Even Elon Musk puts out his own content because, these days, people tend to connect more with a person than just a company or a brand."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Exactly. And you've just made that point well — people connect with recognisable personalities.",
-       "What we basically do is take your existing video footage and create an AI clone from it. This helps you produce content without spending the same amount of time recording every single video yourself."
+       "Exactly. And you just mentioned Ben 10 as well. That's a good example of how people connect with recognisable personalities and characters."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "What we basically do is take your existing video footage and create an AI clone of you from it. This can help you create content without having to spend the same amount of time recording every single video yourself."
       ]
      },
      {
@@ -2640,7 +2645,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Could you give me a suitable time for a 15-minute meeting? We can discuss this in more detail."
+       "So, could you give me a suitable time when you can join a 15-minute meeting? We can discuss all of this in more detail."
       ]
      },
      {
@@ -2656,7 +2661,7 @@
       ]
      }
     ],
-    "endState": "Meeting around 3:30 or 4:00.",
+    "endState": "meeting around 3:30 or 4:00",
     "lineStart": 1050,
     "lineEnd": 1087,
     "segmentLines": 38
