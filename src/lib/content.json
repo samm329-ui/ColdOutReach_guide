@@ -2769,25 +2769,25 @@
    },
    {
     "num": 23,
-    "title": "21,000 Followers, Boosted Posts, 20 Years of Experience",
+    "title": "21,000 followers, boosted posts, 20 years of experience",
     "useItWhen": "Use it when: the prospect defends their follower count and you need to redirect to authority.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. I'll keep it very quick. I have your Instagram page in front of me, and initially, it looks like some of your followers might be inorganic. I'm someone who helps people grow organically on social media. If that's relevant to you, is this a good time to talk?"
+       "Hello, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. I'll keep it very quick. I have your Instagram page in front of me right now, and initially, it looks like some of your followers might be inorganic. I'm someone who helps people grow organically on social media. If that's something relevant to you, let me know if this is a good time to talk."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "They're not followers I've purchased or added by spending money. Whatever you see, including the 21,000 followers — they're all organic."
+       "They're not followers I've just purchased or added by spending money. Whatever you see there, including the 21,000 followers, they're all organic."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I understand. But it took me barely a minute to notice that you boost posts from your profile. I saw posts with a lot of views but without the engagement you'd normally expect. That's exactly the pattern you see when posts are boosted."
+       "I understand. But it took me barely a minute to notice that you boost posts from your profile. And the reason is quite simple. I saw posts that had a lot of views but didn't have the engagement you'd normally expect with those views. That's exactly the kind of pattern you can see when posts are boosted."
       ]
      },
      {
@@ -2817,32 +2817,37 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "This market is getting very crowded and confusing. There are people who have lost weight themselves and now claim to be dietitians. It's just chaotic."
+       "This market is getting very crowded and confusing. There are people who have lost weight themselves and now claim to be dietitians. I don't even know what to say about everything that's happening in the market. It's just chaotic."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I completely understand. And that's exactly why you need to focus on the authority you've built over the years. There is an audience that doesn't want to go to just any Tom, Dick, and Harry for advice. They want to consult an actual expert.",
-       "That audience exists — but it doesn't necessarily have access to you right now. We need to bridge that gap. That's essentially what we help you do."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Makes sense."
+       "I completely understand. And that's exactly why you need to focus on the authority you've built over the years. There is an audience out there that doesn't want to go to just any Tom, Dick, and Harry for advice or follow random diet plans. They want to consult an actual expert."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Whenever you're free for around 15–20 minutes, we can hop on a call and discuss this properly. Would tomorrow morning work?"
+       "That audience exists, but it doesn't necessarily have access to you right now. We need to bridge that gap. That's essentially what we help you do."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, tomorrow morning should be fine. Let's connect then."
+       "Makes sense. Makes sense."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "So, whenever you're free for around 15–20 minutes, we can hop on a call and discuss this properly. Would tomorrow morning work for you?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yes, tomorrow morning should be fine. Let's connect then and take it forward."
       ]
      },
      {
@@ -2850,9 +2855,15 @@
       "paras": [
        "Perfect. I'll coordinate with you and we'll take it from there."
       ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Sure."
+      ]
      }
     ],
-    "endState": "Call tomorrow morning.",
+    "endState": "call tomorrow morning",
     "lineStart": 1122,
     "lineEnd": 1157,
     "segmentLines": 36
