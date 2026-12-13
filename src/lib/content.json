@@ -1414,7 +1414,7 @@
    },
    {
     "num": 10,
-    "title": "Five Days to Decide, and \"What If They Say No?\"",
+    "title": "Five days to decide, and \"what if they say no?\"",
     "useItWhen": "Use it when: the prospect wants to consult someone before committing.",
     "blocks": [
      {
@@ -1426,44 +1426,49 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yep, I can hear you. Go ahead."
+       "Yep, yep. I can hear you. Go ahead."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Great. As I was explaining, we help you build your personal brand using AI. We take your existing footage, understand your communication style, and create an AI version of you that generates content while maintaining your identity and way of communicating. This means you don't have to be in front of the camera every single time you want to put something out. We can help you create content more consistently, reach your audience, and build your online presence without spending all your time recording videos.",
+       "Great. So, as I was explaining, what we do is help you build your personal brand using AI. We take your existing footage, understand your communication style, and create an AI version of you that can generate content while maintaining your identity and way of communicating. This means you don't have to be in front of the camera every single time you want to put something out. We can help you create content more consistently, reach your audience, and build your online presence without having to spend all your time recording videos."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "The idea isn't to replace you or your originality. It's to make content creation easier and more consistent, while you focus on your actual work."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yep, I understand. I think I've got a fair idea of what you're offering."
+       "Yep, yep. I understand. I think I've got a fair idea of what you're offering."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Perfect. I think I've given you enough information to understand what we're trying to do and how we can help. I just want to know one thing: by when do you think you'll be able to make a decision? We often say we'll think about it, but that thinking gets postponed and just keeps happening."
+       "Perfect. I think I've given you enough information to understand what we're trying to do and how we can help. I just want to know one thing: by when do you think you'll be able to make a decision? Because, you know, we often say we'll think about it, but that thinking gets postponed and just keeps happening."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I understand what you mean. Probably five days should be good enough."
+       "Yeah, I understand what you mean. Probably five days should be good enough."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Okay, that's fair. What's happening during those five days? Do you need to discuss it with someone?"
+       "Okay, that's fair. So, what's happening during those five days? Do you need to discuss it with someone?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, actually. I need to speak with my community, because they're the ones who keep track of my progress. I'll have a word with them and then get back to you."
+       "Yes, actually. I need to speak with my community because they're the ones who keep track of my progress. I'll have a word with them and then get back to you."
       ]
      },
      {
@@ -1475,13 +1480,13 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "No, I don't think they'll say that. Once they understand my perspective, they'll probably be okay with it. I don't really see a reason why they would object."
+       "No, I don't think they'll say that. I think once they understand my perspective, they'll probably be okay with it. So, I don't really see a reason why they would object."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "All right. So you feel they'll understand your decision once you've explained it to them?"
+       "All right. So, you feel they'll understand your decision once you've explained it to them?"
       ]
      },
      {
@@ -1509,7 +1514,7 @@
       ]
      }
     ],
-    "endState": "Five-day decision date.",
+    "endState": "five-day decision date",
     "lineStart": 650,
     "lineEnd": 689,
     "segmentLines": 40
