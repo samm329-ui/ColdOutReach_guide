@@ -1664,7 +1664,7 @@
    },
    {
     "num": 12,
-    "title": "\"What's Colder Than My Call Is Your Online Presence\"",
+    "title": "\"What's colder than my call is your online presence\"",
     "useItWhen": "Use it when: you need a bold, funny pattern interrupt and a prospect who is already amused.",
     "blocks": [
      {
@@ -1682,7 +1682,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. This is a cold call — but honestly, what's colder than my call is your online presence! I'm someone who can help you stop burning money into your business without getting the online visibility you need. Would you still choose to disconnect?"
+       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. This is a cold call, but honestly, what's colder than my call is your online presence! I'm someone who can help you stop burning more money into your business without getting the online visibility you need. So, would you still choose to disconnect the call?"
       ]
      },
      {
@@ -1694,7 +1694,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Ha! Alright. You don't really have any social media presence at the moment, correct?"
+       "Haha, alright! Let me ask you something. You don't really have any social media presence at the moment, correct?"
       ]
      },
      {
@@ -1706,7 +1706,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Any particular reason you never started earlier?"
+       "Any particular reason why you never started earlier?"
       ]
      },
      {
@@ -1730,7 +1730,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Seven or eight years! Imagine how much opportunity you've had to build your personal brand. Anyway — it's never too late to start."
+       "Seven or eight years! That's quite some time. Imagine how much opportunity you've had to build your personal brand during those years. Anyway, it's never too late to start."
       ]
      },
      {
@@ -1742,29 +1742,41 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Exactly! So if you feel this is something that could help you, I'd like to set up a quick call. How does around 1:30 sound?"
+       "Exactly! So, if you feel this is something that could help you and you're positive about exploring it, I'd like to set up a quick call with you. How does around 1:30 sound?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yeah, I'll be available at 1:30."
+       "Yeah, yeah, I'll be available at 1:30."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Perfect. We can have a proper discussion and take things forward. All right, great talking to you. See you at 1:30!"
+       "Perfect. We can have a proper discussion and take things forward accordingly."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yeah, thank you. Bye!"
+       "Okay, that works."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "All right, great talking to you. See you at 1:30, then!"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yeah, thank you. Thank you. Bye!"
       ]
      }
     ],
-    "endState": "Call at 1:30.",
+    "endState": "call at 1:30",
     "lineStart": 738,
     "lineEnd": 777,
     "segmentLines": 40
