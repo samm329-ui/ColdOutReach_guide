@@ -1783,19 +1783,19 @@
    },
    {
     "num": 13,
-    "title": "\"We've Heard It All Before\": Credibility Gap, Research First",
+    "title": "\"We've heard it all before\": credibility gap, research first",
     "useItWhen": "Use it when: the prospect is sceptical and proud of what they have already achieved.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello! Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. I just wanted to point out something: your credibility and your online presence don't really match at the moment, and I think I can help bridge that gap. Would this be a good time to talk?"
+       "Hello! Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. I just wanted to point out something. Your credibility and your online presence don't really match at the moment, and I think I can help bridge that gap. Would this be a good time to talk?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Okay, sure. What is this about?"
+       "Okay, sure. What is this all about?"
       ]
      },
      {
@@ -1807,7 +1807,7 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Look, we've heard these kinds of stories many times before. People make all sorts of commitments, promise great results, and at the end of the day, the actual results are pathetic. I hope you understand where I'm coming from."
+       "Look, we've heard these kinds of stories many times in the past. People make all sorts of commitments, promise great results, and at the end of the day, the actual results are pathetic. I hope you understand where I'm coming from."
       ]
      },
      {
@@ -1819,13 +1819,13 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I'm not scared, to be honest. We have nothing to prove to anyone. There are so many new treatments we've introduced. In certain areas of Asia, we practically have a monopoly. We're often the first option in the country. We operate at an entirely different level."
+       "I'm not scared, to be honest. We have nothing to prove to anyone. There are so many new treatments that we've introduced, and in certain areas of Asia, we practically have a monopoly. We're not the second or third option. We're often the first in the country. You name the politicians we've treated. You name the actors we've treated. We operate at an entirely different level."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "That's genuinely impressive. And that's exactly my point. What you're telling me about your work sounds incredible — but when someone searches for you online, does your digital presence communicate that same level of credibility? I don't think it does. Your work should be visible, and someone looking you up should immediately understand the level you're operating at. That gap shouldn't exist."
+       "That's actually impressive. And that's exactly my point. What you're telling me about your work sounds incredible, but when someone searches for you online, does your digital presence communicate that same level of credibility? I don't think it does. Your work should be visible online, and someone looking you up should be able to understand the level you're operating at. That shouldn't be missing."
       ]
      },
      {
@@ -1837,19 +1837,19 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Of course. Here's what I'd suggest: let me do some thorough research on your brand first. Then we can sit together and have a detailed discussion about how we can help — or whether there's even a genuine opportunity for us to work together. We don't have to force anything."
+       "Of course. Here's what I'd suggest. Let me do some thorough research on your brand first. Then we can sit together and have a detailed discussion about how we can help, or whether there's even a genuine opportunity for us to work together. We don't have to force anything. We'll simply explore the possibilities and see what makes sense."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Surely. That's possible. We can definitely meet around five or five-thirty."
+       "Surely, surely. That's possible. We can definitely have a meeting around five or five-thirty."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Perfect. Let's plan for around five-thirty. I'll coordinate with you and share the meeting details."
+       "Perfect. Let's plan for around five-thirty, then. I'll coordinate with you and share the meeting details."
       ]
      },
      {
@@ -1863,9 +1863,15 @@
       "paras": [
        "Thank you so much. Nice talking to you. Bye!"
       ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Thank you. Bye!"
+      ]
      }
     ],
-    "endState": "Meeting at 5:30 after research.",
+    "endState": "meeting at 5:30 after research",
     "lineStart": 778,
     "lineEnd": 811,
     "segmentLines": 34
