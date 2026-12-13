@@ -3251,7 +3251,7 @@
    },
    {
     "num": 27,
-    "title": "Dubai Influencer Marketing: Thursday at 3 p.m.",
+    "title": "Dubai influencer marketing: Thursday at 3 p.m.",
     "useItWhen": "Use it when: the prospect is open but has no immediate need. Ask which half of the day suits them.",
     "blocks": [
      {
@@ -3269,7 +3269,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, this is \\[Name\\]. This is a cold call. We run an influencer marketing and talent management company in Dubai. I wanted to find out whether you're currently looking for influencers or planning any campaigns we might be able to help with."
+       "Hi, this is \\[Name\\]. This is a cold call. We run an influencer marketing and talent management company in Dubai. I wanted to find out whether you're currently looking for influencers or planning any campaigns that we might be able to help you with."
       ]
      },
      {
@@ -3281,7 +3281,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Not a problem at all. Would you be open to a 15-minute conversation? I can show you the kind of creators we work with, and then you can decide whether our services are relevant to your requirements."
+       "Not a problem at all. Just to make things a little easier, would you be open to a 15-minute conversation? I can show you the kind of creators we work with, and then you can decide whether our services are relevant to your requirements."
       ]
      },
      {
@@ -3293,7 +3293,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "When do you think you'd be free? Would the first half of the day or the second half work better?"
+       "When do you think you'd be free for a call? Would the first half of the day or the second half work better?"
       ]
      },
      {
@@ -3305,7 +3305,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "All right. I'll send you a calendar invitation for 3 p.m. on Thursday. Does that work?"
+       "All right. I'll send you a calendar invitation for 3 p.m. on Thursday. Does that work for you?"
       ]
      },
      {
@@ -3317,11 +3317,17 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Lovely. I'll send the invitation across. Great speaking with you. Talk soon!"
+       "Lovely. I'll send the invitation across. It was great speaking with you. Talk soon!"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Thank you. Speak soon."
       ]
      }
     ],
-    "endState": "Calendar invite for Thursday 3 p.m.",
+    "endState": "calendar invite for Thursday 3 p.m.",
     "lineStart": 1280,
     "lineEnd": 1309,
     "segmentLines": 30
