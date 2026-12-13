@@ -1878,37 +1878,37 @@
    },
    {
     "num": 14,
-    "title": "Medical Tourism: Fee, Invoice and Payment Link",
+    "title": "Medical tourism: fee, invoice and payment link",
     "useItWhen": "Use it when: a call goes all the way to payment. Note the exact two-step payment script.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello! Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. I'm not going to sell you any credit cards. I just want to help you get your online presence sorted. Is this a good time to talk?"
+       "Hello! Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. I'm not going to sell you any credit cards. I just want to help you get your online presence sorted. I can help you with that. Is this a good time to talk?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, sir. Could you explain a little more?"
+       "Yes, sir. Could you explain the situation a little?"
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "We help businesses build their online presence using AI."
+       "Actually, what we do is help businesses build their online presence using AI."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "We're in the medical tourism business — we guide both international and domestic patients. Could you tell me more about what you do?"
+       "Sir, we're in the medical tourism business. We guide both international and domestic patients. Could you tell me a little more about what you do?"
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Yes, absolutely. We'll create an AI clone of you. But before that — where are you currently facing the biggest challenge?"
+       "Yes, absolutely. We'll create an AI clone of you. But before that, where are you currently facing the biggest challenge?"
       ]
      },
      {
@@ -1932,7 +1932,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "If you'd started building your personal brand during those ten years, you could have generated significantly more revenue by now. Are you aligned with that idea?"
+       "If you'd started building your personal brand during those ten years, you could have generated significantly more revenue by now. Are you aligned with this idea?"
       ]
      },
      {
@@ -1950,7 +1950,7 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I belong to the Northeast, and people there need more information about these services. If I can build my own face value and establish my presence in that market, I believe I can take the business further."
+       "I belong to the Northeast, and people there need more information about these services. If I can build my own face value and establish my presence in that market, I believe I can take the business further. That's what I'm looking to do."
       ]
      },
      {
@@ -1968,13 +1968,13 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Our fee is ₹\\[Amount\\] per month. Let me know if you have any questions about it."
+       "Our fee is ₹\\[Amount\\] per month. Let me know if you have any other doubts about it."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "No, that's all. We can proceed directly."
+       "No, that's all. We can proceed directly with the process."
       ]
      },
      {
@@ -1992,7 +1992,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I'll first share the invoice with you on this same number — that's Step One. Step Two, I'll send you the payment link. All right?"
+       "I'll first share the invoice with you on this same number. That's Step One. Step Two, I'll send you the payment link. All right?"
       ]
      },
      {
@@ -2002,7 +2002,7 @@
       ]
      }
     ],
-    "endState": "Invoice then payment link.",
+    "endState": "invoice then payment link",
     "lineStart": 812,
     "lineEnd": 859,
     "segmentLines": 48
