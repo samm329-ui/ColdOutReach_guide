@@ -3697,8 +3697,8 @@
    },
    {
     "num": 31,
-    "title": "Recognised Voice: \"The Nicest Way Someone Has Told Me to Fuck Off\"",
-    "useItWhen": "Use it when: the prospect already knows it's a cold call and rejects you instantly.",
+    "title": "Recognised voice: \"the nicest way someone has told me to fuck off\"",
+    "useItWhen": "Use it when: the prospect already knows it is a cold call and rejects you instantly.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
@@ -3715,7 +3715,12 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "This is another reason I don't cold-call anymore! People recognise my voice and immediately figure it out.",
+       "This is another reason I don't cold-call anymore! People recognize my voice and immediately figure it out."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
        "We've started a new company called \\[Company Name\\]. We do talent management and represent some of the top 1% of creators, including \\[Creator 1\\], \\[Creator 2\\], and \\[Creator 3\\]."
       ]
      },
@@ -3728,8 +3733,13 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Oh my God! That's the nicest way someone has ever told me, \"Sorry — to put it bluntly, fuck off!\"",
-       "Here's what I'd like to do. I'd love to say hello properly at some point. When would you be free for a quick 15-minute call? I can walk you through everything we do. And who knows — if there are any synergies, maybe we can explore something a couple of quarters down the line."
+       "Oh my God! That's the nicest way someone has ever told me, \"Sorry, to put it bluntly, fuck off!\""
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Here's what I'd like to do, okay? I'd love to say hello properly at some point. When would you be free for a quick 15-minute call? I can walk you through everything we do. And who knows, if there are any synergies, maybe we can explore something a couple of quarters down the line."
       ]
      },
      {
@@ -3741,7 +3751,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Do you think Thursday would work? Maybe I could even get you a nice little chocolate or something!"
+       "Do you think Thursday would work for you? Maybe I could even get you a nice little chocolate or something!"
       ]
      },
      {
@@ -3753,11 +3763,17 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Perfect. We'll meet on Thursday. I'll send you a calendar invitation and we'll take it from there."
+       "Perfect. We'll meet on Thursday, then. I'll send you a calendar invitation, and we'll take it from there."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Okay."
       ]
      }
     ],
-    "endState": "Meeting on Thursday.",
+    "endState": "meeting on Thursday",
     "lineStart": 1444,
     "lineEnd": 1473,
     "segmentLines": 30
