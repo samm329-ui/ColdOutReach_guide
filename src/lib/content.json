@@ -2870,19 +2870,19 @@
    },
    {
     "num": 24,
-    "title": "Inbound Lead: The Apple Shop Analogy for Differentiation",
-    "useItWhen": "Use it when: a prospect says they win on quality but can't explain how a buyer would know that.",
+    "title": "Inbound lead: the Apple shop analogy for differentiation",
+    "useItWhen": "Use it when: a prospect says they win on quality but cannot explain how a buyer would know that.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, \\[Name\\], this is \\[Name\\]. I got a message from you saying that you run a company called \\[Company Name\\] and that you're not getting clients. Can you tell me a little more?"
+       "Hi, \\[Name\\], this is \\[Name\\]. I got a message from you saying that you run a company called \\[Company Name\\] and that you're not getting clients. Can you tell me a little more about it?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "We provide graphic design, AI automation, development, and app development services. The main problem is that we have a complete team, everyone is ready to work, but we're not getting the right clients."
+       "We provide graphic design, AI automation, development, and app development services as well. The main problem is that we have a complete team, and everyone is ready to work, but we're not getting the right clients."
       ]
      },
      {
@@ -2912,7 +2912,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Correct. And how do you differentiate yourself from them?"
+       "Correct. And how do you differentiate yourself from those competitors?"
       ]
      },
      {
@@ -2924,20 +2924,31 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Let me give you an example. Imagine four different shops where you can buy the same apple. If you tell someone that your shop offers better quality, will they know that before buying — or only after experiencing it?"
+       "Let me give you an example. Imagine someone has four different shops where they can buy an Apple. If you tell them that your shop offers better quality, will they know that before buying the Apple or only after they've experienced it?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Only after experiencing it."
+       "They'll know after experiencing it, right?"
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Exactly. So when you say your quality is better, the customer only gets to know that after they start working with you.",
-       "But that's not where your problem is. Your problem is that you're not getting the opportunity to work with those customers in the first place. Correct?"
+       "Exactly. So, when you say your quality is better, when does the customer actually get to know that?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Only after they start working with us."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Exactly. But that's not where your problem is. Your problem is that you're not getting the opportunity to work with those customers in the first place. Correct?"
       ]
      },
      {
@@ -2949,20 +2960,43 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "So you need to think about what makes your way of selling different. If you're approaching clients the same way as a hundred other agencies — why should they choose you?",
-       "That basically means you don't currently have a clear differentiating factor. And that means you need to create one."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Right. I understand."
+       "So, you need to think about what makes your way of selling different. Are you selling your services in the same way as a hundred other agencies?"
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "That's exactly what we can work on — understanding your positioning, identifying what makes your agency different, and communicating that clearly to the clients you want to attract."
+       "If the answer is yes, and you're approaching clients in exactly the same way as everyone else, then why should they choose you?"
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "That basically means you don't currently have a clear differentiating factor. Correct?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Correct. I understand."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "And that also means you need to create a differentiating factor. Right?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Right."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "That's exactly what we can work on. We need to understand your positioning, identify what makes your agency different, and communicate that clearly to the kind of clients you want to attract. Otherwise, you'll continue competing with every other agency on the same points."
       ]
      },
      {
@@ -2974,13 +3008,13 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Perfect. Let's schedule a short meeting where we can go through your business and discuss how we can help you position the company better."
+       "Perfect. Let's schedule a short meeting where we can go through your business, understand your current approach, and discuss how we can help you position the company better."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Sure, that works."
+       "Sure, that works. So, how do we go about creating that?"
       ]
      },
      {
@@ -2988,9 +3022,15 @@
       "paras": [
        "Great. I'll coordinate with you and share the meeting details. Thanks for your time, \\[Name\\]."
       ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Thank you. Speak to you soon."
+      ]
      }
     ],
-    "endState": "Meeting to be scheduled.",
+    "endState": "meeting to be scheduled",
     "lineStart": 1158,
     "lineEnd": 1207,
     "segmentLines": 50
