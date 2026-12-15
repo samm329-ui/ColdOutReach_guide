@@ -96,7 +96,7 @@ export default function ReferenceLibrary({ onOpenStep }: ReferenceLibraryProps) 
           <button
             type="button"
             onClick={() => setOpenedCard(null)}
-            className="inline-flex min-h-[36px] items-center gap-1.5 text-[13px] font-medium text-[#C6A65F] hover:text-[#FFD978]"
+            className="inline-flex min-h-[44px] items-center gap-1.5 text-[13px] font-medium text-[#C6A65F] hover:text-[#FFD978]"
           >
             ← Back to Reference Cards
           </button>
