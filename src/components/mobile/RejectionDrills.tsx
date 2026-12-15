@@ -92,7 +92,7 @@ export default function RejectionDrills({
                 setPracticeMode("practice");
                 setRevealed(1);
               }}
-              className={`min-h-[38px] rounded-full px-4 text-[12.5px] font-semibold transition ${
+              className={`min-h-[44px] rounded-full px-4 text-[12.5px] font-semibold transition ${
                 practiceMode === "practice"
                   ? "bg-[linear-gradient(90deg,#E8B74E,#FFD978)] text-[#1A1408]"
                   : "border border-white/[0.14] bg-white/[0.04] text-[#B9BAC0]"
@@ -104,7 +104,7 @@ export default function RejectionDrills({
               type="button"
               aria-pressed={practiceMode === "read"}
               onClick={() => setPracticeMode("read")}
-              className={`min-h-[38px] rounded-full px-4 text-[12.5px] font-semibold transition ${
+              className={`min-h-[44px] rounded-full px-4 text-[12.5px] font-semibold transition ${
                 practiceMode === "read"
                   ? "bg-[linear-gradient(90deg,#E8B74E,#FFD978)] text-[#1A1408]"
                   : "border border-white/[0.14] bg-white/[0.04] text-[#B9BAC0]"
@@ -138,7 +138,7 @@ export default function RejectionDrills({
                       isYou
                         ? "text-[#FFD978]"
                         : isDont
-                          ? "text-[#E59385]"
+                          ? "text-[var(--danger)]"
                           : isThey
                             ? "text-[#93C4D8]"
                             : "text-[#C6A65F]"
@@ -180,7 +180,7 @@ export default function RejectionDrills({
             <button
               type="button"
               onClick={onExitPractice}
-              className="min-h-[38px] text-[12.5px] font-medium text-[#B9BAC0] hover:text-[#F4F0E8]"
+              className="min-h-[44px] text-[12.5px] font-medium text-[#B9BAC0] hover:text-[#F4F0E8]"
             >
               ← All Scenarios
             </button>
@@ -188,7 +188,7 @@ export default function RejectionDrills({
               <button
                 type="button"
                 onClick={() => goIndex(activeIdx - 1)}
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-white/[0.14] text-[#F4F0E8]"
+                className="flex h-11 w-11 items-center justify-center rounded-full border border-white/[0.14] text-[#F4F0E8]"
                 aria-label="Previous drill"
               >
                 ←
@@ -196,7 +196,7 @@ export default function RejectionDrills({
               <button
                 type="button"
                 onClick={() => goIndex(activeIdx + 1)}
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-[rgba(230,183,88,0.45)] text-[#FFD978]"
+                className="flex h-11 w-11 items-center justify-center rounded-full border border-[rgba(230,183,88,0.45)] text-[#FFD978]"
                 aria-label="Next drill"
               >
                 →
@@ -291,14 +291,14 @@ export default function RejectionDrills({
 
           <div className="mt-5 flex items-center gap-5 border-t border-white/[0.09] pt-4 text-[12.5px] text-[#D2D4DA]">
             <span className="flex items-center gap-1.5">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C6A65F" strokeWidth="1.7" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" strokeWidth="1.7" aria-hidden="true">
                 <circle cx="12" cy="12" r="9" />
                 <path d="M12 7v5l3 2" strokeLinecap="round" />
               </svg>
               {meta.duration}
             </span>
             <span className="flex items-center gap-1.5">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C6A65F" strokeWidth="1.7" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" strokeWidth="1.7" aria-hidden="true">
                 <path d="M5 18v-4M10 18v-8M15 18v-11M20 18v-13" strokeLinecap="round" />
               </svg>
               {meta.level}
@@ -333,10 +333,15 @@ export default function RejectionDrills({
                 aria-selected={active}
                 aria-label={`Scenario ${i + 1}: ${unescapeText(d.title)}`}
                 onClick={() => goIndex(i)}
-                className={`h-2 rounded-full transition-all ${
-                  active ? "w-5 bg-[#FFD978]" : "w-2 bg-white/[0.22]"
-                }`}
-              />
+                className="flex h-11 w-11 items-center justify-center"
+              >
+                <span
+                  aria-hidden="true"
+                  className={`h-2 rounded-full transition-all ${
+                    active ? "w-5 bg-[#FFD978]" : "w-2 bg-white/[0.22]"
+                  }`}
+                />
+              </button>
             );
           })}
         </div>
@@ -344,7 +349,7 @@ export default function RejectionDrills({
         <button
           type="button"
           onClick={() => setShowAllModal(true)}
-          className="min-h-[38px] text-[13px] font-medium text-[#C6A65F] underline decoration-[#C6A65F]/40 underline-offset-4 hover:text-[#FFD978]"
+          className="min-h-[44px] text-[13px] font-medium text-[#C6A65F] underline decoration-[#C6A65F]/40 underline-offset-4 hover:text-[#FFD978]"
         >
           View All Scenarios
         </button>
@@ -367,7 +372,7 @@ export default function RejectionDrills({
                 type="button"
                 onClick={() => setShowAllModal(false)}
                 aria-label="Close scenarios list"
-                className="flex h-10 w-10 items-center justify-center rounded-full bg-white/[0.06] text-[18px] text-[#F4F0E8]"
+                className="flex h-11 w-11 items-center justify-center rounded-full bg-white/[0.06] text-[18px] text-[#F4F0E8]"
               >
                 ×
               </button>
