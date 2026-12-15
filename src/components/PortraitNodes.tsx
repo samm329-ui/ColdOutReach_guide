@@ -490,7 +490,7 @@ export default function PortraitNodes({
                       className="font-mono-tech"
                       fontSize={32}
                       fontWeight={700}
-                      fill={isSel ? "#141008" : "var(--gold-bright)"}
+                      fill={isSel ? "var(--on-gold)" : "var(--gold-bright)"}
                     >
                       {s.n}
                     </text>
