@@ -33,7 +33,7 @@ export default function HelpModal({ open, onClose }: HelpModalProps) {
             type="button"
             onClick={onClose}
             aria-label="Close help"
-            className="absolute right-4 top-3.5 flex h-10 w-10 items-center justify-center rounded-full text-[22px] text-[var(--fg-secondary)] hover:bg-[var(--gold-soft)] hover:text-[var(--fg)]"
+            className="absolute right-4 top-3.5 flex h-11 w-11 items-center justify-center rounded-full text-[22px] text-[var(--fg-secondary)] hover:bg-[var(--gold-soft)] hover:text-[var(--fg)]"
           >
             ×
           </button>
