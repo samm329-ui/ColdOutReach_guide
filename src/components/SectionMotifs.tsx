@@ -58,10 +58,10 @@ export default function SectionMotifs({
     (selectedId !== null && selectedId.startsWith(`part${part}`));
 
   const cardOpacity = (part: number) => {
-    if (viewMode === "drills" && part !== 7) return 0.35;
+    if (viewMode === "drills" && part !== 7) return 0.92;
     if (activePart !== null && activePart !== part) {
-      if (hoverId === `part${part}`) return 0.85;
-      return viewMode === "region" ? 0.42 : 0.55;
+      if (hoverId === `part${part}`) return 0.95;
+      return 0.92;
     }
     return 1;
   };
@@ -294,7 +294,7 @@ export default function SectionMotifs({
                 className="font-mono-tech"
                 fontSize={11}
                 fontWeight={600}
-                fill={isSel ? "#141008" : isHighlight ? "var(--gold-bright)" : "var(--fg)"}
+                fill={isSel ? "var(--on-gold)" : isHighlight ? "var(--gold-bright)" : "var(--fg)"}
               >
                 {st.n}
               </text>
@@ -505,7 +505,7 @@ export default function SectionMotifs({
                       width={12.5}
                       height={3}
                       rx={1.5}
-                      fill={isSel ? "#141008" : "var(--gold)"}
+                      fill={isSel ? "var(--on-gold)" : "var(--gold)"}
                       fillOpacity={isSel ? 0.9 : 0.7}
                     />
                     <text
@@ -515,7 +515,7 @@ export default function SectionMotifs({
                       className="font-mono-tech"
                       fontSize={9.5}
                       fontWeight={600}
-                      fill={isSel ? "#141008" : isHov ? "var(--gold-bright)" : "var(--fg-secondary)"}
+                      fill={isSel ? "var(--on-gold)" : isHov ? "var(--gold-bright)" : "var(--fg-secondary)"}
                     >
                       {pr.n}
                     </text>
@@ -743,7 +743,7 @@ export default function SectionMotifs({
                       className="font-mono-tech"
                       fontSize={10.5}
                       fontWeight={600}
-                      fill={isSel ? "#141008" : isHov ? "var(--gold-bright)" : "var(--fg)"}
+                      fill={isSel ? "var(--on-gold)" : isHov ? "var(--gold-bright)" : "var(--fg)"}
                     >
                       {r.code}
                     </text>
@@ -1199,7 +1199,7 @@ export default function SectionMotifs({
                     />
                     <path
                       d={`M ${rx + 5} 9 h 15 M ${rx + 5} 15 h 11`}
-                      stroke={isStepSel ? "#141008" : "var(--gold)"}
+                      stroke={isStepSel ? "var(--on-gold)" : "var(--gold)"}
                       strokeOpacity={0.65}
                       strokeWidth={1.2}
                     />
@@ -1210,7 +1210,7 @@ export default function SectionMotifs({
                       className="font-mono-tech"
                       fontSize={9}
                       fontWeight={600}
-                      fill={isStepSel ? "#141008" : "var(--fg-secondary)"}
+                      fill={isStepSel ? "var(--on-gold)" : "var(--fg-secondary)"}
                     >
                       S{sn}
                     </text>
@@ -1632,7 +1632,7 @@ export default function SectionMotifs({
                       className="font-mono-tech"
                       fontSize={10.5}
                       fontWeight={600}
-                      fill={isSel ? "#141008" : isHov ? "var(--gold-bright)" : "var(--fg)"}
+                      fill={isSel ? "var(--on-gold)" : isHov ? "var(--gold-bright)" : "var(--fg)"}
                     >
                       {d.code}
                     </text>
