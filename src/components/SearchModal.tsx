@@ -101,7 +101,7 @@ export default function SearchModal({ open, onClose, onSelectResult }: SearchMod
             type="button"
             onClick={onClose}
             aria-label="Close search"
-            className="flex min-h-[34px] items-center rounded border border-[var(--line)] px-2.5 py-0.5 font-mono-tech text-[11px] text-[var(--muted)] transition hover:border-[var(--gold)] hover:text-[var(--fg)]"
+            className="flex min-h-[44px] items-center rounded border border-[var(--line)] px-2.5 py-0.5 font-mono-tech text-[11px] text-[var(--muted)] transition hover:border-[var(--gold)] hover:text-[var(--fg)]"
           >
             ESC
           </button>
