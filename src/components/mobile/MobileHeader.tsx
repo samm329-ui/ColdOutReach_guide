@@ -32,7 +32,7 @@ function Wordmark({ onHome }: { onHome: () => void }) {
       type="button"
       onClick={onHome}
       aria-label="Cold Calling Playbook — home"
-      className="min-w-0 px-2 py-1 text-center transition active:opacity-75"
+      className="min-w-0 px-2 py-2.5 text-center transition active:opacity-75"
     >
       <span className="block font-serif text-[13px] font-semibold uppercase leading-[1.14] tracking-[0.11em] text-[#F4F0E8]">
         Cold Calling
