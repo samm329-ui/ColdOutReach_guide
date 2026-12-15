@@ -54,9 +54,10 @@
   --panel-glass: rgba(255, 255, 255, 0.94);
   --fg: #1b2a28;
   --fg-secondary: #586b67;
-  --muted: #7c8c88;
+  --muted: #5c6f6a;
   --gold: #0f766e;
   --gold-primary: #0f766e;
+  --on-gold: #ffffff;
   --gold-secondary: #287f78;
   --gold-muted: #719b96;
   --gold-light: #d9f0ed;
@@ -107,6 +108,26 @@
   box-shadow: 0 4px 18px rgba(28, 55, 50, 0.055) !important;
 }
 
+/* Text on the teal accent fill must be white in the light theme
+   (the near-black #141008 chosen for the dark theme's pale gold
+   fill drops to ~3.3:1 on teal). Dark theme keeps its values. */
+[data-theme="light"] .pb-btn-gold {
+  color: var(--on-gold);
+}
+[data-theme="light"] .pb-btn-gold:hover {
+  background: var(--gold-light);
+  border-color: var(--gold-light);
+  color: var(--fg);
+}
+[data-theme="light"] .pb-chip:hover,
+[data-theme="light"] .pb-chip-sm:hover,
+[data-theme="light"] .pb-opt[data-state="correct"] .pb-opt-key {
+  color: var(--on-gold);
+}
+[data-theme="light"] [class*="text-[#141008]"] {
+  color: var(--on-gold) !important;
+}
+
 [data-theme="dark"] {
   --bg: #0a0d12;
   --bg-2: #0f1319;
@@ -118,6 +139,7 @@
   --muted: #8a9095;
   --gold: #dda94e;
   --gold-primary: #e9b95c;
+  --on-gold: #141008;
   --gold-secondary: #cd9f4e;
   --gold-muted: #96794a;
   --gold-light: #f3d9aa;
@@ -1076,11 +1098,14 @@ g[data-node-id]:hover {
     radial-gradient(70% 42% at 88% 18%, rgba(15, 118, 110, 0.035), transparent 65%);
 }
 [data-theme="light"] .mobile-app [class*="text-[#F4F0E8]"],
-[data-theme="light"] .mobile-app [class*="text-[#E9E5DA]"] {
+[data-theme="light"] .mobile-app [class*="text-[#E9E5DA]"],
+[data-theme="light"] .mobile-app [class*="text-[#E6E3DB]"] {
   color: var(--fg) !important;
 }
 [data-theme="light"] .mobile-app [class*="text-[#B9BAC0]"],
-[data-theme="light"] .mobile-app [class*="text-[#D2D4DA]"] {
+[data-theme="light"] .mobile-app [class*="text-[#D2D4DA]"],
+[data-theme="light"] .mobile-app [class*="text-[#8A9095]"],
+[data-theme="light"] .mobile-app [class*="text-[#93C4D8]"] {
   color: var(--fg-secondary) !important;
 }
 [data-theme="light"] .mobile-app [class*="text-[#777E88]"],
@@ -1097,7 +1122,10 @@ g[data-node-id]:hover {
 [data-theme="light"] .mobile-app [class*="bg-[#0B0F17]"],
 [data-theme="light"] .mobile-app [class*="bg-[#0D1119]"],
 [data-theme="light"] .mobile-app [class*="bg-[#10151F]"],
-[data-theme="light"] .mobile-app [class*="bg-[#141A23]"] {
+[data-theme="light"] .mobile-app [class*="bg-[#121822]"],
+[data-theme="light"] .mobile-app [class*="bg-[#131A26]"],
+[data-theme="light"] .mobile-app [class*="bg-[#141A23]"],
+[data-theme="light"] .mobile-app [class*="bg-[#161D28]"] {
   background-color: var(--panel) !important;
 }
 [data-theme="light"] .mobile-app [class*="border-white/"] {
@@ -1117,6 +1145,37 @@ g[data-node-id]:hover {
 }
 [data-theme="light"] .mobile-app button[class*="bg-[linear-gradient"] [class*="text-[#1A1408]"] {
   color: #ffffff !important;
+}
+/* Gradient buttons/cards become solid teal in the light theme, so every
+   text descendant inside them must switch to white — the remaps above
+   would otherwise repaint titles ink-dark and subtitles muted on teal. */
+[data-theme="light"] .mobile-app button[class*="bg-[linear-gradient"] [class*="text-[#F4F0E8]"],
+[data-theme="light"] .mobile-app button[class*="bg-[linear-gradient"] [class*="text-[#E9E5DA]"] {
+  color: #ffffff !important;
+}
+[data-theme="light"] .mobile-app button[class*="bg-[linear-gradient"] [class*="text-[#B9BAC0]"],
+[data-theme="light"] .mobile-app button[class*="bg-[linear-gradient"] [class*="text-[#D2D4DA]"],
+[data-theme="light"] .mobile-app button[class*="bg-[linear-gradient"] [class*="text-[#777E88]"],
+[data-theme="light"] .mobile-app button[class*="bg-[linear-gradient"] [class*="text-[#9AA0A8]"],
+[data-theme="light"] .mobile-app button[class*="bg-[linear-gradient"] [class*="text-[#8A9095]"],
+[data-theme="light"] .mobile-app button[class*="bg-[linear-gradient"] [class*="text-[#93C4D8]"],
+[data-theme="light"] .mobile-app button[class*="bg-[linear-gradient"] [class*="text-[#C6A65F]"],
+[data-theme="light"] .mobile-app button[class*="bg-[linear-gradient"] [class*="text-[#F2C45D]"],
+[data-theme="light"] .mobile-app button[class*="bg-[linear-gradient"] [class*="text-[#FFD978]"],
+[data-theme="light"] .mobile-app button[class*="bg-[linear-gradient"] [class*="text-[#E8B74E]"] {
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+/* Round gradient icon chips nested inside those cards (play/arrow
+   buttons) become white discs with a teal glyph instead of a
+   white glyph on the panel-white disc the remap above would give. */
+[data-theme="light"] .mobile-app button[class*="bg-[linear-gradient"] [class*="bg-[linear-gradient"][class*="rounded-full"] {
+  background-color: #ffffff !important;
+  color: var(--accent) !important;
+}
+/* Round icon chips on panel-white discs inside those cards keep a teal
+   glyph (the white-text rule above would make them white-on-white). */
+[data-theme="light"] .mobile-app button[class*="bg-[linear-gradient"] [class*="bg-[#141A23]"] {
+  color: var(--accent) !important;
 }
 [data-theme="light"] .mobile-app [class*="shadow-[0_0_"],
 [data-theme="light"] .mobile-app [class*="shadow-[0_8px_"] {
