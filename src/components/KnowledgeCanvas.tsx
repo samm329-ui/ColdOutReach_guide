@@ -679,7 +679,7 @@ export default function KnowledgeCanvas({
     if (hoverId.startsWith("call") && hoverId !== "callInfo") {
       const n = Number(hoverId.replace("call", ""));
       const call = content.part6.calls[n - 1];
-      return call ? `C${String(n).padStart(2, "0")} · ${call.title} (${call.segmentLines} lines)` : null;
+      return call ? `C${String(n).padStart(2, "0")} · ${call.title} (${call.segmentLines} source lines)` : null;
     }
     if (hoverId.startsWith("step")) {
       const n = Number(hoverId.replace("step", ""));
@@ -1203,7 +1203,7 @@ export default function KnowledgeCanvas({
             role="button"
             tabIndex={0}
             data-node-id="callInfo"
-            aria-label="Part 6: 33 Real Cold Calls — 1,208 Lines. Click to browse all 33 calls."
+            aria-label="Part 6: 33 Real Cold Calls — 1,230 Lines. Click to browse all 33 calls."
             onClick={(e) => {
               e.stopPropagation();
               onSelectNode("callInfo");
@@ -1317,8 +1317,8 @@ export default function KnowledgeCanvas({
               fill="var(--fg-secondary)"
             >
               {activeCallGeo
-                ? `${activeCallGeo.code} · ${activeCallGeo.segmentLines} lines`
-                : "1,208 Lines"}
+                ? `${activeCallGeo.code} · ${activeCallGeo.segmentLines} source lines`
+                : "1,230 Lines"}
             </text>
 
             {/* Delicate Audio Waveform Motif */}
