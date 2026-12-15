@@ -54,40 +54,31 @@ function formatTagLabel(tag: "opener" | "objection" | "close" | "discovery"): st
   }
 }
 
-/** Subtle per-call abstract thumbnail motif (no generic photos). */
+/** Per-call waveform thumbnail: six rounded bars, heights seeded by call number. */
 function CallThumb({ num }: { num: number }) {
-  const variant = num % 3;
+  const bars = [0.55, 0.82, 1, 0.72, 0.9, 0.6].map((m, i) => {
+    const seed = ((num + i * 3) * 7 + i * 11) % 5;
+    const h = Math.round(26 * m * (0.82 + seed * 0.09));
+    return { x: 9 + i * 5.4, h };
+  });
   return (
     <span
       aria-hidden="true"
       className="relative flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-white/[0.10] bg-[#10151F]"
     >
       <svg viewBox="0 0 48 48" className="absolute inset-0 h-full w-full">
-        <defs>
-          <linearGradient id={`ct-${variant}`} x1="0" y1="1" x2="1" y2="0">
-            <stop offset="0%" stopColor="rgba(22,32,52,0.7)" />
-            <stop offset="55%" stopColor="rgba(242,196,93,0.18)" />
-            <stop offset="100%" stopColor="rgba(255,217,120,0.42)" />
-          </linearGradient>
-        </defs>
-        {variant === 0 && (
-          <>
-            <path d="M 0 48 C 16 26, 28 16, 48 0 L 48 22 C 32 30, 22 38, 14 48 Z" fill={`url(#ct-${variant})`} />
-            <path d="M 4 48 C 18 28, 30 18, 48 4" fill="none" stroke="rgba(255,217,120,0.45)" strokeWidth="0.9" />
-          </>
-        )}
-        {variant === 1 && (
-          <>
-            <polygon points="18,0 48,0 48,28 10,48 0,48" fill={`url(#ct-${variant})`} />
-            <path d="M 24 0 L 8 48" fill="none" stroke="rgba(255,217,120,0.38)" strokeWidth="0.9" />
-          </>
-        )}
-        {variant === 2 && (
-          <>
-            <circle cx="38" cy="10" r="24" fill={`url(#ct-${variant})`} opacity="0.7" />
-            <path d="M 0 34 Q 24 22 48 6" fill="none" stroke="rgba(255,217,120,0.4)" strokeWidth="0.9" />
-          </>
-        )}
+        {bars.map((b, i) => (
+          <rect
+            key={i}
+            x={b.x}
+            y={24 - b.h / 2}
+            width={3}
+            height={b.h}
+            rx={1.5}
+            fill="var(--accent)"
+            opacity={0.55 + i * 0.08}
+          />
+        ))}
       </svg>
     </span>
   );
@@ -244,7 +235,7 @@ export default function CallsLibrary({
                 setShowSavedOnly(false);
                 setFilter(c.id);
               }}
-              className={`flex min-h-[36px] shrink-0 items-center rounded-full px-3 text-[12px] font-medium transition active:scale-[0.97] min-[390px]:px-3.5 min-[390px]:text-[12.5px] ${
+              className={`flex min-h-[44px] shrink-0 items-center rounded-full px-3 text-[12px] font-medium transition active:scale-[0.97] min-[390px]:px-3.5 min-[390px]:text-[12.5px] ${
                 active
                   ? "bg-[linear-gradient(90deg,#E8B74E,#FFD978)] font-semibold text-[#1A1408] shadow-[0_4px_14px_rgba(242,196,93,0.22)]"
                   : "border border-white/[0.12] bg-white/[0.04] text-[#B9BAC0]"
@@ -281,7 +272,7 @@ export default function CallsLibrary({
               key={call.num}
               type="button"
               onClick={() => onOpenCall(call.num)}
-              aria-label={`${code}: ${unescapeText(call.title)} — ${call.segmentLines} lines`}
+              aria-label={`${code}: ${unescapeText(call.title)} — ${call.blocks.length} {call.blocks.length === 1 ? "turn" : "turns"}`}
               className="flex min-h-[72px] w-full items-center gap-3 rounded-2xl border border-white/[0.11] bg-[linear-gradient(155deg,rgba(24,30,42,0.88),rgba(13,17,25,0.94))] px-3.5 py-3 text-left transition hover:border-[rgba(230,183,88,0.45)] active:scale-[0.99]"
             >
               <CallThumb num={call.num} />
@@ -299,7 +290,7 @@ export default function CallsLibrary({
                 </span>
                 <span className="mt-1 flex items-center gap-1.5 text-[11.5px] text-[#777E88]">
                   <span>
-                    {call.segmentLines} lines · {tagSummary}
+                    {call.blocks.length} {call.blocks.length === 1 ? "turn" : "turns"} · {tagSummary}
                   </span>
                   {bookmarked && (
                     <span className="text-[#FFD978]" aria-label="Bookmarked">
