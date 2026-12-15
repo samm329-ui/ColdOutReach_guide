@@ -58,7 +58,7 @@ export default function MobileHome({
                 {i > 0 && (
                   <span
                     aria-hidden="true"
-                    className="mx-4 h-11 w-px shrink-0 bg-white/[0.14] min-[390px]:mx-6"
+                    className="mx-4 h-11 w-px shrink-0 bg-[var(--line-strong)] min-[390px]:mx-6"
                   />
                 )}
                 <div className="min-w-0 flex-1 text-center first:text-left">
