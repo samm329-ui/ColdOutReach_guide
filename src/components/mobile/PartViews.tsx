@@ -67,7 +67,7 @@ export function MobileAnatomyView({
               type="button"
               onClick={() => setActiveStep(s.n)}
               aria-current={active ? "true" : undefined}
-              className={`flex h-9 items-center justify-center rounded-full border font-mono-tech text-[12px] font-semibold transition ${
+              className={`flex h-11 items-center justify-center rounded-full border font-mono-tech text-[12px] font-semibold transition ${
                 active
                   ? "border-transparent bg-[linear-gradient(135deg,#E8B74E,#FFD978)] text-[#1A1408]"
                   : "border-white/[0.14] bg-white/[0.04] text-[#D2D4DA]"
@@ -194,7 +194,7 @@ export function MobileAnatomyView({
             type="button"
             disabled={practiceOrder.length !== 8}
             onClick={() => setOrderChecked(practiceOrder.every((n, i) => n === i + 1))}
-            className="flex min-h-[40px] flex-1 items-center justify-center rounded-full bg-[linear-gradient(90deg,#E8B74E,#FFD978)] text-[13px] font-semibold text-[#1A1408] disabled:opacity-40"
+            className="flex min-h-[44px] flex-1 items-center justify-center rounded-full bg-[linear-gradient(90deg,#E8B74E,#FFD978)] text-[13px] font-semibold text-[#1A1408] disabled:opacity-40"
           >
             Check Order
           </button>
@@ -204,7 +204,7 @@ export function MobileAnatomyView({
               setPracticeOrder([]);
               setOrderChecked(null);
             }}
-            className="flex min-h-[40px] items-center justify-center rounded-full border border-white/[0.14] px-4 text-[13px] text-[#B9BAC0]"
+            className="flex min-h-[44px] items-center justify-center rounded-full border border-white/[0.14] px-4 text-[13px] text-[#B9BAC0]"
           >
             Reset
           </button>
@@ -248,7 +248,7 @@ export function MobileObjectionsView({
           <button
             type="button"
             onClick={() => setSelectedCode(null)}
-            className="inline-flex min-h-[36px] items-center text-[13px] font-medium text-[#C6A65F]"
+            className="inline-flex min-h-[44px] items-center text-[13px] font-medium text-[#C6A65F]"
           >
             ← All 8 Recipes
           </button>
@@ -293,7 +293,7 @@ export function MobileObjectionsView({
                   key={cn}
                   type="button"
                   onClick={() => onOpenCall(cn)}
-                  className="min-h-[36px] rounded-full border border-[rgba(230,183,88,0.45)] bg-[rgba(242,196,93,0.1)] px-3.5 font-mono-tech text-[12px] font-semibold text-[#FFD978]"
+                  className="min-h-[44px] rounded-full border border-[rgba(230,183,88,0.45)] bg-[rgba(242,196,93,0.1)] px-3.5 font-mono-tech text-[12px] font-semibold text-[#FFD978]"
                 >
                   C{String(cn).padStart(2, "0")}
                 </button>
@@ -464,7 +464,7 @@ export function MobilePhraseBankView({
               key={c.name}
               type="button"
               onClick={() => setCatIdx(idx)}
-              className={`min-h-[38px] shrink-0 rounded-full px-3.5 text-[12.5px] font-medium transition ${
+              className={`min-h-[44px] shrink-0 rounded-full px-3.5 text-[12.5px] font-medium transition ${
                 active
                   ? "bg-[linear-gradient(90deg,#E8B74E,#FFD978)] font-semibold text-[#1A1408]"
                   : "border border-white/[0.12] bg-white/[0.04] text-[#B9BAC0]"
@@ -518,7 +518,7 @@ export function MobilePhraseBankView({
                 <button
                   type="button"
                   onClick={() => copyPhrase(i, ph)}
-                  className="min-h-[32px] rounded-full border border-white/[0.14] bg-white/[0.04] px-3 text-[12px] font-medium text-[#E9E5DA]"
+                  className="min-h-[44px] rounded-full border border-white/[0.14] bg-white/[0.04] px-3 text-[12px] font-medium text-[#E9E5DA]"
                 >
                   {copied ? "Copied" : "Copy"}
                 </button>
@@ -589,7 +589,7 @@ export function MobileDosDontsView({ initialPair }: { initialPair?: number }) {
                 <p className="mt-1 text-[14.5px] leading-snug text-[#F4F0E8]">{cleanText(pair.do)}</p>
               </div>
               <div className="rounded-xl border border-[rgba(217,123,108,0.32)] bg-[rgba(217,123,108,0.06)] px-3.5 py-2.5">
-                <p className="font-mono-tech text-[10px] font-semibold tracking-[0.14em] text-[#E59385]">
+                <p className="font-mono-tech text-[10px] font-semibold tracking-[0.14em] text-[var(--danger)]">
                   DON&apos;T
                 </p>
                 <p className="mt-1 text-[14px] leading-snug text-[#D2D4DA]">{cleanText(pair.dont)}</p>
