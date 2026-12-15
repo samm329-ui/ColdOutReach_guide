@@ -336,7 +336,7 @@ export function PrincipleReader({
                           </span>
                           {call && (
                             <span className="mt-0.5 block text-[11.5px] text-[#777E88]">
-                              {call.segmentLines} lines
+                              {call.blocks.length} {call.blocks.length === 1 ? "turn" : "turns"}
                             </span>
                           )}
                         </span>
