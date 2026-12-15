@@ -327,1241 +327,1103 @@ Borrow these freely. Change the words so they sound like you.
 
 ## Part 6 — The Call Library (33 Calls)
 
-33 real calls, in the order they were made. Wording is preserved; only clear spelling and formatting errors were fixed. The second call originally numbered "28" appears here as call 29.
+33 rewritten call scripts (C01–C33), in source order. Prospect lines are rebuilt as realistic, resistant responses; caller lines are rebuilt to surface pain, handle the no, and land a booked meeting. The second call originally numbered "28" appears here as call 29.
 
-**On placeholders.** Names, company names, amounts, dates and product names appear as \[Name\], \[Company Name\], \[Amount\], \[Creator 1\] and so on, exactly as in the source. Replace them with real details before any script is used on a live call. Do not read the brackets out loud.
-
----
-
-### Call 1 — Cold Call Demonstration: The 60-Second Hospital Call
-
-*Use it when: you need a fast, polite opener that asks for a Google Meet immediately.*
-
-**Speaker 1 (Caller):** My name is \[Name\], and I'm calling from \[Company Name\].
-
-This is a cold call, and I'm not going to take more than 60 seconds. This is going to be extremely beneficial for you.
-
-Can I speak with you, Mr. \[Person A\]?
-
-**Speaker 2 (Prospect):** Yes, speaking. You have 60 seconds — what is this about?
-
-**Speaker 1 (Caller):** Okay. So, I was searching for hospitals on the internet — I couldn't see anything. The hospital doesn't have much of a social media presence. That's it.
-
-**Speaker 2 (Prospect):** Actually, we do have social media pages — we just haven't been very active on them.
-
-**Speaker 1 (Caller):** No? Okay. You do? Understood.
-
-Can I ask you to join a Google Meet in the next 15–20 minutes? I'll give you a walkthrough of how I can help you grow your social media presence with the help of AI.
-
-**Speaker 2 (Prospect):** Sure, I can spare 15 minutes to see what you have.
-
-**Speaker 1 (Caller):** Looking forward to this meeting. Maybe in 15–20 minutes, yeah?
-
-**Speaker 2 (Prospect):** Yes, 15–20 minutes works. Please send the link.
-
-**Speaker 1 (Caller):** All right. Thank you.
-
-**End state:** Immediate Google Meet requested.
+**On placeholders.** Names, company names, amounts, dates and product names appear as Name, Person A, Company Name, Creator 1 and so on, exactly as in the rewritten source. Replace them with real details before any script is used on a live call. Do not read the placeholders out loud as scripted words.
 
 ---
 
-### Call 2 — Cold Call Demonstration: The Two-Minute Guarantee
+### Call 1 — Hospital: the 60-second call
 
-*Use it when: you want to make the time promise and lock a specific meeting time.*
+*Use it when: the hospital has a quiet page and you need a fast, polite opener that asks for a Google Meet immediately.*
 
-**Speaker 1 (Caller):** Hi, am I talking to \[Person A\]?
+**Speaker 1 (Caller):** Hi, is this Mr. Person A? This is Name from Company Name. Honest heads-up: it's a cold call. Can I take 60 seconds, and you tell me at the end whether it was worth it?
 
-**Speaker 2 (Prospect):** Yes, speaking.
+**Speaker 2 (Prospect):** Go ahead.
 
-**Speaker 1 (Caller):** Hi, my name is \[Name\], and I'm calling from \[Company Name\].
+**Speaker 1 (Caller):** I looked up the hospital online before calling. There's a page, but it looks quiet: few recent posts, not much that shows your doctors or your work. Is that fair, or am I missing something?
 
-You don't know me, but I definitely know that you want to increase your social media presence and improve your business. I can help you do that.
+**Speaker 2 (Prospect):** We have a page. It doesn't get much attention.
 
-Is this a good time to talk?
+**Speaker 1 (Caller):** Who looks after it today?
 
-**Speaker 2 (Prospect):** I'm a little busy right now — how long will this take?
+**Speaker 2 (Prospect):** Whoever has time. It falls behind.
 
-**Speaker 1 (Caller):** I'll take two minutes of your time, but I guarantee that you won't regret giving me those two minutes.
+**Speaker 1 (Caller):** When it falls behind, do you feel it anywhere, or are referrals covering you?
 
-**Speaker 2 (Prospect):** Alright, you have two minutes. Go ahead.
+**Speaker 2 (Prospect):** Referrals cover us. We're fine.
 
-**Speaker 1 (Caller):** I was just trying to find your social media presence, but I couldn't see much of it.
+**Speaker 1 (Caller):** Referrals are the best source there is. One thing though: when a referred patient hears your hospital's name, what's the first thing they do?
 
-**Speaker 2 (Prospect):** Yeah, we haven't really focused on social media yet because we don't have the time to manage it.
+**Speaker 2 (Prospect):** …They Google us, I suppose.
 
-**Speaker 1 (Caller):** Understood.
+**Speaker 1 (Caller):** Exactly. So what do they find? That's all I'd like to show you, on screen, in 15 minutes: what a referred patient sees before they walk in.
 
-I would like you to join a quick 15–20-minute meeting on Google Meet, where I can give you a complete walkthrough of how I can help you grow your social media presence with the help of AI.
+**Speaker 2 (Prospect):** We've tried posting. It never brought anyone.
 
-**Speaker 2 (Prospect):** Sure, that sounds interesting. What time were you thinking?
+**Speaker 1 (Caller):** What did you try, and how did you measure it?
 
-**Speaker 1 (Caller):** Six-thirty today, the 9th of January, at 6:30.
+**Speaker 2 (Prospect):** Months of posts. Nothing.
 
-**Speaker 2 (Prospect):** Yes, 6:30 today works for me.
+**Speaker 1 (Caller):** Posting without a plan usually does exactly that. I'm not asking you to post more, I'd show you what to fix first. If it's not useful, tell me no right there.
 
-**Speaker 1 (Caller):** Absolutely fine.
+**Speaker 2 (Prospect):** Fine. 15 minutes. Nothing longer.
 
-All right, thank you.
+**Speaker 1 (Caller):** Tomorrow at 11 or at 4?
 
-**End state:** Meeting fixed for 6:30.
+**Speaker 2 (Prospect):** 11.
+
+**Speaker 1 (Caller):** Done. I'm sending the invite on this number now.
+
+**Speaker 2 (Prospect):** * "got it." Thank you.
+
+**End state:** 15-minute Google Meet tomorrow at 11 booked. Why it works: "Referred patients Google you" turns their biggest defence (referrals) into the reason to meet.
 
 ---
 
-### Call 3 — "How Do You Stand Out from the Crowd?"
+### Call 2 — Social media page, "we manage it ourselves"
 
-*Use it when: the prospect asks a genuine question and you need to force a decision date.*
+*Use it when: the prospect manages their own page, time is the constraint, and you can promise to show specific changes.*
 
-**Speaker 2 (Prospect):** How do you think one can stand out from the crowd in terms of social media?
+**Speaker 1 (Caller):** Hi, is this Person A? This is Name from Company Name. It's a cold call. Is this a bad time?
 
-I've just come back from Europe. I was working with the biomedical team in Dortmund. When I put out my content, my competitor and I might be making the same kind of content — how do I create something different?
+**Speaker 2 (Prospect):** No, go ahead.
 
-**Speaker 1 (Caller):** You need to be great in terms of your background and achievements. But people don't care about that. All people care about is whether they can relate to you. For you to be different, you have to be relatable. They should feel that you're speaking for them. If you can do that, great. But if you can't, it's not going to work.
+**Speaker 1 (Caller):** I'll be quick and you can stop me any time. I tried finding you online and found very little. Does that match what you see?
 
-**Speaker 2 (Prospect):** That makes sense — being relatable really is the difference.
+**Speaker 2 (Prospect):** We have a presence, actually.
 
-**Speaker 1 (Caller):** Just in case everything aligns — by when can you give me a yes or a no?
+**Speaker 1 (Caller):** Good to know. What's the hardest part of keeping it going?
+
+**Speaker 2 (Prospect):** Time. Honestly, time.
+
+**Speaker 1 (Caller):** So the page exists, but it only gets attention in the weeks someone has time?
+
+**Speaker 2 (Prospect):** Yes.
+
+**Speaker 1 (Caller):** I'd like to show you 15 minutes of what I'd change, using your own page. Not a pitch.
+
+**Speaker 2 (Prospect):** We manage our own page. I'm not sure we need an outside agency.
+
+**Speaker 1 (Caller):** Then maybe you don't. If the page already brings enquiries, you shouldn't hire anyone. Does it?
+
+**Speaker 2 (Prospect):** …Not really. Agencies also promise a lot.
+
+**Speaker 1 (Caller):** They do. So I'd never ask you to trust a promise. What would you need to see in 15 minutes to know whether it's worth anything?
+
+**Speaker 2 (Prospect):** What you'd actually change on our page.
+
+**Speaker 1 (Caller):** That's exactly what I'll show. Tomorrow evening, 6:30?
+
+**Speaker 2 (Prospect):** Fifteen minutes only.
+
+**Speaker 1 (Caller):** Fifteen, and I'll stop at the timer. Invite coming on WhatsApp now. Thank you.
+
+**End state:** 15-minute meeting tomorrow evening at 6:30 booked, fifteen minutes only. Why it works: "If it already works, you don't need us" gives them the chance to say it doesn't.
+
+---
+
+### Call 3 — "How do you stand out from the crowd?"
+
+*Use it when: the prospect asks a genuine question about standing out, and you need to convert a good conversation into a dated next step.*
+
+**Speaker 1 (Caller):** Hello, am I speaking with Person A? This is Name from Company Name. Is this a good time?
+
+**Speaker 2 (Prospect):** Yes, go ahead.
+
+**Speaker 1 (Caller):** I'm curious about your view. Two people in the same field make the same type of content. What makes one of them stand out?
+
+**Speaker 2 (Prospect):** Relatability. People don't care about your background. They care whether you speak for them. Most people copy whoever is winning, and it never works.
+
+**Speaker 1 (Caller):** That's sharp. What stops most people from breaking out of the copying?
+
+**Speaker 2 (Prospect):** They'd have to speak for their own people, not everyone.
+
+**Speaker 1 (Caller):** So the real work is deciding who "their people" are. Is that something you've done for your own brand?
+
+**Speaker 2 (Prospect):** Partly.
+
+**Speaker 1 (Caller):** Here's what I'd suggest. Give me 15 minutes and I'll map the three groups your content could speak for. You tell me which one is actually yours.
 
 **Speaker 2 (Prospect):** Give me time.
 
-**Speaker 1 (Caller):** Cool.
+**Speaker 1 (Caller):** Of course. What do you need to think through? Is it the time, or whether it's worth it?
 
-**End state:** Decision date requested.
+**Speaker 2 (Prospect):** Whether it's worth it.
 
----
+**Speaker 1 (Caller):** Fair. Then the only question is what you'd need to see. Can we do Thursday 5 pm and you decide after seeing a one-page map? If it's not useful, a no costs you nothing.
 
-### Call 4 — Busy Prospect, Callback Tomorrow, Holiday Conflict
+**Speaker 2 (Prospect):** Okay. Thursday.
 
-*Use it when: they are busy but you can still leave the reason and get a callback time.*
+**Speaker 1 (Caller):** Locked. I'll WhatsApp the invite.
 
-**Speaker 1 (Caller):** Hi, am I talking to Miss \[Person A\]?
-
-**Speaker 2 (Prospect):** Yes, speaking.
-
-**Speaker 1 (Caller):** Hi, my name is \[Name\], and I'm calling from \[Company Name\]. It's a cold call, and I know it's a Tuesday morning and you might be practising right now. I just want to make sure I'm catching you at the right time.
-
-**Speaker 2 (Prospect):** Yes. I'm a bit busy right now.
-
-**Speaker 1 (Caller):** Completely fine. Just before I hang up, I wanted to make sure you know why I called.
-
-**Speaker 2 (Prospect):** Yes, go ahead.
-
-**Speaker 1 (Caller):** I went through your personal branding, and I see that there is a lot that can be improved. I'm someone who can help you do that using AI.
-
-**Speaker 2 (Prospect):** Okay. Can we talk about this tomorrow?
-
-**Speaker 1 (Caller):** Tomorrow — what time would you prefer a callback?
-
-**Speaker 2 (Prospect):** Tomorrow, 3:30.
-
-**Speaker 1 (Caller):** Okay. I believe in expediting things — after this quick call tomorrow, I might ask you to join a Google Meet as well. Will you be able to attend?
-
-**Speaker 2 (Prospect):** Actually, it's a holiday tomorrow. I have to be with my family.
-
-**Speaker 1 (Caller):** Not an issue. We'll catch up tomorrow at three o'clock, and then we'll decide. All right, thanks.
-
-**End state:** Callback agreed, meeting idea planted.
+**End state:** 15-minute mapping call booked for Thursday 5 pm; decision after seeing a one-page map. Why it works: Their own insight ("speak for your own people") becomes the meeting agenda.
 
 ---
 
-### Call 5 — Festival at Home, Boosted Posts, After-Lunch Meeting
+### Call 4 — Busy professional, callback, holiday conflict
 
-*Use it when: the prospect can't talk now, but you can diagnose a real problem in one minute.*
+*Use it when: they are busy but you can still leave the reason and fix a callback time that survives a holiday.*
 
-**Speaker 1 (Caller):** Hello. Hi, Mr. \[Person A\]. How are you, sir?
+**Speaker 1 (Caller):** Hi, am I speaking with Miss Person A? This is Name from Company Name. It's a cold call, and I know it's a Tuesday morning. I'm guessing you might be in the middle of a patient. Bad time?
 
-My name is \[Name\], and I'm calling from \[Company Name\]. Just let me know if I'm catching you at the right time.
+**Speaker 2 (Prospect):** I'm a bit busy right now.
 
-**Speaker 2 (Prospect):** Today, because of \[festival/occasion\], there's a puja happening at home right now.
+**Speaker 1 (Caller):** No problem. Thirty seconds so you know why I called, and then I'll let you go. I looked at your personal branding and I see some quick wins. I use AI to help professionals fix those. Worth a proper conversation?
 
-**Speaker 1 (Caller):** No problem, sir. Just before I hang up, let me tell you why I called.
+**Speaker 2 (Prospect):** Maybe. Can we talk tomorrow?
 
-I checked your social media. You post quite frequently, but somewhere along the way, you're not really growing. And until people start coming to your page, it simply won't grow.
+**Speaker 1 (Caller):** Sure. What time suits you?
 
-Do you use this page for promotions? Do you boost your posts?
+**Speaker 2 (Prospect):** 3:30. Actually, tomorrow is a holiday and I'll be with family.
+
+**Speaker 1 (Caller):** Then let's not touch tomorrow. Family time is family time. What's the first working day you're free, and what part of the day is quiet for you?
+
+**Speaker 2 (Prospect):** Day after, maybe late afternoon.
+
+**Speaker 1 (Caller):** Day after tomorrow, 4:30. Five minutes to decide whether a longer call is worth it. Fair?
+
+**Speaker 2 (Prospect):** Okay, five minutes.
+
+**Speaker 1 (Caller):** Perfect. I'll text a reminder that morning. Enjoy the holiday.
+
+**End state:** Five-minute callback fixed for the day after tomorrow at 4:30, after the holiday. Why it works: Letting go of the holiday slot earns trust, and the new slot is more reliable.
+
+---
+
+### Call 5 — Puja at home, boosted posts
+
+*Use it when: the prospect cannot talk now (for example, a puja at home), but you can diagnose the boosted-posts problem in one minute.*
+
+**Speaker 1 (Caller):** Hello, Mr. Person A, how are you, sir? This is Name from Company Name. Is this a good time?
+
+**Speaker 2 (Prospect):** We have a puja at home right now.
+
+**Speaker 1 (Caller):** Of course, sir. I'll take 30 seconds and then let you get back. I saw your page. You post regularly, but the page doesn't seem to grow. Do you boost posts?
 
 **Speaker 2 (Prospect):** Yes.
 
-**Speaker 1 (Caller):** You're boosting posts through a single profile, right?
+**Speaker 1 (Caller):** For how long?
 
-**Speaker 2 (Prospect):** Yes, that's correct.
+**Speaker 2 (Prospect):** Months.
 
-**Speaker 1 (Caller):** That means Instagram understands that you're willing to pay money to get your content in front of people.
+**Speaker 1 (Caller):** And when the boosts stop, what does the page bring on its own?
 
-**Speaker 2 (Prospect):** Yes, that's right.
+**Speaker 2 (Prospect):** Nothing. It goes silent. Views come, patients don't.
 
-**Speaker 1 (Caller):** Then why isn't it working despite that?
+**Speaker 1 (Caller):** So you're renting attention every month, and the page isn't building any of its own. Is that the frustration?
 
-**Speaker 2 (Prospect):** Exactly. That's the problem.
+**Speaker 2 (Prospect):** Exactly. I don't think another agency changes that.
 
-**Speaker 1 (Caller):** Absolutely. So I can help you grow your personal brand. If what I'm saying makes logical sense to you, can we meet sometime today, around 2–3 PM?
+**Speaker 1 (Caller):** Maybe not. That's why I'd rather show you something small: why boosts bring views but not patients, using your own page. Fifteen minutes.
 
-**Speaker 2 (Prospect):** After lunch would be fine. Anytime after 2 PM works.
+**Speaker 2 (Prospect):** After lunch is fine. I want to know why the boosts don't work.
 
-**Speaker 1 (Caller):** Thank you. Okay.
+**Speaker 1 (Caller):** 2 pm today then? I'll WhatsApp you a link. Please enjoy the puja, sir.
 
-**End state:** Meeting after 2 PM.
-
----
-
-### Call 6 — Doctor with No Time: Introduce the AI Clone
-
-*Use it when: the objection is "I don't have time to create content".*
-
-**Speaker 1 (Caller):** Hello, am I talking to Dr. \[Person A\]?
-
-**Speaker 2 (Doctor):** Yes, speaking.
-
-**Speaker 1 (Caller):** My name is \[Name\], and I'm calling from \[Company Name\]. We help build personal brands with the help of AI.
-
-I know it's a Thursday morning and you must be quite busy. But if I'm not sounding like someone trying to sell you a credit card, I'd like you to give me just two minutes of your time.
-
-I searched for you on Google, but I couldn't find any significant online presence.
-
-We all know how important an online presence is for a business to grow today. Despite that, is there any particular reason yours is so weak?
-
-**Speaker 2 (Prospect):** The main reason is that I don't have enough time to manage my online presence and create content.
-
-**Speaker 1 (Caller):** As you mentioned, you don't have time. So what we can do is create your AI clone.
-
-Your AI clone will speak on your behalf and create content without requiring your personal time in the process.
-
-To discuss this further, can we meet sometime within the next hour, around 12:15 PM?
-
-**Speaker 2 (Prospect):** Yes, 12:15 should be fine.
-
-**Speaker 1 (Caller):** Great. I'll see you at 12:15.
-
-**End state:** Meeting at 12:15.
+**End state:** Meeting today after lunch at 2 pm booked. Why it works: They ask the question themselves ("why don't boosts work?"), which is the meeting.
 
 ---
 
-### Call 7 — "Why Don't You Come on Camera?"
+### Call 6 — Doctor with no time: the AI clone
 
-*Use it when: the prospect has never tried video and needs a simpler way to see it.*
+*Use it when: the objection is 'I don't have time to create content' and an AI clone with approval is the answer.*
 
-**Speaker 1 (Caller):** Hello?
+**Speaker 1 (Caller):** Hello, is this Dr. Person A? This is Name from Company Name. It's a Thursday morning, I know you're busy. If I don't sound like a credit card salesman, can I have two minutes?
 
-**Speaker 2 (Prospect):** Yes, hello.
+**Speaker 2 (Prospect):** Quickly.
 
-**Speaker 1 (Caller):** I'm calling from \[Company Name\]. This is regarding something I've noticed: you're putting quite a lot of effort into building your personal brand.
+**Speaker 1 (Caller):** I searched for you on Google and found very little online. Is that a choice, or just lack of time?
 
-And yes, this is a cold call — but please don't be that cold towards me, because I can help you.
+**Speaker 2 (Prospect):** Time. I can't manage content.
 
-I've been doing all this quite recently. Is this a good time to talk?
+**Speaker 1 (Caller):** What would you change if you had the time?
 
-**Speaker 2 (Prospect):** Yeah, sure. Go ahead.
+**Speaker 2 (Prospect):** I'd explain things to patients. That's about it.
 
-**Speaker 1 (Caller):** All right. I was going through your Instagram page, and I noticed that in most of your content, you don't really come on camera. Is there any particular reason for that?
+**Speaker 1 (Caller):** That's exactly what content can do. What we build is a version of you that creates videos from your own footage and voice, and nothing posts without your approval.
 
-**Speaker 2 (Prospect):** Actually, I've never really tried it. Maybe I've just never given it a shot.
+**Speaker 2 (Prospect):** I'm not convinced an AI version of me would sound like me. Patients will know. I won't put my face on something fake.
 
-**Speaker 1 (Caller):** If you can deliver a speech in an auditorium, where you don't have the option of a retake, there's no reason you can't do the same in front of a camera, where retakes are available.
+**Speaker 1 (Caller):** That's the right instinct, and it's why approval stays with you. If it doesn't sound like you, it never goes out. What would you need to see before you'd believe it?
 
-**Speaker 2 (Prospect):** That makes sense. That's a good perspective.
+**Speaker 2 (Prospect):** An example.
 
-**Speaker 1 (Caller):** Correct. Can we quickly connect on a Google Meet and discuss the rest there?
+**Speaker 1 (Caller):** I'll bring one. Can we meet within the hour, 12:15?
 
-**Speaker 2 (Prospect):** Done.
+**Speaker 2 (Prospect):** 12:15 is fine.
 
-**Speaker 1 (Caller):** All right, then. Thank you. Bye.
+**Speaker 1 (Caller):** I'll send the link right now. See you then.
 
-**End state:** Immediate Google Meet.
-
----
-
-### Call 8 — AI Clone Explained, Rights Concern, Zoom Link on WhatsApp
-
-*Use it when: the prospect asks how realistic the clone is and worries about ownership of their face and voice.*
-
-**Speaker 1 (Caller):** Hello, am I speaking with \[Name\]?
-
-**Speaker 2 (Prospect):** Yes, speaking. Who's this?
-
-**Speaker 1 (Caller):** Hey, my name is \[Name\], and I'm calling from \[Company Name\]. This is a cold call, and you might feel like disconnecting — please feel free to do that if you're already happy with how your personal branding is going.
-
-**Speaker 2 (Prospect):** Haha, no, that's alright. Go ahead. What's this about?
-
-**Speaker 1 (Caller):** I came across your social media presence, and I felt there's something we could help you with. We work on personal branding using AI, and I thought it might be relevant to what you're doing.
-
-**Speaker 2 (Prospect):** Personal branding using AI? What exactly do you mean by that?
-
-**Speaker 1 (Caller):** We take some of your existing footage and use it to create an AI clone that looks and speaks just like you. So even when you're busy, you can still create content without recording everything yourself.
-
-**Speaker 2 (Prospect):** Okay, but how realistic is it? Will it actually look and sound like me?
-
-**Speaker 1 (Caller):** Yes, that's the idea. We create the clone from your footage and voice samples, so it represents you. And to be clear, you always retain the legal rights to your face, your image, and your voice. Those rights remain yours.
-
-**Speaker 2 (Prospect):** Okay, that's good to know. I was actually concerned about the rights part.
-
-**Speaker 1 (Caller):** Absolutely, that's a fair concern. Rather than explaining everything over a phone call, I think it'll be easier if we connect over Zoom and I show you how it actually works.
-
-**Speaker 2 (Prospect):** Sure, that sounds interesting. How long would it take?
-
-**Speaker 1 (Caller):** Not very long. We can have a quick discussion and I'll walk you through it. I'll send you the Zoom link on WhatsApp at this same number.
-
-**Speaker 2 (Prospect):** Alright, send it over. I'll check it.
-
-**Speaker 1 (Caller):** Perfect. I'll send it in a moment. Nice talking to you. See you there!
-
-**End state:** Zoom link to be sent on WhatsApp.
+**End state:** Meeting at 12:15 booked, with an example to be shown. Why it works: Their fear ("fake") becomes the reason for a sample.
 
 ---
 
-### Call 9 — Doctor Who Shoots His Own Videos: Honest Answer, Graceful Close
+### Call 7 — "Why don't you come on camera?"
 
-*Use it when: the prospect already does the work themselves and you must say what is genuinely true.*
+*Use it when: the prospect has never tried video, is afraid of being judged on camera, and needs a simpler way to start.*
 
-**Speaker 1 (Caller):** Hello! Hi, am I speaking with Dr. \[Name\]?
+**Speaker 1 (Caller):** Hello? This is Name from Company Name. It's a cold call, and I'll keep it short. Is this a good time?
 
-**Speaker 2 (Doctor):** Yes, speaking. Who's calling?
+**Speaker 2 (Prospect):** Go ahead.
 
-**Speaker 1 (Caller):** Hey, my name is \[Name\], and I'm calling from \[Company Name\]. This is a cold call, but I promise this won't be a typical sales call. We help professionals build their personal brands with the help of AI. I wanted to understand something from you: what's the biggest challenge you face when it comes to creating content?
+**Speaker 1 (Caller):** I went through your Instagram. You put effort into your brand, but you rarely show your face. Is that deliberate?
 
-**Speaker 2 (Doctor):** Actually, I started doing it just for fun in the beginning. I wasn't really thinking about personal branding or anything serious.
+**Speaker 2 (Prospect):** I've never really tried.
 
-**Speaker 1 (Caller):** Oh, I see! And how about now? Are you seriously thinking about building your personal brand?
+**Speaker 1 (Caller):** You can speak to a full auditorium with no retakes. A camera gives you unlimited retakes.
 
-**Speaker 2 (Doctor):** Yes, definitely. I think this is the right time. We actually have two pharmaceutical companies as well, so there's a lot of scope. But AI is relatively new, and I feel we should be more effective in how we approach content creation.
+**Speaker 2 (Prospect):** True. Still, I'd freeze.
 
-**Speaker 1 (Caller):** Can I be completely honest with you? If you have the time and you're comfortable shooting your own videos, there's honestly nothing better than that. No AI in the world can replace your originality. But that shouldn't mean your content becomes inconsistent.
+**Speaker 1 (Caller):** What exactly feels risky: the camera, the script, or being judged?
 
-**Speaker 2 (Doctor):** That's true. But I'm already shooting videos myself. What difference would you actually make?
+**Speaker 2 (Prospect):** Being judged. It's not me.
 
-**Speaker 1 (Caller):** That's a fair question. It's not just about your camera quality or how you shoot the video. It's really about the content itself — how it's structured, what you're communicating, and how consistently you're reaching your audience. That's where we can help.
+**Speaker 1 (Caller):** Then let's not start on camera. What if we use your voice over your own clips, and you approve it before anything posts?
 
-**Speaker 2 (Doctor):** Okay, I understand. But I'd like to think about it before making a decision.
+**Speaker 2 (Prospect):** I could try that.
 
-**Speaker 1 (Caller):** Absolutely. If everything we've discussed makes sense to you, when do you think you could give me a yes or a no?
+**Speaker 1 (Caller):** Can I show you how it looks right now on a quick Meet? Ten minutes.
 
-**Speaker 2 (Doctor):** Definitely. Give me a little time to consider it, and I'll let you know.
+**Speaker 2 (Prospect):** Okay, let's do it.
 
-**Speaker 1 (Caller):** Sure. And I'd suggest just one thing: even if you don't choose to work with us, that's completely fine. But please keep creating content. Be consistent with it. That's what matters most.
+**Speaker 1 (Caller):** Sending the link now. Please click it, and I'll wait.
 
-**Speaker 2 (Doctor):** Absolutely. Thank you for the suggestion.
-
-**Speaker 1 (Caller):** All right. Thank you so much. It was nice talking to you.
-
-**Speaker 2 (Doctor):** Same here. Thank you. Bye!
-
-**End state:** Decision date requested, warm exit.
+**End state:** Immediate Google Meet agreed, starting with voice over clips instead of facing the camera. Why it works: Lowering the risk (no face) gets an immediate yes.
 
 ---
 
-### Call 10 — Five Days to Decide, and "What If They Say No?"
+### Call 8 — AI clone, rights concern, Zoom on WhatsApp
 
-*Use it when: the prospect wants to consult someone before committing.*
+*Use it when: the prospect asks how realistic the clone is and worries about rights and credibility.*
 
-**Speaker 1 (Caller):** Is it audible now?
+**Speaker 1 (Caller):** Hello, Person A? This is Name from Company Name. A cold call, so feel free to hang up if you're happy with your personal branding.
 
-**Speaker 2 (Prospect):** Yep, I can hear you. Go ahead.
+**Speaker 2 (Prospect):** Go ahead.
 
-**Speaker 1 (Caller):** Great. As I was explaining, we help you build your personal brand using AI. We take your existing footage, understand your communication style, and create an AI version of you that generates content while maintaining your identity and way of communicating. This means you don't have to be in front of the camera every single time you want to put something out. We can help you create content more consistently, reach your audience, and build your online presence without spending all your time recording videos.
+**Speaker 1 (Caller):** I saw your social presence and felt there's an opportunity. We build personal brands with AI, using your own footage to create a version of you for content when you're busy.
 
-The idea isn't to replace you or your originality. It's to make content creation easier and more consistent, while you focus on your actual work.
+**Speaker 2 (Prospect):** How realistic is it? And what about the rights?
 
-**Speaker 2 (Prospect):** Yep, I understand. I think I've got a fair idea of what you're offering.
+**Speaker 1 (Caller):** Realistic because it's built from your footage and voice. On rights, you keep ownership of your face, image and voice, and that goes in the agreement.
 
-**Speaker 1 (Caller):** Perfect. I think I've given you enough information to understand what we're trying to do and how we can help. I just want to know one thing: by when do you think you'll be able to make a decision? We often say we'll think about it, but that thinking gets postponed and just keeps happening.
+**Speaker 2 (Prospect):** And if people find out it's AI, won't it damage my credibility?
 
-**Speaker 2 (Prospect):** I understand what you mean. Probably five days should be good enough.
+**Speaker 1 (Caller):** Is credibility the real risk for you?
 
-**Speaker 1 (Caller):** Okay, that's fair. What's happening during those five days? Do you need to discuss it with someone?
+**Speaker 2 (Prospect):** Yes. My reputation is everything.
 
-**Speaker 2 (Prospect):** Yes, actually. I need to speak with my community, because they're the ones who keep track of my progress. I'll have a word with them and then get back to you.
+**Speaker 1 (Caller):** Then the rule is: nothing posts without you. What would a clip need to show for you to be comfortable posting it?
 
-**Speaker 1 (Caller):** I have one question for you. What if they say no? What if they tell you that you shouldn't go ahead with this?
+**Speaker 2 (Prospect):** I'd have to see it first.
 
-**Speaker 2 (Prospect):** No, I don't think they'll say that. Once they understand my perspective, they'll probably be okay with it. I don't really see a reason why they would object.
+**Speaker 1 (Caller):** That's the plan. Instead of explaining on the phone, let me show you on Zoom. Today at 5 or tomorrow at 11?
 
-**Speaker 1 (Caller):** All right. So you feel they'll understand your decision once you've explained it to them?
+**Speaker 2 (Prospect):** Tomorrow at 11.
 
-**Speaker 2 (Prospect):** Yes, I think so. But let me speak with them first. I don't want to commit to anything before having that conversation.
+**Speaker 1 (Caller):** I'll send the link on WhatsApp at this number right now. Please reply "received."
 
-**Speaker 1 (Caller):** Sure, absolutely. Have that discussion and see how things go. Thanks for your time.
-
-**Speaker 2 (Prospect):** All right. Thank you.
-
-**Speaker 1 (Caller):** Thank you so much. Take care.
-
-**End state:** Five-day decision date.
+**End state:** Zoom booked for tomorrow at 11; link to be sent on WhatsApp and 'received' confirmed
 
 ---
 
-### Call 11 — Ten Years with No Social Media, and Not Bringing the Doctors in Yet
+### Call 9 — Doctor who shoots his own videos
 
-*Use it when: the business has no presence at all and wants to pull senior people into the next call.*
+*Use it when: the prospect already shoots their own videos and the real issue is consistency, not quality.*
 
-**Speaker 1 (Caller):** Hello! My name is \[Name\], and I'm calling from \[Company Name\]. This is a cold call, but I just want to tell you one thing: your competitors probably look smarter than you online, and I think I can help fix that. Would this be a good time if I only need two minutes?
+**Speaker 1 (Caller):** Hello, Dr. Name? This is Name from Company Name. A cold call, but not a typical sales one. What's your biggest challenge with content?
 
-**Speaker 2 (Prospect):** Okay, sure. Go ahead.
+**Speaker 2 (Prospect):** I started for fun. Now I want to take it seriously. We also have two pharma companies.
 
-**Speaker 1 (Caller):** Great! Does your business currently have any social media presence?
+**Speaker 1 (Caller):** Honestly, if you enjoy shooting your own videos, nothing beats that. AI can't replace your originality. What worries you is consistency, right?
 
-**Speaker 2 (Prospect):** No, not yet.
+**Speaker 2 (Prospect):** My son shoots and edits everything. We don't need anyone.
 
-**Speaker 1 (Caller):** Is there any particular reason you haven't started?
+**Speaker 1 (Caller):** That's a good setup. How many videos got posted last month?
 
-**Speaker 2 (Prospect):** Honestly, we haven't had a proper content strategy. We never really figured out what to post or how to manage it.
+**Speaker 2 (Prospect):** Honestly… some months none.
 
-**Speaker 1 (Caller):** Right. And don't you think that affects your business in some way?
+**Speaker 1 (Caller):** So it works when you have time, and nothing moves when you don't?
 
-**Speaker 2 (Prospect):** Maybe, but we've been managing through our existing network and referrals, so it hasn't really been a priority.
+**Speaker 2 (Prospect):** True. I'd like to think about it.
 
-**Speaker 1 (Caller):** I understand. But how long has it been like this?
+**Speaker 1 (Caller):** Sure. What part do you want to think about: whether it's needed, or whether it's worth it?
 
-**Speaker 2 (Prospect):** More than ten years. We've never really focused on it.
+**Speaker 2 (Prospect):** Whether it's needed.
 
-**Speaker 1 (Caller):** More than ten years! I'm sure there must have been business opportunities you've missed simply because people couldn't discover you online. Anyway — when would you be available for a discussion? I'd like to show you how we could help.
+**Speaker 1 (Caller):** Let me make that easier. Give me 15 minutes and I'll review your last three months and tell you honestly what's missing. If the answer is "nothing," I'll say so.
 
-**Speaker 2 (Prospect):** Okay, but who would I be speaking with? Should I involve our doctors as well?
+**Speaker 2 (Prospect):** Okay, that I'd do.
 
-**Speaker 1 (Caller):** That's exactly why I'd suggest we don't jump into that conversation just yet. Even if you bring your doctors in — what would we talk about? I haven't shown you the strategy or explained what we're proposing.
+**Speaker 1 (Caller):** Thursday evening, 6?
 
-I think it makes much more sense if you joined me on a Google Meet first. I'll walk you through the strategy and explain how we can help. Then you can decide — you can even tell me, "No, \[Name\], I don't think this makes sense for us." Wouldn't that be a more meaningful conversation than asking you to decide right now without enough information?
+**Speaker 2 (Prospect):** Fine.
 
-**Speaker 2 (Prospect):** Yeah, that sounds reasonable. I think I can do it next week.
+**Speaker 1 (Caller):** Booked. And whatever you decide, keep creating. Consistency matters most.
 
-**Speaker 1 (Caller):** Perfect. Would the 27th or the 28th work better?
-
-**Speaker 2 (Prospect):** I think the 28th should be fine.
-
-**Speaker 1 (Caller):** Great — let's plan for the 28th. I'll share the meeting details with you.
-
-**Speaker 2 (Prospect):** Okay. Thank you.
-
-**Speaker 1 (Caller):** All right, thanks. Take care!
-
-**End state:** Meeting on the 28th.
+**End state:** 15-minute review booked for Thursday evening at 6
 
 ---
 
-### Call 12 — "What's Colder Than My Call Is Your Online Presence"
+### Call 10 — Five days to decide, community approval
+
+*Use it when: the prospect wants to consult their community before committing and needs a fair example to show them.*
+
+**Speaker 1 (Caller):** Hello, Person A? This is Name from Company Name. Can you hear me clearly?
+
+**Speaker 2 (Prospect):** Yes, go ahead.
+
+**Speaker 1 (Caller):** In one line: we use your existing footage to build an AI version of you so you can publish consistently without recording everything yourself. It doesn't replace you. Does it make sense so far?
+
+**Speaker 2 (Prospect):** I have a fair idea.
+
+**Speaker 1 (Caller):** Good. When do you think you'd decide?
+
+**Speaker 2 (Prospect):** Five days. I need to talk to my community. They'll probably say AI isn't authentic.
+
+**Speaker 1 (Caller):** Their trust matters to you more than the tool.
+
+**Speaker 2 (Prospect):** They've supported me from the start.
+
+**Speaker 1 (Caller):** What would they need to see in one example to judge fairly?
+
+**Speaker 2 (Prospect):** Something that sounds like me.
+
+**Speaker 1 (Caller):** Then don't ask them in theory. Let me make one clip, from your footage, so they hear you. Can we do a 15-minute call tomorrow so I understand what you'd like to say?
+
+**Speaker 2 (Prospect):** I suppose that's better.
+
+**Speaker 1 (Caller):** Tomorrow 5 pm?
+
+**Speaker 2 (Prospect):** Okay.
+
+**Speaker 1 (Caller):** And let's keep day five as our decision call. I'll book it now.
+
+**End state:** 15-minute call tomorrow at 5 pm booked; day-five decision call kept
+
+---
+
+### Call 11 — Ten years without social media
+
+*Use it when: the business has no presence at all, referrals carry it, and slow months are the gap to fill.*
+
+**Speaker 1 (Caller):** Hello, this is Name from Company Name. It's a cold call. Two minutes?
+
+**Speaker 2 (Prospect):** Go ahead.
+
+**Speaker 1 (Caller):** Does the business have any social media presence?
+
+**Speaker 2 (Prospect):** No. We never figured out what to post.
+
+**Speaker 1 (Caller):** For how long?
+
+**Speaker 2 (Prospect):** More than ten years. Referrals carried us.
+
+**Speaker 1 (Caller):** That's a strong run. What happens in the months when referrals slow?
+
+**Speaker 2 (Prospect):** Nothing. Slow months stay slow.
+
+**Speaker 1 (Caller):** So referrals are steady, but nothing fills the gaps.
+
+**Speaker 2 (Prospect):** Yes. Should I bring in our doctors?
+
+**Speaker 1 (Caller):** Not yet. First let me show you a strategy you can accept or reject. Then bring the doctors if it makes sense.
+
+**Speaker 2 (Prospect):** We've survived ten years without it.
+
+**Speaker 1 (Caller):** You have, and you may well continue. I'd only show where the slow months could be filled. Is that unreasonable?
+
+**Speaker 2 (Prospect):** No. Next week would work.
+
+**Speaker 1 (Caller):** The 27th or the 28th?
+
+**Speaker 2 (Prospect):** The 28th.
+
+**Speaker 1 (Caller):** The 28th at 11 am. Details on WhatsApp now.
+
+**End state:** Meeting on the 28th at 11 am booked
+
+---
+
+### Call 12 — "Colder than my call is your online presence"
 
 *Use it when: you need a bold, funny pattern interrupt and a prospect who is already amused.*
 
-**Speaker 1 (Caller):** Hello! Hi, am I speaking with Mr. \[Name\]?
+**Speaker 1 (Caller):** Hi, Mr. Name? This is Name from Company Name. It's a cold call, but honestly, what's colder than my call is your online presence. Do you still want to hang up?
 
-**Speaker 2 (Prospect):** Yes, speaking.
+**Speaker 2 (Prospect):** Ha, no. Go ahead.
 
-**Speaker 1 (Caller):** Hi, my name is \[Name\], and I'm calling from \[Company Name\]. This is a cold call — but honestly, what's colder than my call is your online presence! I'm someone who can help you stop burning money into your business without getting the online visibility you need. Would you still choose to disconnect?
+**Speaker 1 (Caller):** You have no real presence online. Any reason?
 
-**Speaker 2 (Prospect):** No, no, no! I need you. Go ahead!
-
-**Speaker 1 (Caller):** Ha! Alright. You don't really have any social media presence at the moment, correct?
-
-**Speaker 2 (Prospect):** Correct. We haven't really started anything.
-
-**Speaker 1 (Caller):** Any particular reason you never started earlier?
-
-**Speaker 2 (Prospect):** Honestly, I never felt the necessity. Most of my work came through existing clients and referrals.
-
-**Speaker 1 (Caller):** I see. And how long have you been practising?
-
-**Speaker 2 (Prospect):** Around seven or eight years now.
-
-**Speaker 1 (Caller):** Seven or eight years! Imagine how much opportunity you've had to build your personal brand. Anyway — it's never too late to start.
-
-**Speaker 2 (Prospect):** True. I suppose I should have started earlier, but there's no point thinking about that now.
-
-**Speaker 1 (Caller):** Exactly! So if you feel this is something that could help you, I'd like to set up a quick call. How does around 1:30 sound?
-
-**Speaker 2 (Prospect):** Yeah, I'll be available at 1:30.
-
-**Speaker 1 (Caller):** Perfect. We can have a proper discussion and take things forward. All right, great talking to you. See you at 1:30!
-
-**Speaker 2 (Prospect):** Yeah, thank you. Bye!
-
-**End state:** Call at 1:30.
-
----
-
-### Call 13 — "We've Heard It All Before": Credibility Gap, Research First
-
-*Use it when: the prospect is sceptical and proud of what they have already achieved.*
-
-**Speaker 1 (Caller):** Hello! Hi, my name is \[Name\], and I'm calling from \[Company Name\]. I just wanted to point out something: your credibility and your online presence don't really match at the moment, and I think I can help bridge that gap. Would this be a good time to talk?
-
-**Speaker 2 (Prospect):** Okay, sure. What is this about?
-
-**Speaker 1 (Caller):** It's regarding personal branding using AI. We help professionals build their online presence and make sure their digital identity reflects the work they're actually doing.
-
-**Speaker 2 (Prospect):** Look, we've heard these kinds of stories many times before. People make all sorts of commitments, promise great results, and at the end of the day, the actual results are pathetic. I hope you understand where I'm coming from.
-
-**Speaker 1 (Caller):** Absolutely, I understand. And I'm not trying to make you any unrealistic promises or scare you into anything. I just want to show you how much potential there is when your actual credibility is represented properly online.
-
-**Speaker 2 (Prospect):** I'm not scared, to be honest. We have nothing to prove to anyone. There are so many new treatments we've introduced. In certain areas of Asia, we practically have a monopoly. We're often the first option in the country. We operate at an entirely different level.
-
-**Speaker 1 (Caller):** That's genuinely impressive. And that's exactly my point. What you're telling me about your work sounds incredible — but when someone searches for you online, does your digital presence communicate that same level of credibility? I don't think it does. Your work should be visible, and someone looking you up should immediately understand the level you're operating at. That gap shouldn't exist.
-
-**Speaker 2 (Prospect):** Well, that's a fair point. But I don't want to get into something without understanding what you're proposing.
-
-**Speaker 1 (Caller):** Of course. Here's what I'd suggest: let me do some thorough research on your brand first. Then we can sit together and have a detailed discussion about how we can help — or whether there's even a genuine opportunity for us to work together. We don't have to force anything.
-
-**Speaker 2 (Prospect):** Surely. That's possible. We can definitely meet around five or five-thirty.
-
-**Speaker 1 (Caller):** Perfect. Let's plan for around five-thirty. I'll coordinate with you and share the meeting details.
-
-**Speaker 2 (Prospect):** All right, that works.
-
-**Speaker 1 (Caller):** Thank you so much. Nice talking to you. Bye!
-
-**End state:** Meeting at 5:30 after research.
-
----
-
-### Call 14 — Medical Tourism: Fee, Invoice and Payment Link
-
-*Use it when: a call goes all the way to payment. Note the exact two-step payment script.*
-
-**Speaker 1 (Caller):** Hello! Hi, my name is \[Name\], and I'm calling from \[Company Name\]. I'm not going to sell you any credit cards. I just want to help you get your online presence sorted. Is this a good time to talk?
-
-**Speaker 2 (Prospect):** Yes, sir. Could you explain a little more?
-
-**Speaker 1 (Caller):** We help businesses build their online presence using AI.
-
-**Speaker 2 (Prospect):** We're in the medical tourism business — we guide both international and domestic patients. Could you tell me more about what you do?
-
-**Speaker 1 (Caller):** Yes, absolutely. We'll create an AI clone of you. But before that — where are you currently facing the biggest challenge?
-
-**Speaker 2 (Prospect):** My confidence isn't really there when it comes to standing in front of a camera and speaking.
-
-**Speaker 1 (Caller):** I understand. How many years have you been doing this?
-
-**Speaker 2 (Prospect):** It's been ten years.
-
-**Speaker 1 (Caller):** If you'd started building your personal brand during those ten years, you could have generated significantly more revenue by now. Are you aligned with that idea?
-
-**Speaker 2 (Prospect):** Yes, sir.
-
-**Speaker 1 (Caller):** And what exactly are you hoping to achieve through this?
-
-**Speaker 2 (Prospect):** I belong to the Northeast, and people there need more information about these services. If I can build my own face value and establish my presence in that market, I believe I can take the business further.
-
-**Speaker 1 (Caller):** So you want to build your personal brand and use your own identity to reach more people in the Northeast. Is that right?
-
-**Speaker 2 (Prospect):** Yes, exactly.
-
-**Speaker 1 (Caller):** Our fee is ₹\[Amount\] per month. Let me know if you have any questions about it.
-
-**Speaker 2 (Prospect):** No, that's all. We can proceed directly.
-
-**Speaker 1 (Caller):** All right, then. Should I send you the QR code?
-
-**Speaker 2 (Prospect):** Yes, please send it.
-
-**Speaker 1 (Caller):** I'll first share the invoice with you on this same number — that's Step One. Step Two, I'll send you the payment link. All right?
-
-**Speaker 2 (Prospect):** All right.
-
-**End state:** Invoice then payment link.
-
----
-
-### Call 15 — 45-Year Rack Business: Sample, Pro Forma Invoice, QR Code
-
-*Use it when: the prospect has no reason to trust you yet, so you sell the quality of the work first.*
-
-**Speaker 1 (Caller):** Hello, hi! My name is \[Name\], and I'm calling from \[Company Name\]. Gujaratis understand business better than anyone — but your online presence isn't really doing justice to that. Please don't take it the wrong way, but I think I can help. Is this a good time to talk?
-
-**Speaker 2 (Prospect):** Yes, go ahead. How exactly does this work?
-
-**Speaker 1 (Caller):** Before I explain that, could you tell me a little about your business?
-
-**Speaker 2 (Prospect):** We manufacture storage racks and retail display racks — the kind you see installed in supermarkets and superstores.
-
-**Speaker 1 (Caller):** Got it. If you could solve just one major problem in your business right now, what would it be?
-
-**Speaker 2 (Prospect):** It's the age of social media, so I simply want to take advantage of it and use it to benefit my business.
-
-**Speaker 1 (Caller):** How long have you been running this business?
-
-**Speaker 2 (Prospect):** It's a 45-year-old business.
-
-**Speaker 1 (Caller):** If your social media presence were stronger, how much of an impact do you think that would have on your business?
-
-**Speaker 2 (Prospect):** It could become twice as big. Easily grow twofold.
-
-**Speaker 1 (Caller):** Exactly. And if we still don't start using social media, we'll keep falling behind — potentially ten years behind the competition.
-
-**Speaker 2 (Prospect):** Exactly.
-
-**Speaker 1 (Caller):** Let me explain how we work. Right now, you have no reason to blindly trust me. So first, look at the quality of our work. Based on that, make your own decision.
-
-First, we'll show you a sample. After that, I'll send you a pro forma invoice along with a QR code. If you like what you see and feel it's right, you can make the payment. Once that's done, you'll receive the complete service.
-
-**Speaker 2 (Prospect):** All right. That sounds fair.
-
-**Speaker 1 (Caller):** All right, thanks. Bye!
-
-**End state:** Sample first, then invoice and QR code.
-
----
-
-### Call 16 — Skin Clinic in Pune: Three Years, Immediate Google Meet
-
-*Use it when: the prospect admits they cannot manage the clinic and content at the same time.*
-
-**Speaker 1 (Caller):** Hi, my name is \[Name\], and I'm calling from \[Company Name\]. This is a cold call, and you can hang up within 30 seconds if you feel I'm sounding stupid. But here's the thing: people don't necessarily trust you when they come across your business online, and I think I can help fix that. Is this a good time to talk?
-
-**Speaker 2 (Prospect):** Yes, go ahead.
-
-**Speaker 1 (Caller):** It's regarding personal branding using AI. You have a skin clinic in Pune, right?
-
-**Speaker 2 (Prospect):** Yes, that's right.
+**Speaker 2 (Prospect):** I never felt the need. Referrals.
 
 **Speaker 1 (Caller):** How long have you been practising?
 
-**Speaker 2 (Prospect):** Three years now.
+**Speaker 2 (Prospect):** Seven or eight years.
 
-**Speaker 1 (Caller):** And in these three years, why haven't you done anything about building your personal brand?
+**Speaker 1 (Caller):** Strong. So here's the question: when a new patient searches your name and finds nothing, where do they go?
 
-**Speaker 2 (Prospect):** It's a little difficult to manage both things together. Managing the clinic and creating content takes time, so I haven't been able to focus on it.
+**Speaker 2 (Prospect):** To whoever shows up first.
 
-**Speaker 1 (Caller):** I understand. But if you don't start building your personal brand now, the impact could become much more noticeable over the next two years. Are you serious about taking this forward?
+**Speaker 1 (Caller):** Exactly. That's the leak I'd like to show you.
 
-**Speaker 2 (Prospect):** Yes, sir. I have to do it. Otherwise, people will go elsewhere.
+**Speaker 2 (Prospect):** I don't think posting changes my practice.
 
-**Speaker 1 (Caller):** Correct. Then can we quickly connect on a Google Meet?
+**Speaker 1 (Caller):** I agree, it isn't about posting more. It's about being found. Can I show you in 15 minutes what a search shows today?
 
-**Speaker 2 (Prospect):** Yes. I'll send you the link immediately. Please join.
+**Speaker 2 (Prospect):** Okay. 1:30.
 
-**Speaker 1 (Caller):** Perfect. I'll join. Thank you!
+**Speaker 1 (Caller):** 1:30. Sending a link now.
 
-**End state:** Immediate Google Meet, prospect sends link.
-
----
-
-### Call 17 — "You're Losing Thousands of Patients": Position as a Credible Expert
-
-*Use it when: the doctor agrees with you but can't meet right now.*
-
-**Speaker 1 (Caller):** Hi, Doctor. My name is \[Name\], and I'm calling from \[Company Name\]. You're potentially losing thousands of patients simply because you haven't built your online presence properly. I believe I can help you with that.
-
-**Speaker 2 (Prospect):** Okay. Tell me.
-
-**Speaker 1 (Caller):** Do you agree that patients nowadays tend to choose doctors they can find and learn about online?
-
-**Speaker 2 (Prospect):** Yes, that's true.
-
-**Speaker 1 (Caller):** Even if you're one of the best doctors, people might not know that if they can't find enough information about you. And if they don't know, they may not choose you. Correct?
-
-**Speaker 2 (Prospect):** Yes, I understand your point.
-
-**Speaker 1 (Caller):** So what we do isn't aggressive marketing for doctors. We focus on positioning you as a credible expert, so patients already feel confident about your expertise before they even approach you.
-
-We can show you exactly how this works if you can join us for a 15-minute meeting.
-
-**Speaker 2 (Prospect):** All right, but not right now. I'm a little occupied.
-
-**Speaker 1 (Caller):** No problem at all. Just let me know a suitable time.
-
-**Speaker 2 (Prospect):** Anytime after 7 PM works.
-
-**Speaker 1 (Caller):** All right. Thank you.
-
-**End state:** Call after 7 PM.
+**End state:** Call at 1:30 booked
 
 ---
 
-### Call 18 — Scheduled Meeting, Unclear Audio, Call Disconnected
+### Call 13 — Premium doctor: "We've heard it all before"
 
-*Use it when: the line fails. Learn when to stop trying.*
+*Use it when: the prospect is sceptical and proud of what they have already achieved, and trust must be earned with research first.*
 
-**Speaker 1 (Caller):** Hello? Am I speaking with \[Name\]? This is \[Name\] calling from \[Company Name\]. You had scheduled a meeting with us regarding the orthopaedic centre.
+**Speaker 1 (Caller):** Hello, this is Name from Company Name. Your credibility is strong, but your online presence doesn't seem to reflect it. Is this a good time?
 
-**Speaker 2 (Prospect):** \[Unclear audio\]
+**Speaker 2 (Prospect):** What is this about? We've heard all these stories before.
 
-**Speaker 1 (Caller):** Sorry? Could you say that again?
+**Speaker 1 (Caller):** I understand, and I won't promise results. May I ask what went wrong last time?
 
-**Speaker 2 (Prospect):** \[Unclear audio\]
+**Speaker 2 (Prospect):** People overpromise, then disappear. We have nothing to prove. We treat politicians and actors, and we're first in the country for several treatments.
 
-**Speaker 1 (Caller):** Hello? Can you hear me?
+**Speaker 1 (Caller):** That's impressive, and that's exactly my point. When someone searches for you, does that story show up?
 
-**Speaker 2 (Prospect):** \[No clear response\]
+**Speaker 2 (Prospect):** Probably not.
 
-**Speaker 1 (Caller):** Hello? *\[Call disconnected.\]*
+**Speaker 1 (Caller):** That gap is what I'd study. I won't meet you until I've done my homework.
 
-**End state:** No contact; reschedule by message.
+**Speaker 2 (Prospect):** Show me you understand our treatments.
+
+**Speaker 1 (Caller):** That's the standard I'll hold myself to. Let me send a one-page summary of what I found, and then we meet.
+
+**Speaker 2 (Prospect):** Five or five-thirty works.
+
+**Speaker 1 (Caller):** 5:30. I'll send the summary two hours before so you can walk in informed.
+
+**End state:** Meeting at 5:30 booked after research and a one-page summary sent two hours before
 
 ---
 
-### Call 19 — 44,000 Followers but Dead-End Leads
+### Call 14 — Medical tourism: fee question
 
-*Use it when: the prospect confuses followers with patients and needs the branding-versus-ads distinction.*
+*Use it when: a call goes to the fee question, agencies have burned them twice, and scope must come before price.*
 
-**Speaker 1 (Caller):** Am I speaking with the doctor?
+**Speaker 1 (Caller):** Hello, this is Name from Company Name. I'm not selling credit cards. I'd like to help your online presence. Is this a good time?
+
+**Speaker 2 (Prospect):** Please explain.
+
+**Speaker 1 (Caller):** Briefly: personal branding with AI. Where are you struggling most?
+
+**Speaker 2 (Prospect):** Confidence on camera. I'm from a smaller region and people need information about these services.
+
+**Speaker 1 (Caller):** So the goal is to become the trusted face for patients in the Northeast?
+
+**Speaker 2 (Prospect):** Yes. But agencies promised before. Twice. Nothing changed.
+
+**Speaker 1 (Caller):** What would have to happen in the first month for you to say it worked?
+
+**Speaker 2 (Prospect):** People from my region finding us and asking.
+
+**Speaker 1 (Caller):** Good, that's measurable. What would the fee be? Let me be honest: it depends on scope, and I don't want to throw a number out before I understand your plan. In the meeting you'll see scope and price together, and you can say no.
+
+**Speaker 2 (Prospect):** What's the monthly?
+
+**Speaker 1 (Caller):** If you want a range now, I'll give it. But I'd prefer you judge it against the first-month goal you just described. Fair?
+
+**Speaker 2 (Prospect):** Okay. Show me first.
+
+**Speaker 1 (Caller):** Tomorrow at 4? I'll share a sample first, and only then an invoice, if you want to proceed.
+
+**End state:** Meeting tomorrow at 4 booked; sample first, invoice only after scope and price are seen together
+
+---
+
+### Call 15 — 45-year rack manufacturer
+
+*Use it when: the prospect has no reason to trust you yet, so you sell the quality of the work with a sample first.*
+
+**Speaker 1 (Caller):** Hi, this is Name from Company Name. A business that's 45 years old deserves better online visibility. Is this a good time?
+
+**Speaker 2 (Prospect):** How does it work?
+
+**Speaker 1 (Caller):** First, tell me what you make.
+
+**Speaker 2 (Prospect):** Storage and retail display racks.
+
+**Speaker 1 (Caller):** Who are your best customers?
+
+**Speaker 2 (Prospect):** Supermarkets and superstores.
+
+**Speaker 1 (Caller):** And if your online presence were stronger?
+
+**Speaker 2 (Prospect):** The business could double.
+
+**Speaker 1 (Caller):** What's stopping it now?
+
+**Speaker 2 (Prospect):** We've been approached by marketing people. Nothing changed.
+
+**Speaker 1 (Caller):** So don't trust me. Trust the work. I'll build a sample for you first. If it looks like your real quality, we talk.
+
+**Speaker 2 (Prospect):** Fair. Show me.
+
+**Speaker 1 (Caller):** I'll send the sample in two days. Can we fix 15 minutes on Thursday to go over it?
+
+**Speaker 2 (Prospect):** Thursday at 11.
+
+**Speaker 1 (Caller):** Booked. If you like it, I'll send a pro forma invoice with a QR code after.
+
+**End state:** Sample to be sent in two days; review booked Thursday at 11, pro forma invoice and QR code after
+
+---
+
+### Call 16 — Skin clinic: immediate Meet
+
+*Use it when: the prospect admits they cannot manage the clinic and content at the same time.*
+
+**Speaker 1 (Caller):** Hi, this is Name from Company Name. A cold call. You can hang up in 30 seconds if I sound silly. People don't trust what they find online about clinics, and I think I can help. Okay?
+
+**Speaker 2 (Prospect):** Go ahead.
+
+**Speaker 1 (Caller):** You run a skin clinic. How long?
+
+**Speaker 2 (Prospect):** Three years.
+
+**Speaker 1 (Caller):** Why hasn't branding happened yet?
+
+**Speaker 2 (Prospect):** It's hard to manage the clinic and content.
+
+**Speaker 1 (Caller):** Doctors around you post. Does it bring patients?
+
+**Speaker 2 (Prospect):** Not really.
+
+**Speaker 1 (Caller):** So the issue isn't posting, it's being the first name someone sees. If someone searches for a skin clinic near you today, where do they land?
+
+**Speaker 2 (Prospect):** The bigger hospital.
+
+**Speaker 1 (Caller):** That's what I'd like to show you. Can we Meet right now for ten minutes?
+
+**Speaker 2 (Prospect):** Okay. Send the link.
+
+**Speaker 1 (Caller):** Sending now.
+
+**End state:** Immediate ten-minute Google Meet agreed
+
+---
+
+### Call 17 — Credible-expert positioning
+
+*Use it when: the doctor agrees positioning matters but has been pitched it before and cannot meet right now.*
+
+**Speaker 1 (Caller):** Hi, Doctor. This is Name from Company Name. Do patients find doctors they can research online first?
 
 **Speaker 2 (Prospect):** Yes.
 
-**Speaker 1 (Caller):** My name is \[Name\], and I'm calling from \[Company Name\]. You can hang up immediately if you don't need any help increasing the number of leads for your clinic. Is this a good time to talk?
+**Speaker 1 (Caller):** Then the best doctor can still be missed if the information isn't there. We don't run aggressive ads. We position you as a credible expert so patients trust you before they walk in.
 
-**Speaker 2 (Prospect):** Yes, go ahead.
+**Speaker 2 (Prospect):** I've heard this from marketing people. It never changed anything.
 
-**Speaker 1 (Caller):** I noticed you have around 44,000 followers. You've had this account for about one and a half to two years, right?
+**Speaker 1 (Caller):** How many times?
 
-**Speaker 2 (Prospect):** Yes. As a doctor, what I really need is patients. I've been getting a lot of enquiries, but most turn out to be dead-end leads.
+**Speaker 2 (Prospect):** Twice.
 
-**Speaker 1 (Caller):** I understand. Take a doctor with 1.5 million followers — she has a lot of authority in the market. But when we evaluate how many people actually visit her clinic, that number doesn't even reach one percent.
+**Speaker 1 (Caller):** What were you promised?
 
-**Speaker 2 (Prospect):** Okay.
+**Speaker 2 (Prospect):** More patients.
 
-**Speaker 1 (Caller):** People can follow you from anywhere, but that doesn't mean they'll come to your clinic. So personal branding is absolutely important — but you cannot directly correlate it with patient footfall. For increasing direct footfall, you have to work with advertisements as well.
+**Speaker 1 (Caller):** I won't promise that. I'd show you what a patient actually sees about you today. Then you judge.
 
-**Speaker 2 (Prospect):** Yes, I understand. I'd like to explore how this works.
+**Speaker 2 (Prospect):** After 7 pm.
 
-**Speaker 1 (Caller):** Absolutely. Rather than getting into all the details over the phone, let's connect for a short meeting. I can understand your requirements better and show you how we can approach this.
+**Speaker 1 (Caller):** 7:15 or 7:45?
 
-**Speaker 2 (Prospect):** Okay, that sounds good.
+**Speaker 2 (Prospect):** 7:30.
 
-**Speaker 1 (Caller):** Perfect. I'll schedule a meeting and share the details with you. Thank you. Looking forward to speaking with you this evening. Have a good day!
+**Speaker 1 (Caller):** 7:30 tonight, for 15 minutes. I'll message the link now.
 
-**End state:** Meeting to be scheduled.
+**End state:** Fixed meeting tonight at 7:30 booked for 15 minutes
 
 ---
 
-### Call 20 — World-Record Coach: A Niche Audience, Reconnect Later
+### Call 18 — Scheduled meeting, call dropped
+
+*Use it when: the line fails on a scheduled meeting. Recover quickly by WhatsApp instead of retrying blindly.*
+
+**Speaker 1 (Caller):** Hello? Am I speaking with Person A? This is Name from Company Name about our scheduled meeting.
+
+**Speaker 1 (Caller):** (Silence or unclear audio. Retry once after two minutes. If it fails:)
+
+**Speaker 1 (Caller):** [WhatsApp within 5 minutes] "Hi Person A, Name from Company Name. The line dropped as we were about to speak. Would you rather keep today's time, or pick another? I can also do it over a quick call. Reply with 1 or 2: 1) in 30 minutes, 2) tomorrow at the same time."
+
+**Speaker 1 (Caller):** Thanks for coming back. I'll make sure the audio's clear this time.
+
+**End state:** Recovery WhatsApp sent within 5 minutes offering the same time in 30 minutes or tomorrow at the same time
+
+---
+
+### Call 19 — Large following, dead-end leads
+
+*Use it when: the prospect confuses followers with patients and dead-end enquiries waste their slots.*
+
+**Speaker 1 (Caller):** Hello, Doctor? This is Name from Company Name. You can hang up if you don't need more leads. Do you have a minute?
+
+**Speaker 2 (Prospect):** Go ahead.
+
+**Speaker 1 (Caller):** You have a large following. What's the actual problem?
+
+**Speaker 2 (Prospect):** Most enquiries are dead ends.
+
+**Speaker 1 (Caller):** What does that look like in a week?
+
+**Speaker 2 (Prospect):** Half my slots go to people who never come.
+
+**Speaker 1 (Caller):** So followers aren't the problem. The wrong enquiries are.
+
+**Speaker 2 (Prospect):** Yes. Then why spend on branding at all?
+
+**Speaker 1 (Caller):** Because branding decides who contacts you, not how many. Let me look at your last ten enquiries and show you what they have in common. Fifteen minutes.
+
+**Speaker 2 (Prospect):** Okay, show me.
+
+**Speaker 1 (Caller):** Tomorrow at 2?
+
+**Speaker 2 (Prospect):** Fine.
+
+**End state:** Meeting tomorrow at 2 booked to review the last ten enquiries
+
+---
+
+### Call 20 — World-record coach: niche audience
 
 *Use it when: the prospect's work is unusual and you need to understand it before pitching.*
 
-**Speaker 1 (Caller):** Hello! Hi, my name is \[Name\], and I'm calling from \[Company Name\]. From your current personal branding and positioning, I understood that you help people achieve world records — but honestly, I found it a little confusing. I generally help people with their personal branding, so I wanted to understand your work better. Is this a good time to talk?
+**Speaker 1 (Caller):** Hi, this is Name from Company Name. I saw your positioning around world records, and I found it a little confusing. I wanted to understand your work. Is it a good time?
 
-**Speaker 2 (Prospect):** Right. Listen, \[Name\], I've seen your work. I don't have any problem with it. Your work is good. I'm a sports person, and I'm now looking to get into coaching.
+**Speaker 2 (Prospect):** I've seen your work, it's good. I'm a sports person getting into coaching. I train people to attempt records.
 
-I train people who want to attempt world records — the kind recognised by the Guinness Book of World Records.
+**Speaker 1 (Caller):** Interesting. Most people think they have a talent but don't know how to turn it into a record. Is that your audience?
 
-**Speaker 1 (Caller):** That's interesting. I personally feel this is a compelling space because there must be so many people who feel they have some unique talent or ability, but don't know how to turn it into a recognised record.
+**Speaker 2 (Prospect):** Yes. Other branding people never understood the niche.
 
-**Speaker 2 (Prospect):** Exactly. That's what I'm trying to work on.
+**Speaker 1 (Caller):** What would I need to understand about your record-holders to be credible?
 
-**Speaker 1 (Caller):** Right. The audience in this niche might be relatively small, but it could be a very effective and relevant one. These are people who are genuinely interested in achieving something unique.
+**Speaker 2 (Prospect):** Each record is a different sport and audience.
 
-**Speaker 2 (Prospect):** Yes, absolutely. You've understood the idea correctly.
+**Speaker 1 (Caller):** Then I'll study three of your record-holders and send you three observations by Thursday. Can we do ten minutes on Friday to react?
 
-**Speaker 1 (Caller):** Perfect. Let me go through everything once, understand your positioning properly, and then I'll reconnect with you. We can discuss this in more detail when we speak again.
+**Speaker 2 (Prospect):** Friday works.
 
-**Speaker 2 (Prospect):** Perfect. That sounds good.
+**Speaker 1 (Caller):** Friday at 4. I'll message the invite.
 
-**Speaker 1 (Caller):** Great. I'll reconnect with you. Thank you!
-
-**End state:** Research first, then reconnect.
+**End state:** Second call booked Friday at 4; three observations to be sent by Thursday
 
 ---
 
-### Call 21 — Indian Founder, 180K on YouTube: Why They Keep Posting
+### Call 21 — Indian founder with a team
 
-*Use it when: the prospect already has a strong presence and the real problem is time and consistency.*
+*Use it when: the prospect already has a strong presence and a team, and the real problem is time and consistency.*
 
-**Speaker 1 (Caller):** Hello? Hi, how are you doing?
+**Speaker 1 (Caller):** Hi, this is Name from Company Name. I help Indian founders with personal branding. I looked at your online presence and found less than I expected for the quality of your work. Is this a good time?
 
-**Speaker 2 (Prospect):** Yes, I'm good.
+**Speaker 2 (Prospect):** Sure. We have a big audience on YouTube and Instagram.
 
-**Speaker 1 (Caller):** Hi, my name is \[Name\], and I'm calling from \[Company Name\]. Sat Sri Akal! I generally help Indian founders build their personal brands. I had a look at your online presence, and initially I couldn't find much — even though you seem to be doing good work. I thought I might be able to help. Is this a good time?
+**Speaker 1 (Caller):** Then you're ahead of most. What's the hardest part now?
 
-**Speaker 2 (Prospect):** Yeah, sure.
+**Speaker 2 (Prospect):** Time and effort to manage everything.
 
-**Speaker 1 (Caller):** I was trying to look into your online presence, but I couldn't see much.
+**Speaker 1 (Caller):** Why do you keep building a personal presence at all?
 
-**Speaker 2 (Prospect):** We have approximately 180,000 followers on YouTube and around 58,000 on Instagram.
+**Speaker 2 (Prospect):** Authority. People connect with a person more than a company.
 
-**Speaker 1 (Caller):** Oh — you've already built a strong presence, then. In that case, help me understand: what challenges are you facing right now?
+**Speaker 1 (Caller):** Agreed. If you could get the authority without the time cost, would that change things?
 
-**Speaker 2 (Prospect):** It takes a lot of time and effort to manage everything.
+**Speaker 2 (Prospect):** We already have a team. I don't think we need an AI clone.
 
-**Speaker 1 (Caller):** I understand. What motivates you to keep building your presence online?
+**Speaker 1 (Caller):** Then the team is the asset. How many hours does a video take them, and what gets dropped when deadlines pile up?
 
-**Speaker 2 (Prospect):** It helps build authority. Even Elon Musk puts out his own content because, these days, people connect more with a person than just a company or a brand.
+**Speaker 2 (Prospect):** Everything. Even good videos wait weeks.
 
-**Speaker 1 (Caller):** Exactly. And you've just made that point well — people connect with recognisable personalities.
+**Speaker 1 (Caller):** So the bottleneck is you being on camera, not the team. I'd like to show you how your existing footage could produce videos without new recording. Fifteen minutes.
 
-What we basically do is take your existing video footage and create an AI clone from it. This helps you produce content without spending the same amount of time recording every single video yourself.
+**Speaker 2 (Prospect):** 3:30 or 4:00. I want to see how much time it saves.
 
-**Speaker 2 (Prospect):** Okay, interesting.
+**Speaker 1 (Caller):** 3:30. Invite on WhatsApp now.
 
-**Speaker 1 (Caller):** Could you give me a suitable time for a 15-minute meeting? We can discuss this in more detail.
-
-**Speaker 2 (Prospect):** Approximately 3:30 or 4:00.
-
-**Speaker 1 (Caller):** Okay, sir. Let's plan around that. Thank you!
-
-**End state:** Meeting around 3:30 or 4:00.
-
-### Call 22 — Hospital: Organic Zero Hurts Performance Marketing Too
-
-*Use it when: the prospect wants to run ads but has no organic foundation.*
-
-**Speaker 1 (Caller):** Hi, my name is \[Name\], and I'm calling from \[Company Name\]. I'll keep this very quick. I've looked at your online presence, and honestly, it gives the impression that your hospital may not be doing a very good job of treating patients. If that's not the case and you'd like to correct that perception, I'm someone who can help. Is this a good time to talk?
-
-**Speaker 2 (Prospect):** Yeah, please send me the details.
-
-**Speaker 1 (Caller):** Great. So this is personal branding using AI — we create an AI clone of you and use it to produce videos. Is there any particular reason you haven't built much of a social media presence until now?
-
-**Speaker 2 (Prospect):** We don't really have the time. We were actually looking to get into performance-based marketing only.
-
-**Speaker 1 (Caller):** I understand. But if your organic presence is practically zero, that can affect your performance marketing as well. The idea isn't to burn money — if you run advertisements without building a foundation, you could end up spending money without getting the results you're looking for.
-
-**Speaker 2 (Prospect):** Understood. That makes sense.
-
-**Speaker 1 (Caller):** So you're interested in exploring this now, right?
-
-**Speaker 2 (Prospect):** Yes, we are.
-
-**Speaker 1 (Caller):** Could you give me 15–20 minutes whenever you're free? We can sit together and discuss how this would work for your hospital.
-
-**Speaker 2 (Prospect):** I'm heading out for my OPD — would 9 o'clock work?
-
-**Speaker 1 (Caller):** I'll coordinate with you on WhatsApp and we can finalise the timing there.
-
-**Speaker 2 (Prospect):** Sure. Even 10 or 10:30 would be fine. Just message me and I'll be available.
-
-**Speaker 1 (Caller):** Done. I'll coordinate with you on WhatsApp. See you then! Thank you so much. Bye!
-
-**End state:** Timing to be finalised on WhatsApp.
+**End state:** Meeting at 3:30 booked
 
 ---
 
-### Call 23 — 21,000 Followers, Boosted Posts, 20 Years of Experience
+### Call 22 — Hospital: no organic hurts performance marketing
 
-*Use it when: the prospect defends their follower count and you need to redirect to authority.*
+*Use it when: the prospect wants to run performance marketing but has no organic foundation, and management needs proof first.*
 
-**Speaker 1 (Caller):** Hello, my name is \[Name\], and I'm calling from \[Company Name\]. I'll keep it very quick. I have your Instagram page in front of me, and initially, it looks like some of your followers might be inorganic. I'm someone who helps people grow organically on social media. If that's relevant to you, is this a good time to talk?
+**Speaker 1 (Caller):** Hi, this is Name from Company Name. I'll be quick. Your online presence doesn't reflect the work the hospital does. Is this a good time?
 
-**Speaker 2 (Prospect):** They're not followers I've purchased or added by spending money. Whatever you see, including the 21,000 followers — they're all organic.
+**Speaker 2 (Prospect):** Send me the details.
 
-**Speaker 1 (Caller):** I understand. But it took me barely a minute to notice that you boost posts from your profile. I saw posts with a lot of views but without the engagement you'd normally expect. That's exactly the pattern you see when posts are boosted.
+**Speaker 1 (Caller):** I will. Before that, why hasn't the hospital invested in social media?
 
-**Speaker 2 (Prospect):** I spend around ₹2,000–₹3,000 a month just to get followers. If you don't do even that much, you practically become invisible on Instagram.
+**Speaker 2 (Prospect):** No time for videos. We want performance marketing.
 
-**Speaker 1 (Caller):** I get your point. How long have you been practising?
+**Speaker 1 (Caller):** Performance marketing works best when there's something for people to find. If your organic presence is zero, ads can end up renting traffic that doesn't convert. What happens to the people who click and then Google you?
 
-**Speaker 2 (Prospect):** Almost 20 years.
+**Speaker 2 (Prospect):** Makes sense. But management won't approve extra spend.
 
-**Speaker 1 (Caller):** Twenty years! That's a lot of experience.
+**Speaker 1 (Caller):** Who decides, and what do they need to see?
 
-**Speaker 2 (Prospect):** This market is getting very crowded and confusing. There are people who have lost weight themselves and now claim to be dietitians. It's just chaotic.
+**Speaker 2 (Prospect):** Proof it brings patients, not likes.
 
-**Speaker 1 (Caller):** I completely understand. And that's exactly why you need to focus on the authority you've built over the years. There is an audience that doesn't want to go to just any Tom, Dick, and Harry for advice. They want to consult an actual expert.
+**Speaker 1 (Caller):** Then let me prepare a one-page comparison with your hospital's current search results for you to take to management. Fifteen minutes first, so it fits your case.
 
-That audience exists — but it doesn't necessarily have access to you right now. We need to bridge that gap. That's essentially what we help you do.
+**Speaker 2 (Prospect):** I'm heading to OPD. 9 would work, or 10:30.
+
+**Speaker 1 (Caller):** 10:30 tomorrow. I'll confirm on WhatsApp tonight.
+
+**End state:** Meeting tomorrow at 10:30 booked; one-page comparison for management to be prepared
+
+---
+
+### Call 23 — 20 years of experience, boosting for followers
+
+*Use it when: the prospect defends boosting and follower counts, and you need to redirect to authority built over 20 years.*
+
+**Speaker 1 (Caller):** Hi, this is Name from Company Name. I help people grow organically, and I wanted to understand your page. Is this a good time?
+
+**Speaker 2 (Prospect):** Go ahead.
+
+**Speaker 1 (Caller):** You've clearly put effort in. How do you grow it today?
+
+**Speaker 2 (Prospect):** I spend ₹2,000–3,000 a month on boosts. Without that you're invisible.
+
+**Speaker 1 (Caller):** That's a fair read. What do the boosts bring to the clinic?
+
+**Speaker 2 (Prospect):** Followers grow, clinic doesn't. Maybe one enquiry per ten new followers, and it's usually out of city.
+
+**Speaker 1 (Caller):** So the money buys reach, but not the right people.
+
+**Speaker 2 (Prospect):** Exactly. The market is chaotic. Anyone who lost weight calls themselves a dietitian.
+
+**Speaker 1 (Caller):** And you have 20 years behind you. That's the difference people can't see yet. Would it help to be found by people who want an expert, instead of anyone?
 
 **Speaker 2 (Prospect):** Makes sense.
 
-**Speaker 1 (Caller):** Whenever you're free for around 15–20 minutes, we can hop on a call and discuss this properly. Would tomorrow morning work?
+**Speaker 1 (Caller):** Let me show you how to reach people who actually visit your clinic. Tomorrow morning, 10?
 
-**Speaker 2 (Prospect):** Yes, tomorrow morning should be fine. Let's connect then.
+**Speaker 2 (Prospect):** Fine.
 
-**Speaker 1 (Caller):** Perfect. I'll coordinate with you and we'll take it from there.
-
-**End state:** Call tomorrow morning.
+**End state:** Meeting tomorrow morning at 10 booked
 
 ---
 
-### Call 24 — Inbound Lead: The Apple Shop Analogy for Differentiation
+### Call 24 — Inbound lead: agency without clients
 
-*Use it when: a prospect says they win on quality but can't explain how a buyer would know that.*
+*Use it when: an inbound prospect says they win on quality but cannot explain how a buyer would know that.*
 
-**Speaker 1 (Caller):** Hi, \[Name\], this is \[Name\]. I got a message from you saying that you run a company called \[Company Name\] and that you're not getting clients. Can you tell me a little more?
+**Speaker 1 (Caller):** Hi, Person A, this is Name. You messaged me that you're not getting clients. Tell me more.
 
-**Speaker 2 (Prospect):** We provide graphic design, AI automation, development, and app development services. The main problem is that we have a complete team, everyone is ready to work, but we're not getting the right clients.
+**Speaker 2 (Prospect):** We do design, AI automation and development. We have a team but not the right clients.
 
-**Speaker 1 (Caller):** Do you have a specific niche?
+**Speaker 1 (Caller):** Who do you serve?
 
-**Speaker 2 (Prospect):** No, we cater to everyone.
+**Speaker 2 (Prospect):** Everyone.
 
-**Speaker 1 (Caller):** Who do you think your competitors are?
+**Speaker 1 (Caller):** Four shops sell the same apple. You say yours has better quality. When does the customer learn that?
 
-**Speaker 2 (Prospect):** There are quite a few agencies offering similar services.
+**Speaker 2 (Prospect):** Only after buying.
 
-**Speaker 1 (Caller):** Correct. And how do you differentiate yourself from them?
+**Speaker 1 (Caller):** So quality can't be your first impression. What does the client see before they call you?
 
-**Speaker 2 (Prospect):** We focus on quality.
+**Speaker 2 (Prospect):** Probably nothing different.
 
-**Speaker 1 (Caller):** Let me give you an example. Imagine four different shops where you can buy the same apple. If you tell someone that your shop offers better quality, will they know that before buying — or only after experiencing it?
+**Speaker 1 (Caller):** That's the problem to solve: the first impression. We tried positioning consultants too, right?
 
-**Speaker 2 (Prospect):** Only after experiencing it.
+**Speaker 2 (Prospect):** Yes. An expensive report and nothing changed.
 
-**Speaker 1 (Caller):** Exactly. So when you say your quality is better, the customer only gets to know that after they start working with you.
+**Speaker 1 (Caller):** What would success look like this time?
 
-But that's not where your problem is. Your problem is that you're not getting the opportunity to work with those customers in the first place. Correct?
+**Speaker 2 (Prospect):** Clients coming to us knowing why we're different.
 
-**Speaker 2 (Prospect):** Correct.
+**Speaker 1 (Caller):** Let's meet for 20 minutes and I'll bring three positioning options for you to react to. Not a report.
 
-**Speaker 1 (Caller):** So you need to think about what makes your way of selling different. If you're approaching clients the same way as a hundred other agencies — why should they choose you?
+**Speaker 2 (Prospect):** Sure.
 
-That basically means you don't currently have a clear differentiating factor. And that means you need to create one.
+**Speaker 1 (Caller):** Thursday 4 pm. I'll send the invite.
 
-**Speaker 2 (Prospect):** Right. I understand.
-
-**Speaker 1 (Caller):** That's exactly what we can work on — understanding your positioning, identifying what makes your agency different, and communicating that clearly to the clients you want to attract.
-
-**Speaker 2 (Prospect):** Okay, that makes sense. I'd like to understand this better.
-
-**Speaker 1 (Caller):** Perfect. Let's schedule a short meeting where we can go through your business and discuss how we can help you position the company better.
-
-**Speaker 2 (Prospect):** Sure, that works.
-
-**Speaker 1 (Caller):** Great. I'll coordinate with you and share the meeting details. Thanks for your time, \[Name\].
-
-**End state:** Meeting to be scheduled.
+**End state:** Meeting booked Thursday at 4 pm with three positioning options to react to
 
 ---
 
-### Call 25 — Protein Powder: Email Becomes a Sample Pack
+### Call 25 — Protein powder: sample pack
 
-*Use it when: the prospect asks for a brochure and you can offer a better experience instead.*
+*Use it when: the prospect asks for a brochure and sample requests usually go nowhere without follow-through.*
 
-**Speaker 1 (Caller):** Hello? Hello, \[Name\]. How are you doing?
+**Speaker 1 (Caller):** Hello, Person A? This is Name from Company Name. We've launched a fermented-yeast protein, and I wanted to ask whether you'd stock it in your pantry.
 
-**Speaker 2 (Prospect):** I'm fine. Who is this?
+**Speaker 2 (Prospect):** Email me a brochure.
 
-**Speaker 1 (Caller):** I'm \[Name\]. I'm calling from \[Company Name\].
+**Speaker 1 (Caller):** Happy to. Can I go one better and send a sample pack so you can try it?
+
+**Speaker 2 (Prospect):** We get sample requests every week. Most products we never stock.
+
+**Speaker 1 (Caller):** What makes one stay on the shelf?
+
+**Speaker 2 (Prospect):** Customers reordering.
+
+**Speaker 1 (Caller):** Fair. It's gut-friendly, lactose-free, gluten-free, with no artificial sweeteners or added preservatives. How many samples would help?
+
+**Speaker 2 (Prospect):** One or two, to our official address.
+
+**Speaker 1 (Caller):** I'll send two. Can we fix a ten-minute call in a week to hear your honest feedback and talk about a small trial order?
 
 **Speaker 2 (Prospect):** Okay.
 
-**Speaker 1 (Caller):** Sir, we've launched a new protein powder, and I wanted to check whether you'd be open to having it in your pantry.
+**Speaker 1 (Caller):** Which day next week?
 
-**Speaker 2 (Prospect):** Can you send me an email or a brochure?
+**Speaker 2 (Prospect):** Tuesday.
 
-**Speaker 1 (Caller):** Absolutely. I'll send you an email. Is there anything specific you'd like me to include?
+**Speaker 1 (Caller):** Tuesday at 3. I'll confirm on WhatsApp.
 
-**Speaker 2 (Prospect):** No. Whatever you want to market — just include the product specifications.
+**End state:** Two samples to the official address; follow-up call booked Tuesday at 3
 
-**Speaker 1 (Caller):** Sure, I'll send you all of that. But can I do something a little better than just an email, if that's okay with you?
+---
+
+### Call 26 — Malt-style protein: find the right buyer
+
+*Use it when: a warm yes needs to become a concrete next action with the real stock decision-maker.*
+
+**Speaker 1 (Caller):** Good afternoon! This is Name from Company Name. We're launching a new protein with fibre, from a fermented yeast. It's gluten-free with no artificial sweeteners. Would you consider it for your pantry?
+
+**Speaker 2 (Prospect):** Open to it. But protein products don't move off our shelf.
+
+**Speaker 1 (Caller):** What makes a product move?
+
+**Speaker 2 (Prospect):** Stores reordering without us pushing.
+
+**Speaker 1 (Caller):** Then let's make that the test. Who owns stocking decisions?
+
+**Speaker 2 (Prospect):** I'll find the right person.
+
+**Speaker 1 (Caller):** Could you share their number, or introduce us? If you tell me a day, I'll call them with your name in the first line.
+
+**Speaker 2 (Prospect):** Thursday.
+
+**Speaker 1 (Caller):** Thursday morning. I'll message you the one-line intro to forward.
+
+**End state:** Referral intro agreed for Thursday morning; one-line intro to be messaged to the contact
+
+---
+
+### Call 27 — Dubai influencer marketing
+
+*Use it when: the prospect is open but has no immediate need, and agencies have promised creators before.*
+
+**Speaker 1 (Caller):** Hello, Person A? This is Name from Company Name. A cold call. We run influencer marketing and talent management in Dubai. Are you planning campaigns?
+
+**Speaker 2 (Prospect):** Not now, but tell me what you do.
+
+**Speaker 1 (Caller):** What's gone wrong with agencies before?
+
+**Speaker 2 (Prospect):** They promised creators and delivered nobody. Twice.
+
+**Speaker 1 (Caller):** What would creators have to show for you to take it seriously?
+
+**Speaker 2 (Prospect):** Real creators who fit our audience.
+
+**Speaker 1 (Caller):** I'll bring three creators matched to your audience, no pitch deck. Would first half or second half suit you?
+
+**Speaker 2 (Prospect):** Second half.
+
+**Speaker 1 (Caller):** Thursday at 3? I'll send the invite and the three names an hour before.
+
+**Speaker 2 (Prospect):** Yes.
+
+**End state:** Calendar invite Thursday at 3 booked; three matched creators to be sent an hour before
+
+---
+
+### Call 28 — Paddle follow-up: year-end freeze
+
+*Use it when: a known prospect says everything is frozen for year-end. Aim for introductions, not the business.*
+
+**Speaker 1 (Caller):** Hi, it's Name. We spoke when you were playing paddle. Is this a good time?
 
 **Speaker 2 (Prospect):** Tell me.
 
-**Speaker 1 (Caller):** Can I send you a sample pack so you can actually try the product? After all, what could be better than experiencing it yourself?
+**Speaker 1 (Caller):** I'll be brief. Are you doing any influencer or talent work?
 
-**Speaker 2 (Prospect):** You can send the samples to our official address.
+**Speaker 2 (Prospect):** It's the end of the year. Everything is frozen. Even next week.
 
-**Speaker 1 (Caller):** Thank you so much! Just to give you a quick overview — it's a fermented yeast-based protein. It's gut-friendly, lactose-free, contains no artificial sweeteners, no added preservatives, and is gluten-free.
+**Speaker 1 (Caller):** Makes sense. If budgets are locked, would intros still be worth ten minutes, so you see the talent before things reopen?
 
-How many samples would you like me to send?
+**Speaker 2 (Prospect):** If it's only intros.
 
-**Speaker 2 (Prospect):** Maybe one or two.
-
-**Speaker 1 (Caller):** Would you prefer I coordinate over email or WhatsApp?
-
-**Speaker 2 (Prospect):** WhatsApp is fine. You already have my number.
-
-**Speaker 1 (Caller):** Perfect. I'll send you a WhatsApp message and we'll coordinate everything from there. Thank you so much, sir. Have a nice day!
-
-**End state:** Samples to official address, coordination on WhatsApp.
-
----
-
-### Call 26 — Malt Drink Protein: Get the Relevant Contact
-
-*Use it when: a warm yes needs to be turned into a concrete next action.*
-
-**Speaker 1 (Caller):** Good afternoon! How's it going? This is \[Name\], calling from \[Company Name\].
-
-**Speaker 2 (Prospect):** I'm doing well. How can I help you?
-
-**Speaker 1 (Caller):** Do you remember that amazing malt drink we used to have during childhood? Well, we're actually launching a new flavour called \[Product Name\] Protein.
-
-It's a fermented yeast-based, gut-friendly protein — no artificial sweeteners, no added preservatives, and it's gluten-free.
-
-Protein by itself is great, but we wanted to take it a step further by combining it with fibre, because most of us don't get enough fibre in our daily diet.
-
-I wanted to check whether you'd be open to keeping this product in your pantry.
-
-**Speaker 2 (Prospect):** A hundred percent. We're open to that.
-
-**Speaker 1 (Caller):** Amazing! Can I make the process a little easier? If you could share a contact number, I can get in touch with the relevant person directly and take things forward myself.
-
-**Speaker 2 (Prospect):** Sure, I can help you with that.
-
-**Speaker 1 (Caller):** Perfect. Thank you so much. Have an amazing day!
-
-**End state:** Referral contact to be shared.
-
----
-
-### Call 27 — Dubai Influencer Marketing: Thursday at 3 p.m.
-
-*Use it when: the prospect is open but has no immediate need. Ask which half of the day suits them.*
-
-**Speaker 1 (Caller):** Hello, am I speaking with \[Name\]?
-
-**Speaker 2 (Prospect):** Yes, speaking.
-
-**Speaker 1 (Caller):** Hi, this is \[Name\]. This is a cold call. We run an influencer marketing and talent management company in Dubai. I wanted to find out whether you're currently looking for influencers or planning any campaigns we might be able to help with.
-
-**Speaker 2 (Prospect):** Not at the moment, but I'm open to understanding what you do.
-
-**Speaker 1 (Caller):** Not a problem at all. Would you be open to a 15-minute conversation? I can show you the kind of creators we work with, and then you can decide whether our services are relevant to your requirements.
-
-**Speaker 2 (Prospect):** Sure. When would you be available?
-
-**Speaker 1 (Caller):** When do you think you'd be free? Would the first half of the day or the second half work better?
-
-**Speaker 2 (Prospect):** The second half would be better.
-
-**Speaker 1 (Caller):** All right. I'll send you a calendar invitation for 3 p.m. on Thursday. Does that work?
-
-**Speaker 2 (Prospect):** Yes, that works.
-
-**Speaker 1 (Caller):** Lovely. I'll send the invitation across. Great speaking with you. Talk soon!
-
-**End state:** Calendar invite for Thursday 3 p.m.
-
----
-
-### Call 28 — Paddle Follow-Up: Year-End Freeze, Book Next Week
-
-*Use it when: a known prospect says everything is frozen. Aim for the introduction, not the business.*
-
-**Speaker 1 (Caller):** Is that \[Name\] speaking? We spoke a while back — you were playing paddle when I cold-called you. Is this a good time to speak?
-
-**Speaker 2 (Prospect):** Yeah, tell me.
-
-**Speaker 1 (Caller):** We run an influencer marketing and talent management company out of Dubai. I wanted to find out whether you're currently looking for any kind of influencer marketing or talent management services.
-
-**Speaker 2 (Prospect):** As of now, we're at the end of the year and I think everything is frozen.
-
-**Speaker 1 (Caller):** Of course, 100%. I understand. There's probably nothing much happening right now. And I don't expect to get your business today through a cold call. My hope with this conversation is to schedule a quick 15-minute call, introduce you to the talent I work with, and see whether that might even be relevant to you. Does that make sense?
-
-**Speaker 2 (Prospect):** Okay, we can do it next week.
-
-**Speaker 1 (Caller):** 100%. Next week works. When do you think would be the best time?
-
-**Speaker 2 (Prospect):** Monday would be all right.
-
-**Speaker 1 (Caller):** Would the second half of the day work?
-
-**Speaker 2 (Prospect):** Yeah, that would be perfectly all right.
-
-**Speaker 1 (Caller):** Can I get your email address so I can send a calendar invite?
-
-**Speaker 2 (Prospect):** It's \[Email Address\].
-
-**Speaker 1 (Caller):** All right, awesome. I'll see you on Monday the second, then.
-
-**Speaker 2 (Prospect):** Yeah.
-
-**Speaker 1 (Caller):** Thank you so much.
-
-**End state:** Meeting Monday, calendar invite to \[Email Address\].
-
----
-
-### Call 29 — Transparent Pricing, and "The Best Cold Caller Ever" Invite Title
-
-*Use it when: they say they already work with an agency, and you want to personalise the calendar invite.*
-
-**Speaker 1 (Caller):** Hello?
-
-**Speaker 2 (Prospect):** Yes, who is this?
-
-**Speaker 1 (Caller):** \[Name\]. I'm calling from \[Company Name\]. It's a cold call. Do you have a second?
-
-**Speaker 2 (Prospect):** Where are you calling from?
-
-**Speaker 1 (Caller):** \[Company Name\]. We're a talent management company. We represent some top creators, including \[Creator 1\], \[Creator 2\], and \[Creator 3\].
-
-**Speaker 2 (Prospect):** We work with an agency. Any activity we do will have to go through them.
-
-**Speaker 1 (Caller):** Can I give you the icing on the cake?
+**Speaker 1 (Caller):** Only intros. No pitch. Monday afternoon?
 
 **Speaker 2 (Prospect):** Okay.
 
-**Speaker 1 (Caller):** One of the models we've introduced addresses a problem most brands face: they don't really know how much they're paying the creator. So we've introduced transparent pricing — you never pay us directly; you always pay the creator, and the creator pays us. Think of us like brokers in real estate. The brand never overpays.
+**Speaker 1 (Caller):** What's the best email for the invite?
 
-**Speaker 2 (Prospect):** So what we can do is — you can email me your details.
+**Speaker 2 (Prospect):** Email Address.
 
-**Speaker 1 (Caller):** Absolutely. I'll send you an email immediately. But what I'd really like to do is make sure the information I send is actually relevant to you. What often happens with emails is that people receive a lot of random information and it's difficult to know what's useful.
+**Speaker 1 (Caller):** Monday 3 pm, ten minutes, introductions only.
 
-What I'd recommend is a quick 15-minute call. I can put something more specific together for you, so when I send the email afterwards, it'll actually match your requirements. Does that make sense?
-
-**Speaker 2 (Prospect):** Yeah, that does. And I'm happy to get on a 15-minute call. Can we do this sometime in the second half?
-
-**Speaker 1 (Caller):** Perfect. How about Tuesday at 2 p.m.?
-
-**Speaker 2 (Prospect):** That works.
-
-**Speaker 1 (Caller):** Is there anything specific you'd like me to put in the calendar invite title so you don't miss it?
-
-**Speaker 2 (Prospect):** "The best cold caller ever, baby."
-
-**Speaker 1 (Caller):** Yeah, I think that's always a good one!
-
-**Speaker 2 (Prospect):** See you on Tuesday at 2 p.m.
-
-**End state:** Meeting Tuesday at 2 p.m., custom invite title.
+**End state:** Monday at 3 booked for ten minutes, introductions only
 
 ---
 
-### Call 30 — Busy for Three Weeks: Children, Biryani and Dosa
+### Call 29 — "We work with an agency"
 
-*Use it when: the prospect is leaving and is not the decision maker. Leave with warmth and a date.*
+*Use it when: they say they already work with an agency that controls pricing, and you can offer transparent pricing.*
 
-**Speaker 1 (Caller):** Hello, Mr. \[Name\]. Is this a good time to speak? This is a cold call regarding influencer marketing.
-
-**Speaker 2 (Prospect):** I'm busy running around with some last-minute things.
-
-**Speaker 1 (Caller):** No problem at all. I'm going to let you go, then. When will you be back?
-
-**Speaker 2 (Prospect):** After three weeks, towards the end of September.
-
-**Speaker 1 (Caller):** Would it be okay if I called you then? One last thing before I let you go — just so I know whether this will still be relevant: is influencer marketing something you're even considering?
-
-**Speaker 2 (Prospect):** I wouldn't be the right person to speak to. Maybe my son or my daughter would be more appropriate.
-
-**Speaker 1 (Caller):** Your LinkedIn profile described you as one of the best marketing and business development managers in Dubai!
-
-**Speaker 2 (Prospect):** Well, now it's time to move on. My children would be more appropriate.
-
-**Speaker 1 (Caller):** Could you give me their names and numbers? I promise I won't harass them!
-
-**Speaker 2 (Prospect):** Actually, we've already left last week. I'm joining them as well.
-
-**Speaker 1 (Caller):** I love your energy, sir. You seem like a very happy person. I feel like I'm going to learn a lot from you. We'll definitely connect in September.
-
-**Speaker 2 (Prospect):** Sure.
-
-**Speaker 1 (Caller):** September, then. When exactly would be convenient?
-
-**Speaker 2 (Prospect):** After the 25th.
-
-**Speaker 1 (Caller):** Can I ask you one last question before I let you go? What's your favourite biryani?
-
-**Speaker 2 (Prospect):** I'm a vegetarian.
-
-**Speaker 1 (Caller):** Okay, you know what? I should have asked a vegetarian that! What do you think is the best dosa place?
-
-**Speaker 2 (Prospect):** Earlier, it used to be \[Restaurant Name\]. Now I'm okay with \[Restaurant Name\].
-
-**Speaker 1 (Caller):** That means you haven't really found a place that completely satisfies you. I'm going to find you the best dosa place. We'll do a taste test together, and I'll see you on the 27th, sir.
-
-**Speaker 2 (Prospect):** All right.
-
-**Speaker 1 (Caller):** Talk to you soon. Bye-bye!
-
-**End state:** Call back on the 27th, rapport built.
-
----
-
-### Call 31 — Recognised Voice: "The Nicest Way Someone Has Told Me to Fuck Off"
-
-*Use it when: the prospect already knows it's a cold call and rejects you instantly.*
-
-**Speaker 1 (Caller):** Oh, good afternoon!
-
-**Speaker 2 (Prospect):** I think this is a cold call. You can't just say—
-
-**Speaker 1 (Caller):** This is another reason I don't cold-call anymore! People recognise my voice and immediately figure it out.
-
-We've started a new company called \[Company Name\]. We do talent management and represent some of the top 1% of creators, including \[Creator 1\], \[Creator 2\], and \[Creator 3\].
-
-**Speaker 2 (Prospect):** I'll definitely get back to you on this.
-
-**Speaker 1 (Caller):** Oh my God! That's the nicest way someone has ever told me, "Sorry — to put it bluntly, fuck off!"
-
-Here's what I'd like to do. I'd love to say hello properly at some point. When would you be free for a quick 15-minute call? I can walk you through everything we do. And who knows — if there are any synergies, maybe we can explore something a couple of quarters down the line.
-
-**Speaker 2 (Prospect):** Yeah, we could do that.
-
-**Speaker 1 (Caller):** Do you think Thursday would work? Maybe I could even get you a nice little chocolate or something!
-
-**Speaker 2 (Prospect):** Sure.
-
-**Speaker 1 (Caller):** Perfect. We'll meet on Thursday. I'll send you a calendar invitation and we'll take it from there.
-
-**End state:** Meeting on Thursday.
-
----
-
-### Call 32 — Personal Number: Send the Deck, Call Back Later
-
-*Use it when: they won't take a call right now. Take the small win and include the post-call reflection.*
-
-**Speaker 1 (Caller):** Hello?
-
-**Speaker 2 (Prospect):** Yes, who's this?
-
-**Speaker 1 (Caller):** This is \[Name\]. I'm calling from \[Company Name\].
-
-**Speaker 2 (Prospect):** Of course it is! I'm actually surprised you have my number. This is my personal number, not my company number.
-
-**Speaker 1 (Caller):** Do you know how I got it? I was Googling who the best marketing managers in Dubai were, and your name popped up!
-
-**Speaker 2 (Prospect):** \[Laughs\] Wait, really?
-
-**Speaker 1 (Caller):** No, no. I got it from this app called \[App Name\].
-
-**Speaker 2 (Prospect):** \[Laughs\] Fair enough.
-
-**Speaker 1 (Caller):** I did hear you laugh, so I'm assuming we're going to be great friends!
-
-**Speaker 2 (Prospect):** 100%.
-
-**Speaker 1 (Caller):** Let me give you my 30-second pitch. I'm calling from \[Company Name\]. We're a talent management company managing the top 1% of creators in the GCC.
-
-**Speaker 2 (Prospect):** I see. We just ended our contract with one agency, and we might consider getting another.
-
-**Speaker 1 (Caller):** Oh, that's great!
-
-As much as I'd love to send you a random pitch deck, everybody in the influencer marketing space seems to have the same pitch deck. What I'd genuinely suggest is that we hop on a quick 15-minute call. I can walk you through what makes us different.
-
-**Speaker 2 (Prospect):** I agree with what you're saying, but we're currently quite tied up. Over the next few weeks, jumping on a call would be impossible.
-
-**Speaker 1 (Caller):** That's completely understandable. So the only way I can help right now is by sending you the pitch deck.
-
-**Speaker 2 (Prospect):** That would definitely help. That's more than enough.
-
-**Speaker 1 (Caller):** I'm amazing! We're going to be best friends forever. I'll send you the pitch deck, and we'll talk soon.
-
-**Speaker 2 (Prospect):** Thank you.
-
-**Speaker 1 (Caller — Post-Call Reflection):** I hate sending pitch decks, but he was actually super sweet about it, even when I tried to push for a meeting. I genuinely feel what he's saying is truthful. I'd rather just send him the deck and call him back a couple of weeks from now.
-
-There are times when you let somebody go, and there are times when you fucking hold on to their ass!
-
-**End state:** Pitch deck sent, call back in a couple of weeks.
-
----
-
-### Call 33 — Two Seconds, Nashik, Saturday at 5
-
-*Use it when: the prospect has no time, but a single personal question can reopen the conversation.*
-
-**Speaker 1 (Caller):** Hello, \[Name\]?
-
-**Speaker 2 (Prospect):** Yes?
-
-**Speaker 1 (Caller):** \[Name\], \[Caller Name\] here. How are you?
-
-**Speaker 2 (Prospect):** Yeah, I'm good.
-
-**Speaker 1 (Caller):** You don't know me. It's a cold call. I'm calling from \[Company Name\]. You have two seconds only — I'm really pressed for time. Is that okay? Can we have a discussion tomorrow?
-
-**Speaker 2 (Prospect):** 100%.
-
-**Speaker 1 (Caller):** Before I let you go — just one quick question. We sell biryani, and we'd love to get in touch with you and send you some free biryani. Would you be open to that tomorrow?
-
-**Speaker 2 (Prospect):** I'm in Nashik.
-
-**Speaker 1 (Caller):** Nashik? When are you coming back?
-
-**Speaker 2 (Prospect):** I'm coming back on Saturday.
-
-**Speaker 1 (Caller):** Amazing! Lunch is on me on Saturday. By the way, this is the same company that \[Name\] has invested in. We have some amazing biryanis — you're absolutely going to love them. I'll call you on Saturday. Is that okay?
+**Speaker 1 (Caller):** Hello? This is Name from Company Name. A cold call. A second?
 
 **Speaker 2 (Prospect):** Where are you calling from?
 
-**Speaker 1 (Caller):** I'm speaking from their direct-order team, based in Mumbai.
+**Speaker 1 (Caller):** A talent management company. We represent creators including Creator 1, Creator 2, Creator 3.
 
-**Speaker 2 (Prospect):** Great.
+**Speaker 2 (Prospect):** We work with an agency. Everything goes through them.
 
-**Speaker 1 (Caller):** So I actually have an offer for you. Would you consider joining our company in the same position? And don't worry — if you need people, I have a bunch of amazing folks who are great at making calls.
+**Speaker 1 (Caller):** Perfect. We don't replace agencies. We use transparent pricing, where you pay the creator, not us. Can you tell today whether you're overpaying?
 
-Let's have a chat over a plate of biryani. We'll share it on Saturday at 5 o'clock.
+**Speaker 2 (Prospect):** No. And my agency won't like this.
 
-**Speaker 2 (Prospect):** Saturday at 5 o'clock sounds amazing.
+**Speaker 1 (Caller):** The question isn't about them, it's about what you know. I'd show you ten minutes of transparent numbers, so you can see them for yourself.
 
-**Speaker 1 (Caller):** Thank you, thank you. Talk to you soon!
+**Speaker 2 (Prospect):** Email me.
 
-**End state:** Biryani meeting Saturday at 5.
+**Speaker 1 (Caller):** I'll email it. To make it relevant to you, let's do a 15-minute call first. Tuesday second half?
+
+**Speaker 2 (Prospect):** Yes.
+
+**Speaker 1 (Caller):** 2 pm. What title should the invite carry?
+
+**Speaker 2 (Prospect):** "The best cold caller ever, baby."
+
+**Speaker 1 (Caller):** Done.
+
+**End state:** Meeting Tuesday at 2 pm booked with the custom invite title
+
+---
+
+### Call 30 — Busy for three weeks
+
+*Use it when: the prospect is leaving, is not the decision maker, and you must leave with warmth and a date.*
+
+**Speaker 1 (Caller):** Hello, Mr. Name. A cold call about influencer marketing. Good time?
+
+**Speaker 2 (Prospect):** I'm busy. I'm away for three weeks.
+
+**Speaker 1 (Caller):** No problem. Is influencer marketing even relevant?
+
+**Speaker 2 (Prospect):** My son or daughter would be better.
+
+**Speaker 1 (Caller):** Of course. I won't ask for their numbers. If I send you two lines you can forward, and call you after the 25th, would that work?
+
+**Speaker 2 (Prospect):** That works.
+
+**Speaker 1 (Caller):** After the 25th, morning or evening?
+
+**Speaker 2 (Prospect):** Morning.
+
+**Speaker 1 (Caller):** The 26th at 10. And before I go, what's the best dosa place?
+
+**Speaker 2 (Prospect):** Restaurant Name used to be.
+
+**Speaker 1 (Caller):** I'll find you a better one. Talk to you on the 26th.
+
+**End state:** Callback fixed for the 26th at 10; two-line forwardable message to be sent
+
+---
+
+### Call 31 — Recognised voice, polite brush-off
+
+*Use it when: the prospect already knows it is a cold call and gives a polite brush-off.*
+
+**Speaker 1 (Caller):** Good afternoon! You recognised my voice, didn't you?
+
+**Speaker 2 (Prospect):** I think this is a cold call.
+
+**Speaker 1 (Caller):** It is, and I'll be honest: we've started Company Name, a talent management company for creators including Creator 1, Creator 2 and Creator 3. Can I tell you who it's for?
+
+**Speaker 2 (Prospect):** I'll get back to you.
+
+**Speaker 1 (Caller):** That's the nicest brush-off I've had. Can I ask what would make it worth a call?
+
+**Speaker 2 (Prospect):** Honestly, Thursday won't work either. I was being polite.
+
+**Speaker 1 (Caller):** Thank you for being honest. Would a two-line email be fine? If it's irrelevant, ignore it.
+
+**Speaker 2 (Prospect):** Two lines. Okay.
+
+**Speaker 1 (Caller):** Thursday morning. If it earns a call, you reply. If not, I'll close it.
+
+**End state:** Two-line email agreed for Thursday morning; no call booked
+
+---
+
+### Call 32 — Personal number: send the deck, but make it his
+
+*Use it when: they will not take a call right now and generic decks go straight to the trash. Make it personal, then date the follow-up.*
+
+**Speaker 1 (Caller):** Hello, this is Name from Company Name. Is this a good time?
+
+**Speaker 2 (Prospect):** This is my personal number. Where did you get it?
+
+**Speaker 1 (Caller):** From a public listing for marketing managers in Dubai. Thank you for taking it. May I take 30 seconds?
+
+**Speaker 2 (Prospect):** Go ahead. We just ended our contract with one agency.
+
+**Speaker 1 (Caller):** What happened?
+
+**Speaker 2 (Prospect):** Same slides every time. Decks go to the trash.
+
+**Speaker 1 (Caller):** What would a deck need to contain for you to open it?
+
+**Speaker 2 (Prospect):** Our numbers. Our audience. Not generic creators.
+
+**Speaker 1 (Caller):** Then I won't send a generic one. If you send me your target audience and goal in two lines, I'll build one page around it.
+
+**Speaker 2 (Prospect):** We're tied up for a few weeks.
+
+**Speaker 1 (Caller):** I'll call in three weeks, on a day you pick. Which?
+
+**Speaker 2 (Prospect):** The 28th.
+
+**Speaker 1 (Caller):** The 28th at 11. I'll send the one-pager before.
+
+**End state:** Personalised one-pager to be sent; follow-up booked on the 28th at 11
+
+---
+
+### Call 33 — Biryani offer, Saturday at 5
+
+*Use it when: the prospect has no time and expects another free-sample pitch with no follow-up.*
+
+**Speaker 1 (Caller):** Hello, Person A? This is Name from Company Name. A cold call, two seconds. We sell biryani and would love you to try it free. Are you open to that?
+
+**Speaker 2 (Prospect):** I'm out of town.
+
+**Speaker 1 (Caller):** When are you back?
+
+**Speaker 2 (Prospect):** Saturday.
+
+**Speaker 1 (Caller):** Then lunch is on me. What's the catch you'd expect?
+
+**Speaker 2 (Prospect):** Nobody follows up.
+
+**Speaker 1 (Caller):** Then I'll do the follow-up. Saturday at 5, we'll share a plate and talk. If you don't like it, tell me.
+
+**Speaker 2 (Prospect):** Saturday at 5 works.
+
+**Speaker 1 (Caller):** I'll send the address on WhatsApp tonight.
+
+**End state:** Saturday at 5 biryani meeting agreed; address to be sent on WhatsApp tonight
+
+---
 
 ## Part 7 — Additional Rejection Drills
 

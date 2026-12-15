@@ -601,313 +601,263 @@
  },
  "part6": {
   "intro": [
-   "33 call transcripts (31 real calls and 2 demonstrations), in source order. Wording is preserved; only clear spelling and formatting errors were fixed. The second call originally numbered \"28\" appears here as call 29.",
-   "**On placeholders.** Names, company names, amounts, dates and product names appear as \\[Name\\], \\[Company Name\\], \\[Amount\\], \\[Creator 1\\] and so on, exactly as in the source. Replace them with real details before any script is used on a live call. Do not read the brackets out loud."
+   "33 rewritten call scripts (C01–C33), in source order. Prospect lines are rebuilt as realistic, resistant responses; caller lines are rebuilt to surface pain, handle the no, and land a booked meeting. The second call originally numbered \"28\" appears here as call 29.",
+   "**On placeholders.** Names, company names, amounts, dates and product names appear as Name, Person A, Company Name, Creator 1 and so on, exactly as in the rewritten source. Replace them with real details before any script is used on a live call. Do not read the placeholders out loud as scripted words."
   ],
   "calls": [
    {
     "num": 1,
-    "title": "Cold call demonstration: the 60-second hospital call",
-    "useItWhen": "Use it when: you need a fast, polite opener that asks for a Google Meet immediately. Demonstration recording (prospect responses reconstructed from the caller's cues).",
+    "title": "Hospital: the 60-second call",
+    "useItWhen": "Use it when: the hospital has a quiet page and you need a fast, polite opener that asks for a Google Meet immediately.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "My name is \\[Name\\], and I'm calling from \\[Company Name\\]."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "This is a cold call, and I'm not going to take more than 60 seconds. This is going to be extremely beneficial for you."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Can I speak with you, Mr. \\[Person A\\]?"
+       "Hi, is this Mr. Person A? This is Name from Company Name. Honest heads-up: it's a cold call. Can I take 60 seconds, and you tell me at the end whether it was worth it?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, speaking."
+       "Go ahead."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Is this a good time to talk?"
+       "I looked up the hospital online before calling. There's a page, but it looks quiet: few recent posts, not much that shows your doctors or your work. Is that fair, or am I missing something?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, go ahead."
+       "We have a page. It doesn't get much attention."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Okay. So, I was searching for hospitals on the internet, and I couldn't see anything. The hospital doesn't have much of a social media presence. That's it."
+       "Who looks after it today?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "We do have a page, it just doesn't get much attention."
+       "Whoever has time. It falls behind."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Understood — that matches what I saw. The page exists, but it isn't bringing you new people."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Has it been difficult to keep posting regularly?"
+       "When it falls behind, do you feel it anywhere, or are referrals covering you?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, we keep meaning to, but it falls behind."
+       "Referrals cover us. We're fine."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Can I ask you to join a Google Meet in the next 15–20 minutes? I'll give you a walkthrough of how I can help you grow your social media presence with the help of AI."
+       "Referrals are the best source there is. One thing though: when a referred patient hears your hospital's name, what's the first thing they do?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I don't know if we need this, honestly. We're getting patients through referrals anyway."
+       "…They Google us, I suppose."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "That's completely fair — referrals clearly work for you. I'm only asking for 15 minutes to show you what comes up when someone searches for your hospital today. If it's not useful, you can tell me no right there."
+       "Exactly. So what do they find? That's all I'd like to show you, on screen, in 15 minutes: what a referred patient sees before they walk in."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "We've tried posting before, though. It never brought anyone in."
+       "We've tried posting. It never brought anyone."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "It sounds like you've already tried this and it felt like a waste of time — am I getting that right?"
+       "What did you try, and how did you measure it?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Exactly. Months of posting, nothing came of it."
+       "Months of posts. Nothing."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "That's fair — posting without a plan usually doesn't work. When the page goes quiet, do the referrals still cover you in the slow months?"
+       "Posting without a plan usually does exactly that. I'm not asking you to post more, I'd show you what to fix first. If it's not useful, tell me no right there."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Not really. Slow months stay slow.",
-       "Alright… 15 minutes tomorrow, then. Nothing longer."
+       "Fine. 15 minutes. Nothing longer."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Perfect — tomorrow at this time, 15 minutes. I'll send the invite. Thank you."
+       "Tomorrow at 11 or at 4?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Okay, thank you. Bye."
+       "11."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Done. I'm sending the invite on this number now."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "* \"got it.\" Thank you."
       ]
      }
     ],
-    "endState": "demonstration recording: 15-minute walkthrough agreed for tomorrow after initial resistance",
+    "endState": "15-minute Google Meet tomorrow at 11 booked. Why it works: \"Referred patients Google you\" turns their biggest defence (referrals) into the reason to meet.",
     "lineStart": 336,
-    "lineEnd": 367,
-    "segmentLines": 32
+    "lineEnd": 383,
+    "segmentLines": 48
    },
    {
     "num": 2,
-    "title": "Cold call demonstration: the two-minute guarantee",
-    "useItWhen": "Use it when: you want to make the time promise and lock a specific meeting time. Demonstration recording (prospect responses reconstructed from the caller's cues).",
+    "title": "Social media page, \"we manage it ourselves\"",
+    "useItWhen": "Use it when: the prospect manages their own page, time is the constraint, and you can promise to show specific changes.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, am I talking to \\[Person A\\]?"
+       "Hi, is this Person A? This is Name from Company Name. It's a cold call. Is this a bad time?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, speaking."
+       "No, go ahead."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "You don't know me, but I definitely know that you want to increase your social media presence and improve your business. I can help you do that."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Is this a good time to talk?"
+       "I'll be quick and you can stop me any time. I tried finding you online and found very little. Does that match what you see?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, go ahead."
+       "We have a presence, actually."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I'll take two minutes of your time, but I guarantee that you won't regret giving me those two minutes."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "I was just trying to find your social media presence, but I couldn't see much of it."
+       "Good to know. What's the hardest part of keeping it going?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "We do have a presence, actually."
+       "Time. Honestly, time."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Understood."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Has it been difficult to find the time to post consistently?"
+       "So the page exists, but it only gets attention in the weeks someone has time?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, honestly, time is the main problem."
+       "Yes."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I would like you to join a quick 15–20-minute meeting on Google Meet, where I can give you a complete walkthrough of how I can help you grow your social media presence with the help of AI."
+       "I'd like to show you 15 minutes of what I'd change, using your own page. Not a pitch."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Honestly, I'm not sure we need someone else for this. We manage our own page."
+       "We manage our own page. I'm not sure we need an outside agency."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I understand — and if your page is already bringing you enquiries, you probably don't need us. From what I saw, though, there's almost nothing to find online, so new people can't discover you. Let me show you in 15 minutes what that looks like, and you decide after seeing it."
+       "Then maybe you don't. If the page already brings enquiries, you shouldn't hire anyone. Does it?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Today is difficult. Tomorrow evening maybe?"
+       "…Not really. Agencies also promise a lot."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Tomorrow at 6:30 works for me. Shall I send the invite?"
+       "They do. So I'd never ask you to trust a promise. What would you need to see in 15 minutes to know whether it's worth anything?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I'm still not convinced we need an outside agency for this."
+       "What you'd actually change on our page."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "It sounds like you're thinking: why pay someone else when the page is already ours to manage — am I right?"
+       "That's exactly what I'll show. Tomorrow evening, 6:30?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Exactly. And agencies have promised a lot before."
+       "Fifteen minutes only."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "What would you need to see in 15 minutes to know whether this is worth anything to you?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Show me what you'd actually change on our page. Then I'll tell you.",
-       "Tomorrow at 6:30, show me that. Fifteen minutes only."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Done — invite coming. Thank you."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Thank you. Bye."
+       "Fifteen, and I'll stop at the timer. Invite coming on WhatsApp now. Thank you."
       ]
      }
     ],
-    "endState": "demonstration recording: tomorrow 6:30 agreed after initial resistance",
-    "lineStart": 368,
-    "lineEnd": 409,
+    "endState": "15-minute meeting tomorrow evening at 6:30 booked, fifteen minutes only. Why it works: \"If it already works, you don't need us\" gives them the chance to say it doesn't.",
+    "lineStart": 384,
+    "lineEnd": 425,
     "segmentLines": 42
    },
    {
     "num": 3,
     "title": "\"How do you stand out from the crowd?\"",
-    "useItWhen": "Use it when: the prospect asks a genuine question and you need to force a decision date. Caller opens by asking the prospect's opinion, then closes for a decision date.",
+    "useItWhen": "Use it when: the prospect asks a genuine question about standing out, and you need to convert a good conversation into a dated next step.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello, am I speaking with \\[Person A\\]? My name is \\[Name\\], calling from \\[Company Name\\]. Is this a good time to talk?"
+       "Hello, am I speaking with Person A? This is Name from Company Name. Is this a good time?"
       ]
      },
      {
@@ -919,43 +869,19 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "How do you think one can stand out from the crowd in terms of social media?"
+       "I'm curious about your view. Two people in the same field make the same type of content. What makes one of them stand out?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Relatability. People don't care about your background. They care whether you speak for them. Most people copy whoever is winning, and it never works."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I've just come back from Europe about a month ago, where I was working with a biomedical team. So, when I'm putting out my content, my competitor and I might be making the same kind of content, right? How do you think I can create something different?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "You need to be great in terms of your background and achievements. But people don't care about that. All people care about is whether they are able to relate to you."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "For you to be different, you have to be relatable to them. They should feel that you're speaking for them, right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "If you can do that, great. But if you cannot do that, it's not going to work."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Most people just copy whoever is winning. That never works."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "It sounds like you've seen that fail a lot. What stops them breaking out?"
+       "That's sharp. What stops most people from breaking out of the copying?"
       ]
      },
      {
@@ -967,7 +893,19 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Okay. So, just in case everything aligns, by when can you give me a yes or a no?"
+       "So the real work is deciding who \"their people\" are. Is that something you've done for your own brand?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Partly."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Here's what I'd suggest. Give me 15 minutes and I'll map the three groups your content could speak for. You tell me which one is actually yours."
       ]
      },
      {
@@ -979,197 +917,137 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Cool — take your time, and thank you for the honest answer."
+       "Of course. What do you need to think through? Is it the time, or whether it's worth it?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Whether it's worth it."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Fair. Then the only question is what you'd need to see. Can we do Thursday 5 pm and you decide after seeing a one-page map? If it's not useful, a no costs you nothing."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Okay. Thursday."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Locked. I'll WhatsApp the invite."
       ]
      }
     ],
-    "endState": "no date given; call ends without a next step",
-    "lineStart": 410,
-    "lineEnd": 431,
-    "segmentLines": 22
+    "endState": "15-minute mapping call booked for Thursday 5 pm; decision after seeing a one-page map. Why it works: Their own insight (\"speak for your own people\") becomes the meeting agenda.",
+    "lineStart": 426,
+    "lineEnd": 463,
+    "segmentLines": 38
    },
    {
     "num": 4,
-    "title": "Busy prospect, callback tomorrow, holiday conflict",
-    "useItWhen": "Use it when: they are busy but you can still leave the reason and get a callback time.",
+    "title": "Busy professional, callback, holiday conflict",
+    "useItWhen": "Use it when: they are busy but you can still leave the reason and fix a callback time that survives a holiday.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, am I talking to Miss \\[Person A\\]?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "It's a cold call, and I know it's a Tuesday morning and you might be practising at the moment. So, I just want to make sure that I'm catching you at the right time."
+       "Hi, am I speaking with Miss Person A? This is Name from Company Name. It's a cold call, and I know it's a Tuesday morning. I'm guessing you might be in the middle of a patient. Bad time?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes. I'm a bit busy right now."
+       "I'm a bit busy right now."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Completely fine. So, just before I hang up, I wanted to make sure that you know why I called."
+       "No problem. Thirty seconds so you know why I called, and then I'll let you go. I looked at your personal branding and I see some quick wins. I use AI to help professionals fix those. Worth a proper conversation?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "yes go ahead"
+       "Maybe. Can we talk tomorrow?"
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I basically went through your personal branding, and I see that there is a lot that can be improved. I'm someone who can help you do that using AI."
+       "Sure. What time suits you?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Okay. Can we talk about this tomorrow?"
+       "3:30. Actually, tomorrow is a holiday and I'll be with family."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Tomorrow, what time would you prefer a callback?"
+       "Then let's not touch tomorrow. Family time is family time. What's the first working day you're free, and what part of the day is quiet for you?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Tomorrow, 3:30."
+       "Day after, maybe late afternoon."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Okay. So, I'm someone who believes in expediting things. After this quick call tomorrow, I might ask you to join a Google Meet as well."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Will you be able to attend the meeting tomorrow?"
+       "Day after tomorrow, 4:30. Five minutes to decide whether a longer call is worth it. Fair?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Actually, it's holiday tomorrow. I have to be with my family."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Tomorrow is a holiday though. I really won't be free."
+       "Okay, five minutes."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "It sounds like tomorrow is family time and I'm the last thing you need — am I right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Exactly, I'll barely check my phone."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "How would it work if we kept tomorrow to just fixing a time when we can talk properly — five minutes, that's all?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Five minutes to fix a time… okay, but that's all."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Cool. Not an issue — enjoy the holiday. We'll catch up tomorrow at 3:30, and then we'll decide."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "All right, thanks."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Okay, thank you. Bye."
+       "Perfect. I'll text a reminder that morning. Enjoy the holiday."
       ]
      }
     ],
-    "endState": "callback discussed for tomorrow 3:30; prospect then flagged a family holiday",
-    "lineStart": 432,
-    "lineEnd": 465,
-    "segmentLines": 34
+    "endState": "Five-minute callback fixed for the day after tomorrow at 4:30, after the holiday. Why it works: Letting go of the holiday slot earns trust, and the new slot is more reliable.",
+    "lineStart": 464,
+    "lineEnd": 493,
+    "segmentLines": 30
    },
    {
     "num": 5,
-    "title": "Festival at home, boosted posts, after-lunch meeting",
-    "useItWhen": "Use it when: the prospect cannot talk now, but you can diagnose a real problem in one minute.",
+    "title": "Puja at home, boosted posts",
+    "useItWhen": "Use it when: the prospect cannot talk now (for example, a puja at home), but you can diagnose the boosted-posts problem in one minute.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello. Hi, Mr. \\[Person A\\]. How are you, sir?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "My name is \\[Name\\], and I'm calling you from \\[Company Name\\]. Just let me know if I'm catching you at the right time."
+       "Hello, Mr. Person A, how are you, sir? This is Name from Company Name. Is this a good time?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Today, because of \\[festival/occasion\\], there's a puja happening at home right now."
+       "We have a puja at home right now."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "No problem, sir. Just before I hang up, let me tell you why I called."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Basically, I checked your social media. You post quite frequently there, but somewhere along the way, you're not really able to grow."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "And until people start coming to your page, it simply won't grow."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Do you use this page for promotions? Do you boost your posts on this page?"
+       "Of course, sir. I'll take 30 seconds and then let you get back. I saw your page. You post regularly, but the page doesn't seem to grow. Do you boost posts?"
       ]
      },
      {
@@ -1181,1525 +1059,672 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "You're boosting posts through this page, right?"
+       "For how long?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, that's correct."
+       "Months."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "That means Instagram understands that you're willing to pay money to get your content in front of people."
+       "And when the boosts stop, what does the page bring on its own?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, that's right."
+       "Nothing. It goes silent. Views come, patients don't."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Okay, then why isn't it working despite that?"
+       "So you're renting attention every month, and the page isn't building any of its own. Is that the frustration?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Exactly. That's the problem."
+       "Exactly. I don't think another agency changes that."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Absolutely."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "So, I can help you grow your personal brand."
+       "Maybe not. That's why I'd rather show you something small: why boosts bring views but not patients, using your own page. Fifteen minutes."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "We've boosted posts for months. I don't think another agency changes that."
+       "After lunch is fine. I want to know why the boosts don't work."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Renting attention that disappears the next day — that's basically what's been happening, right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Exactly. Views come, patients don't."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "What happens in a month where the boosts stop — does the page bring anyone on its own?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Nothing. It goes silent again."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "If what I'm saying makes logical sense to you, can we meet sometime today, around 2–3 PM?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "After lunch would be fine. I want to know why the boosts aren't bringing anyone in."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect — after lunch, around 2. I'll send you the details. Thank you!"
+       "2 pm today then? I'll WhatsApp you a link. Please enjoy the puja, sir."
       ]
      }
     ],
-    "endState": "meeting after 2 PM",
-    "lineStart": 466,
-    "lineEnd": 505,
-    "segmentLines": 40
+    "endState": "Meeting today after lunch at 2 pm booked. Why it works: They ask the question themselves (\"why don't boosts work?\"), which is the meeting.",
+    "lineStart": 494,
+    "lineEnd": 527,
+    "segmentLines": 34
    },
    {
     "num": 6,
-    "title": "Doctor with no time: introduce the AI clone",
-    "useItWhen": "Use it when: the objection is \"I don't have time to create content\".",
+    "title": "Doctor with no time: the AI clone",
+    "useItWhen": "Use it when: the objection is 'I don't have time to create content' and an AI clone with approval is the answer.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello, am I talking to Dr. \\[Person A\\]?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "My name is \\[Name\\], and I'm calling from \\[Company Name\\]. We help build personal brands with the help of AI."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "I know it's a Thursday morning, and I'm sure you must be quite busy. But if I'm not sounding like someone trying to sell you a credit card, I'd like you to give me just two minutes of your time."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "I searched for you on Google, but I couldn't find any significant online presence."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Now, sir, we all know how important an online presence is for a business to grow in today's world."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Despite that, is there any particular reason why your online presence is so weak?"
+       "Hello, is this Dr. Person A? This is Name from Company Name. It's a Thursday morning, I know you're busy. If I don't sound like a credit card salesman, can I have two minutes?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "The main reason is that I don't have enough time to manage my online presence and create content."
+       "Quickly."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "As you mentioned, you don't have time. So, in this case, what we can do is create your AI clone."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Your AI clone will speak on your behalf and create content for you without requiring you to invest your personal time in the process."
+       "I searched for you on Google and found very little online. Is that a choice, or just lack of time?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I'm not convinced an AI version of me would sound like me. Patients will know."
+       "Time. I can't manage content."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Patients seeing through it — that's the fear, right?"
+       "What would you change if you had the time?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Exactly. I won't put my face on something fake."
+       "I'd explain things to patients. That's about it."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "That's a fair worry — that's why we build it from your own footage and voice, and you approve everything before it posts. If it didn't sound like you, you simply wouldn't use it. What would you need to see to believe it could work?"
+       "That's exactly what content can do. What we build is a version of you that creates videos from your own footage and voice, and nothing posts without your approval."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Show me an example, then I'll decide."
+       "I'm not convinced an AI version of me would sound like me. Patients will know. I won't put my face on something fake."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "To discuss this further, can we meet sometime within the next hour, around 12:15 PM?"
+       "That's the right instinct, and it's why approval stays with you. If it doesn't sound like you, it never goes out. What would you need to see before you'd believe it?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, 12:15 should be fine — I want to see how it would actually sound."
+       "An example."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Great. So, I'll see you at 12:15."
+       "I'll bring one. Can we meet within the hour, 12:15?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "12:15 is fine."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "I'll send the link right now. See you then."
       ]
      }
     ],
-    "endState": "meeting at 12:15",
-    "lineStart": 506,
-    "lineEnd": 537,
-    "segmentLines": 32
+    "endState": "Meeting at 12:15 booked, with an example to be shown. Why it works: Their fear (\"fake\") becomes the reason for a sample.",
+    "lineStart": 528,
+    "lineEnd": 561,
+    "segmentLines": 34
    },
    {
     "num": 7,
     "title": "\"Why don't you come on camera?\"",
-    "useItWhen": "Use it when: the prospect has never tried video and needs a simpler way to see it.",
+    "useItWhen": "Use it when: the prospect has never tried video, is afraid of being judged on camera, and needs a simpler way to start.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello?"
+       "Hello? This is Name from Company Name. It's a cold call, and I'll keep it short. Is this a good time?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, hello."
+       "Go ahead."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "My name is \\[Name\\], and I'm calling from \\[Company Name\\]. This is regarding something I've noticed: you're putting quite a lot of effort into building your personal brand."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "And yes, this is a cold call, but please don't be that cold towards me, because I can help you."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "So, is this a good time to talk to you?"
+       "I went through your Instagram. You put effort into your brand, but you rarely show your face. Is that deliberate?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yeah, sure. Go ahead."
+       "I've never really tried."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "All right. So, I was going through your Instagram page. I noticed that in most of your content, you don't really come on camera. Is there any particular reason for that?"
+       "You can speak to a full auditorium with no retakes. A camera gives you unlimited retakes."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Actually, I've never really tried it. Maybe I've just never given it a shot."
+       "True. Still, I'd freeze."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "If you're able to deliver a speech in an auditorium where you don't have the option of retaking it, and you can still do that, then there's no reason why you cannot do the same thing in front of a camera, where retakes are available."
+       "What exactly feels risky: the camera, the script, or being judged?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "That makes sense. That's a good perspective."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Still, I don't think I'm comfortable on camera. That's not me."
+       "Being judged. It's not me."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "It sounds like being on camera feels unnatural — like you'd be acting. Am I right?"
+       "Then let's not start on camera. What if we use your voice over your own clips, and you approve it before anything posts?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes. I'd freeze."
+       "I could try that."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "What happens if we start with content where you never face the camera — voice over your own clips — and you judge the result before anything posts?"
+       "Can I show you how it looks right now on a quick Meet? Ten minutes."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "That I could try."
+       "Okay, let's do it."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Correct. Can we quickly connect on a Google Meet and discuss the rest over there?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Okay — let's do it. I want to see how that would work without facing the camera."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect — I'll send the Meet link right now. Thank you!"
+       "Sending the link now. Please click it, and I'll wait."
       ]
      }
     ],
-    "endState": "immediate Google Meet",
-    "lineStart": 538,
-    "lineEnd": 571,
+    "endState": "Immediate Google Meet agreed, starting with voice over clips instead of facing the camera. Why it works: Lowering the risk (no face) gets an immediate yes.",
+    "lineStart": 562,
+    "lineEnd": 595,
     "segmentLines": 34
    },
    {
     "num": 8,
-    "title": "AI clone explained, rights concern, Zoom link on WhatsApp",
-    "useItWhen": "Use it when: the prospect asks how realistic the clone is and worries about ownership of their face and voice.",
+    "title": "AI clone, rights concern, Zoom on WhatsApp",
+    "useItWhen": "Use it when: the prospect asks how realistic the clone is and worries about rights and credibility.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello, am I speaking with \\[Person A\\]?"
+       "Hello, Person A? This is Name from Company Name. A cold call, so feel free to hang up if you're happy with your personal branding."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, speaking. Who's this?"
+       "Go ahead."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hey, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. So, this is a cold call, and you might feel like disconnecting, but please feel free to do that if you're already happy with how your personal branding is going."
+       "I saw your social presence and felt there's an opportunity. We build personal brands with AI, using your own footage to create a version of you for content when you're busy."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Haha, no, that's alright. Go ahead. What's this about?"
+       "How realistic is it? And what about the rights?"
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "So, I came across your social media presence, and I felt there's actually something we could help you with. We work on personal branding using AI, and I thought it might be relevant to what you're doing."
+       "Realistic because it's built from your footage and voice. On rights, you keep ownership of your face, image and voice, and that goes in the agreement."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Personal branding using AI? What exactly do you mean by that?"
+       "And if people find out it's AI, won't it damage my credibility?"
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Basically, we take some of your existing footage and use it to create an AI clone that looks and speaks just like you. So, even when you're busy, you can still create content without having to record everything yourself."
+       "Is credibility the real risk for you?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Okay, but how realistic is it? I mean, will it actually look and sound like me?"
+       "Yes. My reputation is everything."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Yes, that's the idea. We create the clone using your footage and voice samples, so it represents you. And just to be clear, you always retain the legal rights to your face, your image, and your voice. Those rights remain yours."
+       "Then the rule is: nothing posts without you. What would a clip need to show for you to be comfortable posting it?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Okay, that's good to know. I was actually concerned about the rights part."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "And if people find out it's AI, won't that damage my credibility?"
+       "I'd have to see it first."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Losing credibility is the real risk here, isn't it?"
+       "That's the plan. Instead of explaining on the phone, let me show you on Zoom. Today at 5 or tomorrow at 11?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Exactly. My reputation is everything."
+       "Tomorrow at 11."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Then the rule is simple: nothing posts without your approval. How would you judge whether a clip is good enough to post?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "I'd need to see it first, obviously."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Yeah, absolutely. That's a fair concern. Anyway, rather than explaining everything over a phone call, I think it'll be easier if we connect over Zoom and I show you how it actually works."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Sure, that sounds interesting. How long would it take?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Not very long. We can have a quick discussion and I'll walk you through it. I'll send you the Zoom link on WhatsApp at this same number."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Alright, send it over. I'll check how realistic it looks."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect. I'll send it in a moment. Nice talking to you. See you there!"
+       "I'll send the link on WhatsApp at this number right now. Please reply \"received.\""
       ]
      }
     ],
-    "endState": "Zoom link to be sent on WhatsApp",
-    "lineStart": 572,
-    "lineEnd": 609,
-    "segmentLines": 38
+    "endState": "Zoom booked for tomorrow at 11; link to be sent on WhatsApp and 'received' confirmed",
+    "lineStart": 596,
+    "lineEnd": 629,
+    "segmentLines": 34
    },
    {
     "num": 9,
-    "title": "Doctor who shoots his own videos: honest answer, graceful close",
-    "useItWhen": "Use it when: the prospect already does the work themselves and you must say what is genuinely true.",
+    "title": "Doctor who shoots his own videos",
+    "useItWhen": "Use it when: the prospect already shoots their own videos and the real issue is consistency, not quality.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello! Hi, am I speaking with Dr. \\[Name\\]?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Doctor)",
-      "paras": [
-       "Yes, speaking. Who's calling?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Hey, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. So, this is a cold call, but I promise this won't be a typical sales call. We're looking at helping professionals build their personal brands with the help of AI. I wanted to understand something from you. What's the biggest challenge you face when it comes to creating content?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Doctor)",
-      "paras": [
-       "Actually, I started doing it just for fun in the beginning. I wasn't really thinking about personal branding or anything serious."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Oh, I see! And how about now? Are you seriously thinking about building your personal brand?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Doctor)",
-      "paras": [
-       "Yes, definitely. I think this is the right time. We actually have two pharmaceutical companies as well, so there's a lot of scope. But AI is relatively new, and I feel we should be more effective in how we approach content creation."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Can I be completely honest with you? If you have the time and you're comfortable shooting your own videos, there's honestly nothing better than that. No AI in the world can replace your originality. But at the same time, that shouldn't mean your content becomes inconsistent."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Doctor)",
-      "paras": [
-       "That's true. But I'm already shooting videos myself. What difference would you actually make?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "That's a fair question. It's not just about your camera quality or how you're shooting the video. It's really about the content itself, how it's structured, what you're communicating, and how consistently you're reaching your audience. That's where we can help you."
+       "Hello, Dr. Name? This is Name from Company Name. A cold call, but not a typical sales one. What's your biggest challenge with content?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "My son shoots and edits everything. We don't really need anyone else."
+       "I started for fun. Now I want to take it seriously. We also have two pharma companies."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "It seems like the system already works at home, so an outside team feels unnecessary — correct?"
+       "Honestly, if you enjoy shooting your own videos, nothing beats that. AI can't replace your originality. What worries you is consistency, right?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Correct. Why complicate it?"
+       "My son shoots and edits everything. We don't need anyone."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "How many videos a month actually get posted, consistently?"
+       "That's a good setup. How many videos got posted last month?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Honestly… some months, none.",
-       "Okay, I understand. But I'd like to think about it before making a decision."
+       "Honestly… some months none."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Absolutely. If everything we've discussed makes sense to you, when do you think you could give me a yes or a no?"
+       "So it works when you have time, and nothing moves when you don't?"
       ]
      },
      {
-      "speaker": "Speaker 2 (Doctor)",
+      "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Definitely. Give me a little time to consider it, and I'll let you know."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Sure. And I'd suggest just one thing: even if you don't choose to work with us, that's completely fine. But please keep creating content. Be consistent with it. That's what matters most."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Doctor)",
-      "paras": [
-       "Absolutely. Thank you for the suggestion."
+       "True. I'd like to think about it."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "All right. Thank you so much. It was nice talking to you."
+       "Sure. What part do you want to think about: whether it's needed, or whether it's worth it?"
       ]
      },
      {
-      "speaker": "Speaker 2 (Doctor)",
+      "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Same here. Thank you. Bye!"
+       "Whether it's needed."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Let me make that easier. Give me 15 minutes and I'll review your last three months and tell you honestly what's missing. If the answer is \"nothing,\" I'll say so."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Okay, that I'd do."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Thursday evening, 6?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Fine."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Booked. And whatever you decide, keep creating. Consistency matters most."
       ]
      }
     ],
-    "endState": "no decision date given; warm exit",
-    "lineStart": 610,
-    "lineEnd": 649,
-    "segmentLines": 40
+    "endState": "15-minute review booked for Thursday evening at 6",
+    "lineStart": 630,
+    "lineEnd": 667,
+    "segmentLines": 38
    },
    {
     "num": 10,
-    "title": "Five days to decide, and \"what if they say no?\"",
-    "useItWhen": "Use it when: the prospect wants to consult someone before committing.",
+    "title": "Five days to decide, community approval",
+    "useItWhen": "Use it when: the prospect wants to consult their community before committing and needs a fair example to show them.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello, am I speaking with \\[Person A\\]? My name is \\[Name\\], calling from \\[Company Name\\]."
+       "Hello, Person A? This is Name from Company Name. Can you hear me clearly?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, speaking."
+       "Yes, go ahead."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Is it audible now?"
+       "In one line: we use your existing footage to build an AI version of you so you can publish consistently without recording everything yourself. It doesn't replace you. Does it make sense so far?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yep, yep. I can hear you. Go ahead."
+       "I have a fair idea."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Great. So, what we do is help you build your personal brand using AI. We take your existing footage, understand your communication style, and create an AI version of you that can generate content while maintaining your identity and way of communicating. This means you don't have to be in front of the camera every single time you want to put something out. We can help you create content more consistently, reach your audience, and build your online presence without having to spend all your time recording videos."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "The idea isn't to replace you or your originality. It's to make content creation easier and more consistent, while you focus on your actual work."
+       "Good. When do you think you'd decide?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yep, yep. I understand. I think I've got a fair idea of what you're offering."
+       "Five days. I need to talk to my community. They'll probably say AI isn't authentic."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Perfect. I think I've given you enough information to understand what we're trying to do and how we can help. I just want to know one thing: by when do you think you'll be able to make a decision? Because, you know, we often say we'll think about it, but that thinking gets postponed and just keeps happening."
+       "Their trust matters to you more than the tool."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yeah, I understand what you mean. Probably five days should be good enough."
+       "They've supported me from the start."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Okay, that's fair. So, what's happening during those five days? Do you need to discuss it with someone?"
+       "What would they need to see in one example to judge fairly?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, actually. I need to speak with my community because they're the ones who keep track of my progress. I'll have a word with them and then get back to you."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "And to be honest, my community will probably say AI content isn't authentic."
+       "Something that sounds like me."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "It sounds like their opinion matters more than the result — am I right?"
+       "Then don't ask them in theory. Let me make one clip, from your footage, so they hear you. Can we do a 15-minute call tomorrow so I understand what you'd like to say?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "They've supported me from the start. Their trust matters."
+       "I suppose that's better."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "What would they need to see in one example to judge it fairly?"
+       "Tomorrow 5 pm?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Something that actually sounds like me. Then they'd listen."
+       "Okay."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I have one question for you. What if they say no? What if they tell you that you shouldn't go ahead with this?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "No, I don't think they'll say that. I think once they understand my perspective, they'll probably be okay with it. So, I don't really see a reason why they would object."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "All right. So, you feel they'll understand your decision once you've explained it to them?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, I think so. But let me speak with them first. I don't want to commit to anything before having that conversation."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Sure, absolutely. Have that discussion and see how things go. Thanks for your time."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "All right. Thank you."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Thank you so much. Take care."
+       "And let's keep day five as our decision call. I'll book it now."
       ]
      }
     ],
-    "endState": "five-day decision date",
-    "lineStart": 650,
-    "lineEnd": 689,
-    "segmentLines": 40
+    "endState": "15-minute call tomorrow at 5 pm booked; day-five decision call kept",
+    "lineStart": 668,
+    "lineEnd": 705,
+    "segmentLines": 38
    },
    {
     "num": 11,
-    "title": "Ten years with no social media, and not bringing the doctors in yet",
-    "useItWhen": "Use it when: the business has no presence at all and wants to pull senior people into the next call.",
+    "title": "Ten years without social media",
+    "useItWhen": "Use it when: the business has no presence at all, referrals carry it, and slow months are the gap to fill.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello! My name is \\[Name\\], and I'm calling from \\[Company Name\\]. This is a cold call, but I just want to tell you one thing: your competitors probably look smarter than you online, and I think I can help fix that."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Would this be a good time to talk if I only need two minutes of your time?"
+       "Hello, this is Name from Company Name. It's a cold call. Two minutes?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Okay, sure. Go ahead."
+       "Go ahead."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Great! Just wanted to ask you something. Does your business currently have any social media presence?"
+       "Does the business have any social media presence?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "No, not yet."
+       "No. We never figured out what to post."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Oh, is there any particular reason you haven't started?"
+       "For how long?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Honestly, we haven't had a proper content strategy. We never really figured out what to post or how to manage it."
+       "More than ten years. Referrals carried us."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Right. And don't you think that affects your business in some way?"
+       "That's a strong run. What happens in the months when referrals slow?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Maybe, but we've been managing things through our existing network and referrals, so it hasn't really been a priority."
+       "Nothing. Slow months stay slow."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I understand. But how long has it been like this? Have you been operating without any social media presence for quite some time?"
+       "So referrals are steady, but nothing fills the gaps."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, it's been more than ten years. We've never really focused on it."
+       "Yes. Should I bring in our doctors?"
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "More than ten years! I'm sure there must have been some business opportunities you've missed simply because people couldn't discover you online. Anyway, when would you be available for a discussion? I'd like to show you how we could help."
+       "Not yet. First let me show you a strategy you can accept or reject. Then bring the doctors if it makes sense."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Okay, but who exactly would I be speaking with? Should I involve our doctors as well?"
+       "We've survived ten years without it."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "That's exactly why I'd suggest we don't jump into that conversation just yet. Even if you bring your doctors into the discussion, what would we talk about? I haven't shown you the strategy or explained what we're proposing."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "So, I think it would make much more sense if you joined me on a Google Meet first. I'll walk you through the strategy, explain how we can help, and then you can decide. You can even tell me, \"No, \\[Name\\], I don't think this makes sense for us. We'd rather continue the way we've been doing things.\""
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Wouldn't that be a more meaningful conversation than asking you to make a decision right now without having enough information?"
+       "You have, and you may well continue. I'd only show where the slow months could be filled. Is that unreasonable?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "We've survived ten years without social media. I still don't see why we'd need it now."
+       "No. Next week would work."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "You've run ten years without it, so it feels unnecessary — what would change that?"
+       "The 27th or the 28th?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Exactly. Referrals have carried us this far."
+       "The 28th."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "How are slow months covered today — what fills the gap when referrals dry up?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Honestly, nothing. Slow months are just slow.",
-       "Yeah, that sounds reasonable. I think I can do it next week."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect. Would the 27th or 28th work better for you?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "I think the 28th should be fine — I want to see the strategy first."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Great, let's plan for the 28th, then. I'll share the meeting details with you."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Okay, sounds good. Thank you."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "All right, thanks. Take care!"
+       "The 28th at 11 am. Details on WhatsApp now."
       ]
      }
     ],
-    "endState": "meeting on the 28th",
-    "lineStart": 690,
-    "lineEnd": 737,
-    "segmentLines": 48
+    "endState": "Meeting on the 28th at 11 am booked",
+    "lineStart": 706,
+    "lineEnd": 747,
+    "segmentLines": 42
    },
    {
     "num": 12,
-    "title": "\"What's colder than my call is your online presence\"",
+    "title": "\"Colder than my call is your online presence\"",
     "useItWhen": "Use it when: you need a bold, funny pattern interrupt and a prospect who is already amused.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello! Hi, am I speaking with Mr. \\[Name\\]?"
+       "Hi, Mr. Name? This is Name from Company Name. It's a cold call, but honestly, what's colder than my call is your online presence. Do you still want to hang up?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, speaking."
+       "Ha, no. Go ahead."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. This is a cold call, but honestly, what's colder than my call is your online presence! I'm someone who can help you stop burning more money into your business without getting the online visibility you need. So, would you still choose to disconnect the call?"
+       "You have no real presence online. Any reason?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "No, no, no! I need you. Go ahead!"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Haha, alright! Let me ask you something. You don't really have any social media presence at the moment, correct?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Correct. We haven't really started anything."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Any particular reason why you never started earlier?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Honestly, I never felt the necessity. Most of my work came through existing clients and referrals."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "I see. And how long have you been practising?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Around seven or eight years now."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Seven or eight years! That's quite some time. Imagine how much opportunity you've had to build your personal brand during those years. Anyway, it's never too late to start."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "True. I suppose I should have started earlier, but there's no point thinking about that now."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "I don't believe posting is going to change my practice, though."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "It sounds like you're thinking this is just posting for the sake of posting — am I right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Exactly. Everyone says post more."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Posting more isn't the plan. What happens today when a new patient searches for you and finds nothing — where does that patient go?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Probably to whoever shows up first."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Exactly! So, if you feel this is something that could help you and you're positive about exploring it, I'd like to set up a quick call with you. How does around 1:30 sound?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yeah, yeah, I'll be available at 1:30 — show me how we'd fix the search problem first."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect. We can have a proper discussion and take things forward accordingly."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Okay, that works."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "All right, great talking to you. See you at 1:30, then!"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yeah, thank you. Thank you. Bye!"
-      ]
-     }
-    ],
-    "endState": "call at 1:30",
-    "lineStart": 738,
-    "lineEnd": 777,
-    "segmentLines": 40
-   },
-   {
-    "num": 13,
-    "title": "\"We've heard it all before\": credibility gap, research first",
-    "useItWhen": "Use it when: the prospect is sceptical and proud of what they have already achieved.",
-    "blocks": [
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Hello! Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. I just wanted to point out something. Your credibility and your online presence don't really match at the moment, and I think I can help bridge that gap. Would this be a good time to talk?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Okay, sure. What is this all about?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "It's regarding personal branding using AI. We help professionals build their online presence and make sure their digital identity reflects the work they're actually doing."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Look, we've heard these kinds of stories many times in the past. People make all sorts of commitments, promise great results, and at the end of the day, the actual results are pathetic. I hope you understand where I'm coming from."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Absolutely, I understand. And I'm not trying to make you any unrealistic promises or scare you into anything. I just want to show you how much potential there is when your actual credibility is represented properly online."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "I'm not scared, to be honest. We have nothing to prove to anyone. There are so many new treatments that we've introduced, and in certain areas of Asia, we practically have a monopoly. We're not the second or third option. We're often the first in the country. You name the politicians we've treated. You name the actors we've treated. We operate at an entirely different level."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "That's actually impressive. And that's exactly my point. What you're telling me about your work sounds incredible, but when someone searches for you online, does your digital presence communicate that same level of credibility? I don't think it does. Your work should be visible online, and someone looking you up should be able to understand the level you're operating at. That shouldn't be missing."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Well, that's a fair point. But I don't want to get into something without understanding what you're proposing."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "And I won't meet people who just want to sell me something and disappear."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "You're probably thinking I'm another agency that will promise results and vanish — am I right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "That's exactly what's happened before."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "What would thorough research need to show you to prove we're different?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Show me you actually understand our treatments. Then we'll talk."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Of course. Here's what I'd suggest. Let me do some thorough research on your brand first. Then we can sit together and have a detailed discussion about how we can help, or whether there's even a genuine opportunity for us to work together. We don't have to force anything. We'll simply explore the possibilities and see what makes sense."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Surely, surely. That's possible. We can definitely have a meeting around five or five-thirty — after your research."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect. Let's plan for around five-thirty, then. I'll coordinate with you and share the meeting details."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "All right, that works."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Thank you so much. Nice talking to you. Bye!"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Thank you. Bye!"
-      ]
-     }
-    ],
-    "endState": "meeting at 5:30 after research",
-    "lineStart": 778,
-    "lineEnd": 811,
-    "segmentLines": 34
-   },
-   {
-    "num": 14,
-    "title": "Medical tourism: fee, invoice and payment link",
-    "useItWhen": "Use it when: a call goes all the way to payment. Note the exact two-step payment script.",
-    "blocks": [
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Hello! Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. I'm not going to sell you any credit cards. I just want to help you get your online presence sorted. I can help you with that. Is this a good time to talk?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, sir. Could you explain the situation a little?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Actually, what we do is help businesses build their online presence using AI."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Sir, we're in the medical tourism business. We guide both international and domestic patients. Could you tell me a little more about what you do?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Yes, absolutely. We'll create an AI clone of you. But before that, where are you currently facing the biggest challenge?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "My confidence isn't really there when it comes to standing in front of a camera and speaking."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "I understand. How many years have you been doing this?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "It's been ten years."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "If you'd started building your personal brand during those ten years, you could have generated significantly more revenue by now. Are you aligned with this idea?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, sir."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "And what exactly are you hoping to achieve through this?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "I belong to a smaller region, and people there need more information about these services. If I can build my own face value and establish my presence in that market, I believe I can take the business further. That's what I'm looking to do."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "So you want to build your personal brand and use your own identity to reach more people in the Northeast. Is that right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, exactly.",
-       "We've been approached by agencies before and nothing changed. Why would this be different?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "It sounds like you've paid for promises before and got nothing — am I right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Exactly. Twice now."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "What would need to happen in the first month for you to feel it was worth it?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "People from my region actually finding us and asking about treatment."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Our fee is ₹\\[Amount\\] per month. Let me know if you have any other doubts about it."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "That's a big monthly commitment though."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "It is — that's why step one is the invoice for your records, and you only pay when you're ready to proceed. If the first month doesn't bring enquiries, you stop."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Okay. Send the invoice first. Then we'll see."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "All right, then. Should I send you the invoice?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, please send it — I'll review it first."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "I'll first share the invoice with you on this same number. That's Step One. Step Two, I'll send you the payment link. All right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "All right."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect — invoice coming right away. Thank you!"
-      ]
-     }
-    ],
-    "endState": "invoice then payment link",
-    "lineStart": 812,
-    "lineEnd": 859,
-    "segmentLines": 48
-   },
-   {
-    "num": 15,
-    "title": "45-year rack business: sample, pro forma invoice, QR code",
-    "useItWhen": "Use it when: the prospect has no reason to trust you yet, so you sell the quality of the work first.",
-    "blocks": [
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Hello, hi! My name is \\[Name\\], and I'm calling from \\[Company Name\\]. You clearly understand business well. But your online presence isn't really doing justice to that. Please don't take it the wrong way, but I think I can help you with that. Is this a good time to talk?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, yes. Go ahead.",
-       "How exactly does this work?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Before I explain that, could you tell me a little about your business?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "We manufacture storage racks and retail display racks—the kind of racks you see installed in supermarkets and superstores."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Got it. If you could solve just one major problem in your business right now, what would it be?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "It's the age of social media, so I simply want to take advantage of it and use it to benefit my business."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "How long have you been running this business?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "It's a 45-year-old business."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "If your social media presence were stronger, how much of an impact do you think that would have on your business?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "It could become twice as big. It could easily grow twofold."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Exactly. And if we still don't start using social media, we'll keep falling behind. We could end up ten years behind the competition."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Exactly."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Let me explain how we work. Basically, you don't have any reason to blindly trust me right now. So first, look at the quality of our work. Based on that, you can make your own decision."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "First, we'll show you a sample. After that, I'll send you a pro forma invoice along with a QR code. If you like what you see and feel it's right, you can make the payment. Once that's done, you'll receive the complete service from us."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "We've been approached by marketing people before. Nothing changed."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "It sounds like you're thinking this will be another promise that goes nowhere — am I right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Honestly, yes."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Then don't trust me today. Judge the sample, that's the point. What would the sample need to show for you to believe the business could double?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "If it looks like our quality looks in real life. Then we'd talk.",
-       "All right. That sounds fair — show me the sample first."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect — you'll see the sample first, then the invoice. Thank you, bye!"
-      ]
-     }
-    ],
-    "endState": "sample first, then invoice and QR code",
-    "lineStart": 860,
-    "lineEnd": 899,
-    "segmentLines": 40
-   },
-   {
-    "num": 16,
-    "title": "Skin clinic: immediate Google Meet",
-    "useItWhen": "Use it when: the prospect admits they cannot manage the clinic and content at the same time.",
-    "blocks": [
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. This is a cold call, and you can hang up within 30 seconds if you feel I'm sounding stupid. But here's the thing: people don't necessarily trust you when they come across your business online, and I think I can help fix that. I hope this is a good time to talk."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, yes. Go ahead."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "It's regarding personal branding using AI. You have a skin clinic here, right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, that's right."
+       "I never felt the need. Referrals."
       ]
      },
      {
@@ -2711,268 +1736,422 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I've been practising here for three years. It's been three years now."
+       "Seven or eight years."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "And in these three years, why haven't you done anything about building your personal brand?"
+       "Strong. So here's the question: when a new patient searches your name and finds nothing, where do they go?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "It's a little difficult to manage both things together. Managing the clinic and creating content takes time, so I haven't really been able to focus on it."
+       "To whoever shows up first."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I understand. But if you don't start building your personal brand now, the impact could become much more noticeable over the next two years. Are you completely serious about taking this forward and actually doing it?"
+       "Exactly. That's the leak I'd like to show you."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, sir. I have to do it. Otherwise, people will go elsewhere."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "But doctors around me who post — I don't think it actually brings patients."
+       "I don't think posting changes my practice."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "It sounds like you've seen others post and get nothing from it — am I right?"
+       "I agree, it isn't about posting more. It's about being found. Can I show you in 15 minutes what a search shows today?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Exactly. Lots of posts, no patients."
+       "Okay. 1:30."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "When someone searches for a skin clinic in this area today, what do they find about you — and where do they go instead?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Probably the bigger hospital that shows up first."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Correct. Then can we quickly connect over a Google Meet?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, go ahead — I want to see what people find when they search."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect. I'll send you the link right away. Thank you!"
+       "1:30. Sending a link now."
       ]
      }
     ],
-    "endState": "immediate Google Meet, prospect sends link",
-    "lineStart": 900,
-    "lineEnd": 933,
+    "endState": "Call at 1:30 booked",
+    "lineStart": 748,
+    "lineEnd": 781,
+    "segmentLines": 34
+   },
+   {
+    "num": 13,
+    "title": "Premium doctor: \"We've heard it all before\"",
+    "useItWhen": "Use it when: the prospect is sceptical and proud of what they have already achieved, and trust must be earned with research first.",
+    "blocks": [
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Hello, this is Name from Company Name. Your credibility is strong, but your online presence doesn't seem to reflect it. Is this a good time?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "What is this about? We've heard all these stories before."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "I understand, and I won't promise results. May I ask what went wrong last time?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "People overpromise, then disappear. We have nothing to prove. We treat politicians and actors, and we're first in the country for several treatments."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "That's impressive, and that's exactly my point. When someone searches for you, does that story show up?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Probably not."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "That gap is what I'd study. I won't meet you until I've done my homework."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Show me you understand our treatments."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "That's the standard I'll hold myself to. Let me send a one-page summary of what I found, and then we meet."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Five or five-thirty works."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "5:30. I'll send the summary two hours before so you can walk in informed."
+      ]
+     }
+    ],
+    "endState": "Meeting at 5:30 booked after research and a one-page summary sent two hours before",
+    "lineStart": 782,
+    "lineEnd": 811,
+    "segmentLines": 30
+   },
+   {
+    "num": 14,
+    "title": "Medical tourism: fee question",
+    "useItWhen": "Use it when: a call goes to the fee question, agencies have burned them twice, and scope must come before price.",
+    "blocks": [
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Hello, this is Name from Company Name. I'm not selling credit cards. I'd like to help your online presence. Is this a good time?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Please explain."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Briefly: personal branding with AI. Where are you struggling most?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Confidence on camera. I'm from a smaller region and people need information about these services."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "So the goal is to become the trusted face for patients in the Northeast?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yes. But agencies promised before. Twice. Nothing changed."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "What would have to happen in the first month for you to say it worked?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "People from my region finding us and asking."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Good, that's measurable. What would the fee be? Let me be honest: it depends on scope, and I don't want to throw a number out before I understand your plan. In the meeting you'll see scope and price together, and you can say no."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "What's the monthly?"
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "If you want a range now, I'll give it. But I'd prefer you judge it against the first-month goal you just described. Fair?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Okay. Show me first."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Tomorrow at 4? I'll share a sample first, and only then an invoice, if you want to proceed."
+      ]
+     }
+    ],
+    "endState": "Meeting tomorrow at 4 booked; sample first, invoice only after scope and price are seen together",
+    "lineStart": 812,
+    "lineEnd": 845,
+    "segmentLines": 34
+   },
+   {
+    "num": 15,
+    "title": "45-year rack manufacturer",
+    "useItWhen": "Use it when: the prospect has no reason to trust you yet, so you sell the quality of the work with a sample first.",
+    "blocks": [
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Hi, this is Name from Company Name. A business that's 45 years old deserves better online visibility. Is this a good time?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "How does it work?"
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "First, tell me what you make."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Storage and retail display racks."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Who are your best customers?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Supermarkets and superstores."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "And if your online presence were stronger?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "The business could double."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "What's stopping it now?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "We've been approached by marketing people. Nothing changed."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "So don't trust me. Trust the work. I'll build a sample for you first. If it looks like your real quality, we talk."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Fair. Show me."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "I'll send the sample in two days. Can we fix 15 minutes on Thursday to go over it?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Thursday at 11."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Booked. If you like it, I'll send a pro forma invoice with a QR code after."
+      ]
+     }
+    ],
+    "endState": "Sample to be sent in two days; review booked Thursday at 11, pro forma invoice and QR code after",
+    "lineStart": 846,
+    "lineEnd": 883,
+    "segmentLines": 38
+   },
+   {
+    "num": 16,
+    "title": "Skin clinic: immediate Meet",
+    "useItWhen": "Use it when: the prospect admits they cannot manage the clinic and content at the same time.",
+    "blocks": [
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Hi, this is Name from Company Name. A cold call. You can hang up in 30 seconds if I sound silly. People don't trust what they find online about clinics, and I think I can help. Okay?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Go ahead."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "You run a skin clinic. How long?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Three years."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Why hasn't branding happened yet?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "It's hard to manage the clinic and content."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Doctors around you post. Does it bring patients?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Not really."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "So the issue isn't posting, it's being the first name someone sees. If someone searches for a skin clinic near you today, where do they land?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "The bigger hospital."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "That's what I'd like to show you. Can we Meet right now for ten minutes?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Okay. Send the link."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Sending now."
+      ]
+     }
+    ],
+    "endState": "Immediate ten-minute Google Meet agreed",
+    "lineStart": 884,
+    "lineEnd": 917,
     "segmentLines": 34
    },
    {
     "num": 17,
-    "title": "\"You're losing thousands of patients\": position as a credible expert",
-    "useItWhen": "Use it when: the doctor agrees with you but cannot meet right now.",
+    "title": "Credible-expert positioning",
+    "useItWhen": "Use it when: the doctor agrees positioning matters but has been pitched it before and cannot meet right now.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, Doctor. My name is \\[Name\\], and I'm calling from \\[Company Name\\]. You're potentially losing thousands of patients simply because you haven't built your online presence properly. And I believe I can help you with that."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Okay. Tell me."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "There's one thing I'd like to ask. Do you agree that patients nowadays tend to choose doctors they can find and learn about online?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, that's true."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Even if you're one of the best doctors, people might not know that if they can't find enough information about you online. And if they don't know about your expertise, they may not choose you. Correct?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, I understand your point."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "So, what's our idea? It's not that we've started aggressive marketing campaigns for doctors. That's not what we're trying to do. We focus on positioning you in a way that establishes you as a credible expert, so patients already feel confident about your expertise before they approach you."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "I've heard this from marketing people before. It never changed anything."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "It sounds like you've been pitched this before and it went nowhere — correct?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Correct. Twice."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "What would positioning have to do in 15 minutes for you to say it was worth it?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Show me what a patient actually sees about me today. Then I'll judge."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "We can show you exactly how all of this works if you can join us for a 15-minute meeting."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "All right, but not right now. I'm a little occupied."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "No problem at all. Just let me know a suitable time."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "It will work anytime after 7 pm."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect — I'll call you after 7. Thank you!"
-      ]
-     }
-    ],
-    "endState": "prospect suggests sometime after 7 PM; no fixed time",
-    "lineStart": 934,
-    "lineEnd": 965,
-    "segmentLines": 32
-   },
-   {
-    "num": 18,
-    "title": "Scheduled meeting, unclear audio, call disconnected",
-    "useItWhen": "Use it when: the line fails. Learn when to stop trying. Scheduled-meeting reconnect, not a first cold call.",
-    "blocks": [
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Hello? Hello, am I speaking with \\[Person A\\]? This is \\[Name\\] calling from \\[Company Name\\]. You had scheduled a meeting with us regarding your centre."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "\\[Unclear audio\\]"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Sorry? Could you say that again?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "\\[Unclear audio\\]"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Hello? Can you hear me?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "\\[Unclear audio\\]"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Hello?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "\\[Call disconnected.\\]"
-      ]
-     }
-    ],
-    "endState": "call disconnected; no contact made",
-    "lineStart": 966,
-    "lineEnd": 987,
-    "segmentLines": 22
-   },
-   {
-    "num": 19,
-    "title": "Large following but dead-end leads",
-    "useItWhen": "Use it when: the prospect confuses followers with patients and needs the branding-versus-ads distinction.",
-    "blocks": [
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Am I speaking with the doctor?"
+       "Hi, Doctor. This is Name from Company Name. Do patients find doctors they can research online first?"
       ]
      },
      {
@@ -2984,324 +2163,303 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "My name is \\[Name\\], and I'm calling from \\[Company Name\\]. You can hang up immediately if you don't need any help increasing the number of leads for your clinic. So, let me know if this is a good time to talk."
+       "Then the best doctor can still be missed if the information isn't there. We don't run aggressive ads. We position you as a credible expert so patients trust you before they walk in."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, yes. Go ahead."
+       "I've heard this from marketing people. It never changed anything."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I noticed you have quite a large following. You've had this account for about one and a half to two years now, right?"
+       "How many times?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes. As a doctor, what I really need is patients. I've been getting a lot of enquiries about consultations, but most of them turn out to be dead-end leads."
+       "Twice."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I understand. For example, if I talk about a doctor who has around 1.5 million followers, she has a lot of authority in the market."
+       "What were you promised?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes."
+       "More patients."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Right. But at the same time, when we evaluate how many people actually visit her clinic from among her followers, it's only a tiny fraction."
+       "I won't promise that. I'd show you what a patient actually sees about you today. Then you judge."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Okay."
+       "After 7 pm."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "And there's a simple reason for that. People can follow you from anywhere, but that doesn't necessarily mean they'll come to your clinic. Correct?"
+       "7:15 or 7:45?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Correct."
+       "7:30."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "So, personal branding is absolutely important, but you cannot directly correlate it with patient footfall. For increasing direct footfall, you have to work with advertisements as well."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "So you're saying branding won't bring patients — then why should I spend on it at all?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "You're probably wondering why pay for anything that doesn't directly fill the clinic, correct?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Exactly. Enquiries that go nowhere waste my time."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Dead-end enquiries are the expensive part, aren't they? What happens to your week when five enquiries book nothing?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Half my slots wasted on people who were never coming.",
-       "Yes, I understand. I'd like to explore how this works and what you can do for my clinic."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Absolutely. Rather than getting into all the details over a phone call, let's connect for a short meeting. I can understand your requirements better and show you how we can approach this."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Okay, that sounds good — show me how you'd approach fewer dead-end enquiries."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect. I'll schedule a meeting and share the details with you."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Sure, all right."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Thank you. Looking forward to speaking with you soon. Have a good day!"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Thank you. You too. Bye!"
+       "7:30 tonight, for 15 minutes. I'll message the link now."
       ]
      }
     ],
-    "endState": "meeting to be scheduled",
-    "lineStart": 988,
-    "lineEnd": 1021,
+    "endState": "Fixed meeting tonight at 7:30 booked for 15 minutes",
+    "lineStart": 918,
+    "lineEnd": 951,
     "segmentLines": 34
    },
    {
+    "num": 18,
+    "title": "Scheduled meeting, call dropped",
+    "useItWhen": "Use it when: the line fails on a scheduled meeting. Recover quickly by WhatsApp instead of retrying blindly.",
+    "blocks": [
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Hello? Am I speaking with Person A? This is Name from Company Name about our scheduled meeting."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "(Silence or unclear audio. Retry once after two minutes. If it fails:)"
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "[WhatsApp within 5 minutes] \"Hi Person A, Name from Company Name. The line dropped as we were about to speak. Would you rather keep today's time, or pick another? I can also do it over a quick call. Reply with 1 or 2: 1) in 30 minutes, 2) tomorrow at the same time.\""
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Thanks for coming back. I'll make sure the audio's clear this time."
+      ]
+     }
+    ],
+    "endState": "Recovery WhatsApp sent within 5 minutes offering the same time in 30 minutes or tomorrow at the same time",
+    "lineStart": 952,
+    "lineEnd": 967,
+    "segmentLines": 16
+   },
+   {
+    "num": 19,
+    "title": "Large following, dead-end leads",
+    "useItWhen": "Use it when: the prospect confuses followers with patients and dead-end enquiries waste their slots.",
+    "blocks": [
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Hello, Doctor? This is Name from Company Name. You can hang up if you don't need more leads. Do you have a minute?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Go ahead."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "You have a large following. What's the actual problem?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Most enquiries are dead ends."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "What does that look like in a week?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Half my slots go to people who never come."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "So followers aren't the problem. The wrong enquiries are."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yes. Then why spend on branding at all?"
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Because branding decides who contacts you, not how many. Let me look at your last ten enquiries and show you what they have in common. Fifteen minutes."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Okay, show me."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Tomorrow at 2?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Fine."
+      ]
+     }
+    ],
+    "endState": "Meeting tomorrow at 2 booked to review the last ten enquiries",
+    "lineStart": 968,
+    "lineEnd": 999,
+    "segmentLines": 32
+   },
+   {
     "num": 20,
-    "title": "World-record coach: a niche audience, reconnect later",
+    "title": "World-record coach: niche audience",
     "useItWhen": "Use it when: the prospect's work is unusual and you need to understand it before pitching.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello! Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. From your current personal branding and positioning, I understood that you help people achieve world records, but honestly, I found it a little confusing. I generally help people with their personal branding, so I wanted to understand your work better. Let me know if this is a good time to talk."
+       "Hi, this is Name from Company Name. I saw your positioning around world records, and I found it a little confusing. I wanted to understand your work. Is it a good time?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Right. Listen, \\[Name\\], I've seen your work. I don't have any problem with it. Your work is good. Actually, I'm a sports person, and I'm now looking to get into coaching."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "I train people who want to attempt world records, like those recognised by the Guinness Book of World Records."
+       "I've seen your work, it's good. I'm a sports person getting into coaching. I train people to attempt records."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "That's interesting. I personally feel this is a very interesting space because there must be so many people who feel they have some unique talent or ability, but they don't necessarily know how to turn it into a recognised record."
+       "Interesting. Most people think they have a talent but don't know how to turn it into a record. Is that your audience?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Exactly. That's what I'm trying to work on."
+       "Yes. Other branding people never understood the niche."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Right. The audience in this niche might be relatively small, but it could be a very effective and relevant audience to reach. These are people who are genuinely interested in achieving something unique."
+       "What would I need to understand about your record-holders to be credible?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, absolutely. You've understood the idea correctly."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "To be honest, I've spoken to branding people before and they never understood the niche."
+       "Each record is a different sport and audience."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "It sounds like generic advice is exactly what you're worried about — am I right?"
+       "Then I'll study three of your record-holders and send you three observations by Thursday. Can we do ten minutes on Friday to react?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Exactly. They all give the same template."
+       "Friday works."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "What would I need to understand about your record-holders before any suggestion would be credible?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "That each record is a different sport, a different audience."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect, perfect. So, let me go through everything once, understand your positioning properly, and then I'll reconnect with you. We can discuss this in more detail when we speak again."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Perfect. That sounds good."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Great. I'll reconnect with you. Thank you!"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, thank you."
+       "Friday at 4. I'll message the invite."
       ]
      }
     ],
-    "endState": "research first, then reconnect",
-    "lineStart": 1022,
-    "lineEnd": 1049,
-    "segmentLines": 28
+    "endState": "Second call booked Friday at 4; three observations to be sent by Thursday",
+    "lineStart": 1000,
+    "lineEnd": 1025,
+    "segmentLines": 26
    },
    {
     "num": 21,
-    "title": "Indian founder: why they keep posting",
-    "useItWhen": "Use it when: the prospect already has a strong presence and the real problem is time and consistency.",
+    "title": "Indian founder with a team",
+    "useItWhen": "Use it when: the prospect already has a strong presence and a team, and the real problem is time and consistency.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello? Hi, how are you doing?"
+       "Hi, this is Name from Company Name. I help Indian founders with personal branding. I looked at your online presence and found less than I expected for the quality of your work. Is this a good time?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, I'm good."
+       "Sure. We have a big audience on YouTube and Instagram."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. I generally help Indian founders build their personal brands. I had a look at your online presence, and initially, I couldn't find much, even though you seem to be doing good work. So I thought I might be able to help you. Let me know if this is a good time to talk."
+       "Then you're ahead of most. What's the hardest part now?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yeah, sure."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "We have a large audience on YouTube and Instagram."
+       "Time and effort to manage everything."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Oh, you've already built a pretty good online presence, then. In that case, help me understand: what challenges are you facing right now?"
+       "Why do you keep building a personal presence at all?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "It takes a lot of time and effort to manage everything."
+       "Authority. People connect with a person more than a company."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I understand. What motivates you to keep building your presence in the online space?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "It helps build authority. Even Elon Musk puts out his own content because, these days, people tend to connect more with a person than just a company or a brand."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Exactly. That's a good example of how people connect with recognisable personalities and characters."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "What we basically do is take your existing video footage and create an AI clone of you from it. This can help you create content without having to spend the same amount of time recording every single video yourself."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Okay, interesting."
+       "Agreed. If you could get the authority without the time cost, would that change things?"
       ]
      },
      {
@@ -3313,19 +2471,7 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "It seems like your team already handles content, so this feels unnecessary — correct?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Correct. We post every week."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "How many hours does your team spend per video — and what gets dropped when deadlines pile up?"
+       "Then the team is the asset. How many hours does a video take them, and what gets dropped when deadlines pile up?"
       ]
      },
      {
@@ -3337,275 +2483,268 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "So, could you give me a suitable time when you can join a 15-minute meeting? We can discuss all of this in more detail."
+       "So the bottleneck is you being on camera, not the team. I'd like to show you how your existing footage could produce videos without new recording. Fifteen minutes."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Approximately 3:30 or 4:00 — I want to see how much time this actually saves."
+       "3:30 or 4:00. I want to see how much time it saves."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Perfect — let's say 3:30. I'll send the invite. Thank you!"
+       "3:30. Invite on WhatsApp now."
       ]
      }
     ],
-    "endState": "meeting around 3:30 or 4:00",
-    "lineStart": 1050,
-    "lineEnd": 1087,
-    "segmentLines": 38
-   },
-   {
-    "num": 22,
-    "title": "Hospital: organic zero hurts performance marketing too",
-    "useItWhen": "Use it when: the prospect wants to run ads but has no organic foundation.",
-    "blocks": [
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Hi, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. I'll keep this very quick. I've looked at your online presence, and honestly, it gives the impression that your hospital isn't getting the credit it deserves for the work you do. Now, if that's not the case and you'd like to correct that perception through your social media presence, I'm someone who can help you. Let me know if this is a good time to talk."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yeah, yeah. Please send me the details."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Okay, great. So, this is basically personal branding using AI. We create an AI clone of you and use it to produce videos. Is there any particular reason why you haven't built much of a social media presence until now?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "We don't really have the time to create videos. We were actually looking to get into performance-based marketing only."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "I understand. But if your organic presence is practically zero, that can affect your performance marketing as well. Because at the end of the day, the idea is not to burn money, right? If you simply run advertisements without building a foundation, you could end up spending money without getting the results you're looking for."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Understood. That makes sense."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Our management won't approve extra marketing spend right now."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "The idea might be fine — it's the approval that blocks it, right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes. Everything needs sign-off."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "What would the hospital need to see before approving a test?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Proof it brings patients, not just likes."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "So, you're interested in exploring this now, right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, we are."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Okay. Could you give me 15–20 minutes whenever you're free? We can sit together and discuss how this would work for your hospital."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "I'm heading out for my OPD, so would 9 o'clock work for you? I need to see if ads without organic really waste money."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "I'll coordinate with you on WhatsApp, and we can finalise the timing there."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Sure, sure. Even 10 or 10:30 would be fine. Whatever works, just message me and I'll be available."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Done. Wonderful. I'll coordinate with you on WhatsApp. See you then!"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Sure."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Thank you so much. Bye!"
-      ]
-     }
-    ],
-    "endState": "timing to be finalised on WhatsApp",
-    "lineStart": 1088,
-    "lineEnd": 1121,
+    "endState": "Meeting at 3:30 booked",
+    "lineStart": 1026,
+    "lineEnd": 1059,
     "segmentLines": 34
    },
    {
-    "num": 23,
-    "title": "Boosted posts, 20 years of experience",
-    "useItWhen": "Use it when: the prospect defends their follower count and you need to redirect to authority.",
+    "num": 22,
+    "title": "Hospital: no organic hurts performance marketing",
+    "useItWhen": "Use it when: the prospect wants to run performance marketing but has no organic foundation, and management needs proof first.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello, my name is \\[Name\\], and I'm calling from \\[Company Name\\]. I'll keep it very quick. I have your Instagram page in front of me right now, and initially, it looks like some of your followers might be inorganic. I'm someone who helps people grow organically on social media. If that's something relevant to you, let me know if this is a good time to talk."
+       "Hi, this is Name from Company Name. I'll be quick. Your online presence doesn't reflect the work the hospital does. Is this a good time?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "They're not followers I've just purchased or added by spending money. Whatever you see there, including every follower there, they're all organic."
+       "Send me the details."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I understand. But it took me barely a minute to notice that you boost posts from your profile. And the reason is quite simple. I saw posts that had a lot of views but didn't have the engagement you'd normally expect with those views. That's exactly the kind of pattern you can see when posts are boosted."
+       "I will. Before that, why hasn't the hospital invested in social media?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I spend around ₹2,000–₹3,000 a month just to get followers. If you don't do even that much, you practically become invisible on Instagram."
+       "No time for videos. We want performance marketing."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I get your point. How long have you been practising?"
+       "Performance marketing works best when there's something for people to find. If your organic presence is zero, ads can end up renting traffic that doesn't convert. What happens to the people who click and then Google you?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Almost 20 years."
+       "Makes sense. But management won't approve extra spend."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Twenty years! That's a lot of experience."
+       "Who decides, and what do they need to see?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "This market is getting very crowded and confusing. There are people who have lost weight themselves and now claim to be dietitians. I don't even know what to say about everything that's happening in the market. It's just chaotic."
+       "Proof it brings patients, not likes."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I completely understand. And that's exactly why you need to focus on the authority you've built over the years. There is an audience out there that doesn't want to go to just any Tom, Dick, and Harry for advice or follow random diet plans. They want to consult an actual expert."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "That audience exists, but it doesn't necessarily have access to you right now. We need to bridge that gap. That's essentially what we help you do."
+       "Then let me prepare a one-page comparison with your hospital's current search results for you to take to management. Fifteen minutes first, so it fits your case."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Makes sense. Makes sense."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "I've tried boosting for years. It still doesn't bring walk-ins."
+       "I'm heading to OPD. 9 would work, or 10:30."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "It sounds like you've spent on boosts and watched enquiry quality stay poor — correct?"
+       "10:30 tomorrow. I'll confirm on WhatsApp tonight."
+      ]
+     }
+    ],
+    "endState": "Meeting tomorrow at 10:30 booked; one-page comparison for management to be prepared",
+    "lineStart": 1060,
+    "lineEnd": 1089,
+    "segmentLines": 30
+   },
+   {
+    "num": 23,
+    "title": "20 years of experience, boosting for followers",
+    "useItWhen": "Use it when: the prospect defends boosting and follower counts, and you need to redirect to authority built over 20 years.",
+    "blocks": [
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Hi, this is Name from Company Name. I help people grow organically, and I wanted to understand your page. Is this a good time?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Correct. Followers grow, clinic doesn't."
+       "Go ahead."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "When ten new followers arrive, how many enquiries reach the clinic that week?"
+       "You've clearly put effort in. How do you grow it today?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Maybe one. And it's usually out of city."
+       "I spend ₹2,000–3,000 a month on boosts. Without that you're invisible."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "So, whenever you're free for around 15–20 minutes, we can hop on a call and discuss this properly. Would tomorrow morning work for you?"
+       "That's a fair read. What do the boosts bring to the clinic?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, tomorrow morning should be fine — I want to see how we'd reach people who actually visit this clinic. Let's connect then and take it forward."
+       "Followers grow, clinic doesn't. Maybe one enquiry per ten new followers, and it's usually out of city."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Perfect — tomorrow morning it is. I'll send the invite first. Thank you!"
+       "So the money buys reach, but not the right people."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Exactly. The market is chaotic. Anyone who lost weight calls themselves a dietitian."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "And you have 20 years behind you. That's the difference people can't see yet. Would it help to be found by people who want an expert, instead of anyone?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Makes sense."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Let me show you how to reach people who actually visit your clinic. Tomorrow morning, 10?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Fine."
+      ]
+     }
+    ],
+    "endState": "Meeting tomorrow morning at 10 booked",
+    "lineStart": 1090,
+    "lineEnd": 1121,
+    "segmentLines": 32
+   },
+   {
+    "num": 24,
+    "title": "Inbound lead: agency without clients",
+    "useItWhen": "Use it when: an inbound prospect says they win on quality but cannot explain how a buyer would know that.",
+    "blocks": [
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Hi, Person A, this is Name. You messaged me that you're not getting clients. Tell me more."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "We do design, AI automation and development. We have a team but not the right clients."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Who do you serve?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Everyone."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Four shops sell the same apple. You say yours has better quality. When does the customer learn that?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Only after buying."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "So quality can't be your first impression. What does the client see before they call you?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Probably nothing different."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "That's the problem to solve: the first impression. We tried positioning consultants too, right?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yes. An expensive report and nothing changed."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "What would success look like this time?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Clients coming to us knowing why we're different."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Let's meet for 20 minutes and I'll bring three positioning options for you to react to. Not a report."
       ]
      },
      {
@@ -3613,285 +2752,40 @@
       "paras": [
        "Sure."
       ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Thursday 4 pm. I'll send the invite."
+      ]
      }
     ],
-    "endState": "call tomorrow morning",
+    "endState": "Meeting booked Thursday at 4 pm with three positioning options to react to",
     "lineStart": 1122,
-    "lineEnd": 1157,
-    "segmentLines": 36
-   },
-   {
-    "num": 24,
-    "title": "Inbound lead: the Apple shop analogy for differentiation",
-    "useItWhen": "Use it when: a prospect says they win on quality but cannot explain how a buyer would know that. Inbound enquiry, not a cold call.",
-    "blocks": [
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Hi, \\[Person A\\], this is \\[Name\\]. I got a message from you saying that you run a company called \\[Company Name\\] and that you're not getting clients. Can you tell me a little more about it?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "We provide graphic design, AI automation, development, and app development services as well. The main problem is that we have a complete team, and everyone is ready to work, but we're not getting the right clients."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Do you have a specific niche?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "No, we cater to everyone."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Who do you think your competitors are?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "There are quite a few agencies offering similar services."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Correct. And how do you differentiate yourself from those competitors?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "We focus on quality."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Let me give you an example. Imagine someone has four different shops where they can buy an Apple. If you tell them that your shop offers better quality, will they know that before buying the Apple or only after they've experienced it?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "They'll know after experiencing it, right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Exactly. So, when you say your quality is better, when does the customer actually get to know that?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Only after they start working with us."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Exactly. But that's not where your problem is. Your problem is that you're not getting the opportunity to work with those customers in the first place. Correct?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Correct."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "So, you need to think about what makes your way of selling different. Are you selling your services in the same way as a hundred other agencies?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "If the answer is yes, and you're approaching clients in exactly the same way as everyone else, then why should they choose you?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "That basically means you don't currently have a clear differentiating factor. Correct?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Correct. I understand."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "And that also means you need to create a differentiating factor. Right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Right."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "That's exactly what we can work on. We need to understand your positioning, identify what makes your agency different, and communicate that clearly to the kind of clients you want to attract. Otherwise, you'll continue competing with every other agency on the same points."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Okay, that makes sense. I'd like to understand this better."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "We've tried positioning consultants before. It never changed our client flow."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "An expensive report that changed nothing — that's what happened last time, isn't it?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Exactly. Expensive report, nothing changed."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "What would need to be different this time for you to judge it worked?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Clients coming to us knowing why we're different — not us chasing everyone."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect. Let's schedule a short meeting where we can go through your business, understand your current approach, and discuss how we can help you position the company better."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Sure, that works. So, how do we go about creating that?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Great. I'll coordinate with you and share the meeting details. Thanks for your time, \\[Person A\\]."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Thank you. Speak to you soon."
-      ]
-     }
-    ],
-    "endState": "meeting to be scheduled",
-    "lineStart": 1158,
-    "lineEnd": 1207,
-    "segmentLines": 50
+    "lineEnd": 1159,
+    "segmentLines": 38
    },
    {
     "num": 25,
-    "title": "Protein powder: email becomes a sample pack",
-    "useItWhen": "Use it when: the prospect asks for a brochure and you can offer a better experience instead.",
+    "title": "Protein powder: sample pack",
+    "useItWhen": "Use it when: the prospect asks for a brochure and sample requests usually go nowhere without follow-through.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello? Hello, \\[Person A\\]. How are you doing?"
+       "Hello, Person A? This is Name from Company Name. We've launched a fermented-yeast protein, and I wanted to ask whether you'd stock it in your pantry."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I'm fine. Who is this?"
+       "Email me a brochure."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I'm \\[Name\\]. I'm calling you from \\[Company Name\\]."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Okay."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Sir, we've launched a new protein powder, and I wanted to check whether you'd be open to having it in your pantry."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Can you send me an email or a brochure?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Absolutely. I'll send you an email. Is there anything specific you'd like me to include?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "No, no. Whatever you want to market, just include the specifications of the new product."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Sure, I'll send you all of that. But can I do something a little better than just sending an email, if that's okay with you?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Tell me."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Can I send you a sample pack so you can actually try the product? After all, what could be better than experiencing the product yourself? What do you think?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "You can send the samples to our official address — we'll try it ourselves first."
+       "Happy to. Can I go one better and send a sample pack so you can try it?"
       ]
      },
      {
@@ -3903,483 +2797,31 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "It sounds like most samples end up on a shelf and forgotten — am I right?"
+       "What makes one stay on the shelf?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Exactly. There's no follow-through."
+       "Customers reordering."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "What would this product need to prove in your pantry for it to stay on the shelf?"
+       "Fair. It's gut-friendly, lactose-free, gluten-free, with no artificial sweeteners or added preservatives. How many samples would help?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Customers actually reordering. That's the only test."
+       "One or two, to our official address."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Thank you so much. That sounds amazing! Just to give you a quick overview, it's a fermented yeast-based protein. It's gut-friendly, lactose-free, contains no artificial sweeteners, has no added preservatives, and is gluten-free."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "How many samples would you like me to send?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Maybe one or two."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Amazing. Would you prefer that I coordinate with you over email or WhatsApp?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "WhatsApp is fine as well. You already have my number."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect. I'll send you a WhatsApp message, and we'll coordinate everything from there."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "All right."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Thank you so much, sir. Have a nice day!"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Thank you. You too."
-      ]
-     }
-    ],
-    "endState": "samples to official address, coordination on WhatsApp",
-    "lineStart": 1208,
-    "lineEnd": 1251,
-    "segmentLines": 44
-   },
-   {
-    "num": 26,
-    "title": "Malt drink protein: get the relevant contact",
-    "useItWhen": "Use it when: a warm yes needs to be turned into a concrete next action.",
-    "blocks": [
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Good afternoon! How's it going? This is \\[Name\\]. I'm calling from \\[Company Name\\]."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "I'm doing well. How can I help you?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Do you remember that amazing malt drink we used to have during our childhood? Well, we're actually launching a new flavour called \\[Product Name\\] Protein."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "It's a fermented yeast-based, gut-friendly protein. It doesn't contain artificial sweeteners or added preservatives, and it's also gluten-free."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Protein by itself is great, but we wanted to take it a step further by combining protein with fibre, because most of us don't get enough fibre in our daily diet."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "I wanted to check whether you'd be open to keeping this product in your pantry."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "A hundred percent. We're open to that."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "We've tried protein products before. They don't move off the shelf."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "It sounds like shelf products have burned you before — am I right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes. Dead stock is our risk, not yours."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "What would need to happen in the first month for this one not to become dead stock?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Stores reordering without us pushing."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Amazing! Can I make the process a little easier? If you could share a contact number, I can probably get in touch with the relevant person directly and take things forward myself."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Sure, I can help you with that — I'll find the right person for stock."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect. Thank you so much. Have an amazing day!"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Thank you. You too."
-      ]
-     }
-    ],
-    "endState": "referral contact to be shared",
-    "lineStart": 1252,
-    "lineEnd": 1279,
-    "segmentLines": 28
-   },
-   {
-    "num": 27,
-    "title": "Dubai influencer marketing: Thursday at 3 p.m.",
-    "useItWhen": "Use it when: the prospect is open but has no immediate need. Ask which half of the day suits them.",
-    "blocks": [
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Hello, am I speaking with \\[Person A\\]?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, speaking."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Hi, this is \\[Name\\]. This is a cold call. We run an influencer marketing and talent management company in Dubai. I wanted to find out whether you're currently looking for influencers or planning any campaigns that we might be able to help you with."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Not at the moment, but I'm open to understanding what you do."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Not a problem at all. Just to make things a little easier, would you be open to a 15-minute conversation? I can show you the kind of creators we work with, and then you can decide whether our services are relevant to your requirements."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Sure. When would you be available?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Honestly, we've been burned by agencies promising creators and delivering nobody."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "It sounds like creators were promised and never delivered — am I right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Exactly. Twice."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "What would creators need to show in 15 minutes for you to take it seriously?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Real creators who fit our audience. Then I'll listen."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "When do you think you'd be free for a call? Would the first half of the day or the second half work better?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "The second half would be better."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "All right. I'll send you a calendar invitation for 3 p.m. on Thursday. Does that work for you?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, that works — I want to see the creators before deciding."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Lovely. I'll send the invitation across. It was great speaking with you. Talk soon!"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Thank you. Speak soon."
-      ]
-     }
-    ],
-    "endState": "calendar invite for Thursday 3 p.m.",
-    "lineStart": 1280,
-    "lineEnd": 1309,
-    "segmentLines": 30
-   },
-   {
-    "num": 28,
-    "title": "Paddle follow-up: year-end freeze, book next week",
-    "useItWhen": "Use it when: a known prospect says everything is frozen. Aim for the introduction, not the business.",
-    "blocks": [
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Is that \\[Name\\] speaking? We spoke a while back. You were playing paddle when I cold-called you. Is this a good time to speak?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yeah, tell me."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "So, we run an influencer marketing and talent management company out of Dubai. I wanted to find out whether you guys are currently looking for any kind of influencer marketing or talent management services."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "As of now, we're at the end of the year, and I think everything is frozen."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Even next week will be frozen. I don't see the point of a call."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "It sounds like any call right now feels pointless because budgets are locked — am I right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Exactly. Nothing moves for weeks."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "What would make a 15-minute intro worth it even in a freeze — seeing the talent before budgets reopen?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "If it's really only introductions, okay."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Of course, 100%. I understand. There's probably nothing much that's going to happen right now. The thing is, I don't expect to get your business today through a cold call. My hope with this conversation is to see if we can schedule a quick 15-minute call, introduce you to the talent I work with, and see whether that might even be relevant to you. Does that make sense?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Okay, we can do it next week, if possible."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "100%. Next week works. When do you think would be the best time for you?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Monday, would be all right."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Would the second half of the day work for you?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yeah, that would be perfectly all right — introductions only, remember."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Can I get your email address so I can send you a calendar invitation?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "It's \\[Email Address\\]."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "All right, awesome. I'll see you on Monday afternoon, then. All right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yeah."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect — Monday afternoon, invite coming. Thank you so much!"
-      ]
-     }
-    ],
-    "endState": "meeting proposed for Monday afternoon; calendar invite to be sent",
-    "lineStart": 1310,
-    "lineEnd": 1347,
-    "segmentLines": 38
-   },
-   {
-    "num": 29,
-    "title": "Transparent pricing, and \"the best cold caller ever\" invite title",
-    "useItWhen": "Use it when: they say they already work with an agency, and you want to personalise the calendar invite.",
-    "blocks": [
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Hello?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes, who is this?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "\\[Name\\]. I'm calling from \\[Company Name\\]. It's a cold call. Do you have a second?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Where are you calling from?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "\\[Company Name\\]. We're a talent management company. We represent some top creators, including \\[Creator 1\\], \\[Creator 2\\], and \\[Creator 3\\]."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "We work with an agency. Any activity that we do will have to go through them."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Can I give you the icing on the cake?"
+       "I'll send two. Can we fix a ten-minute call in a week to hear your honest feedback and talk about a small trial order?"
       ]
      },
      {
@@ -4391,79 +2833,309 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "One of the models we've introduced addresses a problem most brands face: they don't really know how much they're paying the creator. So we've introduced something called transparent pricing. Basically, you never pay us directly; you always pay the creator, and the creator pays us. Think of us like brokers in real estate. The brand never overpays."
+       "Which day next week?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Our agency already handles pricing. They won't like this."
+       "Tuesday."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "It sounds like going around your agency is the real concern — am I right?"
+       "Tuesday at 3. I'll confirm on WhatsApp."
+      ]
+     }
+    ],
+    "endState": "Two samples to the official address; follow-up call booked Tuesday at 3",
+    "lineStart": 1160,
+    "lineEnd": 1193,
+    "segmentLines": 34
+   },
+   {
+    "num": 26,
+    "title": "Malt-style protein: find the right buyer",
+    "useItWhen": "Use it when: a warm yes needs to become a concrete next action with the real stock decision-maker.",
+    "blocks": [
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Good afternoon! This is Name from Company Name. We're launching a new protein with fibre, from a fermented yeast. It's gluten-free with no artificial sweeteners. Would you consider it for your pantry?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Exactly. They control everything."
+       "Open to it. But protein products don't move off our shelf."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "How would you even know what you're overpaying today if the numbers never reach you?"
+       "What makes a product move?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "We don't. That's the problem with every agency."
+       "Stores reordering without us pushing."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Then let's make that the test. Who owns stocking decisions?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "So, what we can do is, you can email me your details."
+       "I'll find the right person."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Absolutely. I'll send you an email immediately. But what I'd really like to do is make sure the information I send is actually relevant to you. What often happens with emails is that people receive a lot of random information, and it's difficult to know what's useful."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "What I'd recommend is that we have a quick 15-minute call. I can put together something more specific for you, so when I send the email afterwards, it'll be relevant to your requirements. Does that make sense?"
+       "Could you share their number, or introduce us? If you tell me a day, I'll call them with your name in the first line."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yeah, that does. And I'm happy to get on a 15-minute call. Can we do this sometime in the second half?"
+       "Thursday."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Perfect. How about Tuesday at 2 p.m.?"
+       "Thursday morning. I'll message you the one-line intro to forward."
+      ]
+     }
+    ],
+    "endState": "Referral intro agreed for Thursday morning; one-line intro to be messaged to the contact",
+    "lineStart": 1194,
+    "lineEnd": 1219,
+    "segmentLines": 26
+   },
+   {
+    "num": 27,
+    "title": "Dubai influencer marketing",
+    "useItWhen": "Use it when: the prospect is open but has no immediate need, and agencies have promised creators before.",
+    "blocks": [
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Hello, Person A? This is Name from Company Name. A cold call. We run influencer marketing and talent management in Dubai. Are you planning campaigns?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "That works — second half is better for me."
+       "Not now, but tell me what you do."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Is there anything specific you'd like me to put in the calendar invite title so you don't miss it?"
+       "What's gone wrong with agencies before?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "They promised creators and delivered nobody. Twice."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "What would creators have to show for you to take it seriously?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Real creators who fit our audience."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "I'll bring three creators matched to your audience, no pitch deck. Would first half or second half suit you?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Second half."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Thursday at 3? I'll send the invite and the three names an hour before."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yes."
+      ]
+     }
+    ],
+    "endState": "Calendar invite Thursday at 3 booked; three matched creators to be sent an hour before",
+    "lineStart": 1220,
+    "lineEnd": 1247,
+    "segmentLines": 28
+   },
+   {
+    "num": 28,
+    "title": "Paddle follow-up: year-end freeze",
+    "useItWhen": "Use it when: a known prospect says everything is frozen for year-end. Aim for introductions, not the business.",
+    "blocks": [
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Hi, it's Name. We spoke when you were playing paddle. Is this a good time?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Tell me."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "I'll be brief. Are you doing any influencer or talent work?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "It's the end of the year. Everything is frozen. Even next week."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Makes sense. If budgets are locked, would intros still be worth ten minutes, so you see the talent before things reopen?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "If it's only intros."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Only intros. No pitch. Monday afternoon?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Okay."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "What's the best email for the invite?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Email Address."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Monday 3 pm, ten minutes, introductions only."
+      ]
+     }
+    ],
+    "endState": "Monday at 3 booked for ten minutes, introductions only",
+    "lineStart": 1248,
+    "lineEnd": 1277,
+    "segmentLines": 30
+   },
+   {
+    "num": 29,
+    "title": "\"We work with an agency\"",
+    "useItWhen": "Use it when: they say they already work with an agency that controls pricing, and you can offer transparent pricing.",
+    "blocks": [
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Hello? This is Name from Company Name. A cold call. A second?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Where are you calling from?"
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "A talent management company. We represent creators including Creator 1, Creator 2, Creator 3."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "We work with an agency. Everything goes through them."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Perfect. We don't replace agencies. We use transparent pricing, where you pay the creator, not us. Can you tell today whether you're overpaying?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "No. And my agency won't like this."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "The question isn't about them, it's about what you know. I'd show you ten minutes of transparent numbers, so you can see them for yourself."
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Email me."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "I'll email it. To make it relevant to you, let's do a 15-minute call first. Tuesday second half?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "Yes."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "2 pm. What title should the invite carry?"
       ]
      },
      {
@@ -4475,102 +3147,48 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Yeah, I think that's always a good one!"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Perfect — put that as the title. Tuesday at 2 p.m. works for me."
+       "Done."
       ]
      }
     ],
-    "endState": "meeting Tuesday at 2 p.m., custom invite title",
-    "lineStart": 1348,
-    "lineEnd": 1393,
-    "segmentLines": 46
+    "endState": "Meeting Tuesday at 2 pm booked with the custom invite title",
+    "lineStart": 1278,
+    "lineEnd": 1311,
+    "segmentLines": 34
    },
    {
     "num": 30,
-    "title": "Busy for three weeks: children, biryani and dosa",
-    "useItWhen": "Use it when: the prospect is leaving and is not the decision maker. Leave with warmth and a date.",
+    "title": "Busy for three weeks",
+    "useItWhen": "Use it when: the prospect is leaving, is not the decision maker, and you must leave with warmth and a date.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello, Mr. \\[Name\\]. Is this a good time to speak? This is a cold call regarding influencer marketing."
+       "Hello, Mr. Name. A cold call about influencer marketing. Good time?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I'm busy running around with some last-minute things."
+       "I'm busy. I'm away for three weeks."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "No problem at all. I'm going to let you go, then. When will you be back?"
+       "No problem. Is influencer marketing even relevant?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "After three weeks, towards the end of September."
+       "My son or daughter would be better."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Would it be okay if I called you then? One last thing before I let you go, just so I know whether this will still be relevant when I call: is influencer marketing something you're even considering?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "I wouldn't be the right person to speak to. Maybe my son or my daughter would be more appropriate."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Your LinkedIn profile described you as one of the best marketing and business development managers in Dubai!"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Well, now it's time to move on. My children would be more appropriate."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Could you give me their names and numbers? I promise I won't harass them!"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Actually, we've already left last week. I'm joining them as well."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Fair enough — I won't ask for their numbers. It sounds like protecting family time comes first, am I right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Of course."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Then how about this: I call you after the 25th, you pass it on, and nobody's number gets shared. Would that work?"
+       "Of course. I won't ask for their numbers. If I send you two lines you can forward, and call you after the 25th, would that work?"
       ]
      },
      {
@@ -4582,305 +3200,149 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I love your energy, sir. You seem like a very happy person. I feel like I'm going to learn a lot from you. We'll definitely connect in September."
+       "After the 25th, morning or evening?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Sure."
+       "Morning."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "September, then. When exactly would be convenient?"
+       "The 26th at 10. And before I go, what's the best dosa place?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "After the 25th."
+       "Restaurant Name used to be."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Can I ask you one last question before I let you go? What's your favourite biryani?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "I'm a vegetarian."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Okay, you know what? I should have asked a vegetarian that! What do you think is the best dosa place?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Earlier, it used to be \\[Restaurant Name\\]. Now I'm okay with \\[Restaurant Name\\]."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Okay, that means you haven't really found a place that completely satisfies you. I'm going to find you the best dosa place. We'll do a taste test together, and then I'll call you after the 25th, sir."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "All right."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Talk to you soon. Bye-bye!"
+       "I'll find you a better one. Talk to you on the 26th."
       ]
      }
     ],
-    "endState": "prospect says after the 25th; no date confirmed",
-    "lineStart": 1394,
-    "lineEnd": 1443,
-    "segmentLines": 50
-   },
-   {
-    "num": 31,
-    "title": "Recognised voice: the nicest brush-off",
-    "useItWhen": "Use it when: the prospect already knows it is a cold call and rejects you instantly.",
-    "blocks": [
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Oh, good afternoon!"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "I think this is a cold call. You can't just say—"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "This is another reason I don't cold-call anymore! People recognize my voice and immediately figure it out."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "We've started a new company called \\[Company Name\\]. We do talent management and represent some of the top 1% of creators, including \\[Creator 1\\], \\[Creator 2\\], and \\[Creator 3\\]."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "I'll definitely get back to you on this."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Oh my God! That's the nicest brush-off I've ever got!"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Here's what I'd like to do, okay? I'd love to say hello properly at some point. When would you be free for a quick 15-minute call? I can walk you through everything we do. And who knows, if there are any synergies, maybe we can explore something a couple of quarters down the line."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yeah, we could do that."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Do you think Thursday would work for you? Maybe I could even get you a nice little chocolate or something!"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Sure."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Thursday won't work either, honestly. I was just being polite."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "It sounds like you were being polite rather than interested — am I right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Honestly, yes."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Would you be against me sending a two-line email about what we do, and you ignore it if it's irrelevant?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "…Two lines. Okay."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Perfect — two lines on Thursday morning, and if it earns a call, you'll tell me. Thank you!"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Two lines only. Thank you."
-      ]
-     }
-    ],
-    "endState": "Thursday proposed; prospect gives minimal assent, no time set",
-    "lineStart": 1444,
-    "lineEnd": 1473,
+    "endState": "Callback fixed for the 26th at 10; two-line forwardable message to be sent",
+    "lineStart": 1312,
+    "lineEnd": 1341,
     "segmentLines": 30
    },
    {
-    "num": 32,
-    "title": "Personal number: send the deck, call back later",
-    "useItWhen": "Use it when: they will not take a call right now. Take the small win and include the post-call reflection.",
+    "num": 31,
+    "title": "Recognised voice, polite brush-off",
+    "useItWhen": "Use it when: the prospect already knows it is a cold call and gives a polite brush-off.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello?"
+       "Good afternoon! You recognised my voice, didn't you?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Yes, who's this?"
+       "I think this is a cold call."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "This is \\[Name\\]. I'm calling you from \\[Company Name\\]."
+       "It is, and I'll be honest: we've started Company Name, a talent management company for creators including Creator 1, Creator 2 and Creator 3. Can I tell you who it's for?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Of course it is! I'm actually surprised you have my number. This is my personal number, not my company number."
+       "I'll get back to you."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Do you know how I got it? I was Googling who the best marketing managers in Dubai were, and your name popped up!"
+       "That's the nicest brush-off I've had. Can I ask what would make it worth a call?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "No, no. I got it from this app called \\[App Name\\]."
+       "Honestly, Thursday won't work either. I was being polite."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I did hear you laugh, so I'm assuming we're going to be great friends!"
+       "Thank you for being honest. Would a two-line email be fine? If it's irrelevant, ignore it."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "100%."
+       "Two lines. Okay."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Let me give you my 30-second pitch. I'm calling from \\[Company Name\\]. We're a talent management company managing the top 1% of creators in the GCC."
+       "Thursday morning. If it earns a call, you reply. If not, I'll close it."
+      ]
+     }
+    ],
+    "endState": "Two-line email agreed for Thursday morning; no call booked",
+    "lineStart": 1342,
+    "lineEnd": 1367,
+    "segmentLines": 26
+   },
+   {
+    "num": 32,
+    "title": "Personal number: send the deck, but make it his",
+    "useItWhen": "Use it when: they will not take a call right now and generic decks go straight to the trash. Make it personal, then date the follow-up.",
+    "blocks": [
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "Hello, this is Name from Company Name. Is this a good time?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I see. Let me tell you something. We just ended our contract with one agency, and we might consider getting another agency."
+       "This is my personal number. Where did you get it?"
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Oh, that's awesome!"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "As much as I'd love to send you a random pitch deck, everybody in the influencer marketing space seems to have the same pitch deck. What I'd genuinely suggest is that we hop on a quick 15-minute call. I can walk you through what makes us different."
+       "From a public listing for marketing managers in Dubai. Thank you for taking it. May I take 30 seconds?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I agree with what you're saying, but we're currently quite tied up with a lot of things. At least over the next few weeks, jumping on a call would be impossible."
+       "Go ahead. We just ended our contract with one agency."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "That's completely understandable. So, the only way I can help right now is by sending you the pitch deck."
+       "What happened?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "That would definitely help. That's more than enough from you."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Decks usually go straight to trash, no offence."
+       "Same slides every time. Decks go to the trash."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Same slides, different logo — that's what usually lands in your inbox, right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Exactly. Same slides every time."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "What would a deck need to contain for you to actually open it?"
+       "What would a deck need to contain for you to open it?"
       ]
      },
      {
@@ -4892,78 +3354,48 @@
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I'm amazing! We're going to be best friends forever. I'll send you the pitch deck, and we'll talk soon."
+       "Then I won't send a generic one. If you send me your target audience and goal in two lines, I'll build one page around it."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Thank you."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller - Post-call reflection)",
-      "paras": [
-       "I hate sending pitch decks, but he was actually super sweet about it, even when I tried to push for a meeting. I genuinely feel that what he's saying is truthful. I'd rather just send him the deck and call him back a couple of weeks from now."
+       "We're tied up for a few weeks."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "There are times when you let somebody go, and there are times when you fucking hold on to their ass!"
+       "I'll call in three weeks, on a day you pick. Which?"
+      ]
+     },
+     {
+      "speaker": "Speaker 2 (Prospect)",
+      "paras": [
+       "The 28th."
+      ]
+     },
+     {
+      "speaker": "Speaker 1 (Caller)",
+      "paras": [
+       "The 28th at 11. I'll send the one-pager before."
       ]
      }
     ],
-    "endState": "pitch deck sent, call back in a couple of weeks",
-    "lineStart": 1474,
-    "lineEnd": 1523,
-    "segmentLines": 50
+    "endState": "Personalised one-pager to be sent; follow-up booked on the 28th at 11",
+    "lineStart": 1368,
+    "lineEnd": 1401,
+    "segmentLines": 34
    },
    {
     "num": 33,
-    "title": "Two seconds, Saturday at 5",
-    "useItWhen": "Use it when: the prospect has no time, but a single personal question can reopen the conversation.",
+    "title": "Biryani offer, Saturday at 5",
+    "useItWhen": "Use it when: the prospect has no time and expects another free-sample pitch with no follow-up.",
     "blocks": [
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Hello, \\[Person A\\]?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yes?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "\\[Name\\] here. How are you?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Yeah, I'm good."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "You don't know me. It's a cold call. I'm calling from \\[Company Name\\]. This will take two seconds only. Is that okay? Can we have a discussion tomorrow?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "100%."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Before I let you go, just one quick question. We sell biryani, and we'd love to get in touch with you and send you some free biryani. Would you be open to that tomorrow?"
+       "Hello, Person A? This is Name from Company Name. A cold call, two seconds. We sell biryani and would love you to try it free. Are you open to that?"
       ]
      },
      {
@@ -4981,92 +3413,44 @@
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "I'm coming back on Saturday."
+       "Saturday."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "Amazing! Lunch is on me on Saturday. By the way, this is the same company that \\[Name\\] has invested in. We have some amazing biryanis. You're absolutely going to love them. I'll call you on Saturday. Is that okay?"
+       "Then lunch is on me. What's the catch you'd expect?"
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Where are you calling from?"
+       "Nobody follows up."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "I'm speaking from their direct-order team, which is based here."
+       "Then I'll do the follow-up. Saturday at 5, we'll share a plate and talk. If you don't like it, tell me."
       ]
      },
      {
       "speaker": "Speaker 2 (Prospect)",
       "paras": [
-       "Great."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Cold calls about biryani… I get those pitches every week."
+       "Saturday at 5 works."
       ]
      },
      {
       "speaker": "Speaker 1 (Caller)",
       "paras": [
-       "It sounds like you're expecting another free-sample sales pitch — am I right?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Exactly. Nobody follows up."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "What would make this worth opening the door for on Saturday?"
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "If it's actually good and the follow-up happens. Then we talk."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "So, I actually have an offer for you. Would you be open to trying our biryani this Saturday, free of charge?"
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Let's have a chat over a plate of biryani. We'll share it on Saturday at 5 o'clock."
-      ]
-     },
-     {
-      "speaker": "Speaker 2 (Prospect)",
-      "paras": [
-       "Saturday at 5 works — I'll try it and see."
-      ]
-     },
-     {
-      "speaker": "Speaker 1 (Caller)",
-      "paras": [
-       "Thank you, thank you. Talk to you soon!"
+       "I'll send the address on WhatsApp tonight."
       ]
      }
     ],
-    "endState": "biryani meeting Saturday at 5",
-    "lineStart": 1524,
-    "lineEnd": 1565,
-    "segmentLines": 42
+    "endState": "Saturday at 5 biryani meeting agreed; address to be sent on WhatsApp tonight",
+    "lineStart": 1402,
+    "lineEnd": 1427,
+    "segmentLines": 26
    }
   ]
  },

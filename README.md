@@ -139,7 +139,7 @@ py -3 scripts/build-content.py
 
 > ⚠️ The builder parses the manual by **fixed line ranges**, so large restructures of the manual may need matching updates in `scripts/build-content.py`. It prints a `CALL WARN` if any call is missing its dialogue blocks, end state, or *use it when* line.
 
-Generated content: 8 steps · 10 principles · 13-row objection table · 8 recipes · 37 phrases in 6 categories · 12 do/don't pairs · 33 calls (421 dialogue blocks) · 8 drills · Part 8 reference sections.
+Generated content: 8 steps · 10 principles · 13-row objection table · 8 recipes · 37 phrases in 6 categories · 12 do/don't pairs · 33 calls (414 dialogue blocks) · 8 drills · Part 8 reference sections.
 
 ## 🏗️ How It Works
 

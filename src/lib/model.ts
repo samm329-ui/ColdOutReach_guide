@@ -57,7 +57,7 @@ export const REGIONS: Record<number, { x: number; y: number; title: string; sub:
   3: { x: -880, y: -20, title: "Part 3 · Objection & Rejection Playbook", sub: "8 response recipes + reference table" },
   4: { x: 880, y: 60, title: "Part 4 · Phrase Bank", sub: "6 categories · 37 phrases" },
   5: { x: -880, y: -420, title: "Part 5 · Do's and Don'ts", sub: "12 practical pairs" },
-  6: { x: 0, y: 0, title: "Part 6 · 33 Real Cold Calls", sub: "33 Calls · 1,230 Lines" },
+  6: { x: 0, y: 0, title: "Part 6 · 33 Real Cold Calls", sub: "33 Calls · 1,092 Lines" },
   7: { x: 880, y: -380, title: "Part 7 · Rejection Drills", sub: "8 practice scenarios (not real calls)" },
   8: { x: 880, y: 470, title: "Part 8 · One-Page Reference", sub: "Quick reference cards linked to the 8 steps" },
 };

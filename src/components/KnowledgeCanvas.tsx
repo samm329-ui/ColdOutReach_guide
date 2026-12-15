@@ -1203,7 +1203,7 @@ export default function KnowledgeCanvas({
             role="button"
             tabIndex={0}
             data-node-id="callInfo"
-            aria-label="Part 6: 33 Real Cold Calls — 1,230 Lines. Click to browse all 33 calls."
+            aria-label="Part 6: 33 Real Cold Calls — 1,092 Lines. Click to browse all 33 calls."
             onClick={(e) => {
               e.stopPropagation();
               onSelectNode("callInfo");
@@ -1318,7 +1318,7 @@ export default function KnowledgeCanvas({
             >
               {activeCallGeo
                 ? `${activeCallGeo.code} · ${activeCallGeo.segmentLines} source lines`
-                : "1,230 Lines"}
+                : "1,092 Lines"}
             </text>
 
             {/* Delicate Audio Waveform Motif */}
