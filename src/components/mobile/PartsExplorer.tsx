@@ -287,7 +287,7 @@ export default function PartsExplorer({ onOpenPart }: PartsExplorerProps) {
               type="button"
               aria-pressed={active}
               onClick={() => setFilter(f.id)}
-              className={`flex min-h-[36px] shrink-0 items-center rounded-full px-3 text-[12px] font-medium transition active:scale-[0.97] min-[390px]:min-h-[38px] min-[390px]:px-3.5 min-[390px]:text-[13px] ${
+              className={`flex min-h-[44px] shrink-0 items-center rounded-full px-3 text-[12px] font-medium transition active:scale-[0.97] min-[390px]:px-3.5 min-[390px]:text-[13px] ${
                 active
                   ? "bg-[linear-gradient(90deg,#E8B74E,#FFD978)] font-semibold text-[#1A1408] shadow-[0_4px_16px_rgba(242,196,93,0.22)]"
                   : "border border-white/[0.12] bg-white/[0.04] text-[#B9BAC0] hover:border-white/[0.22]"
